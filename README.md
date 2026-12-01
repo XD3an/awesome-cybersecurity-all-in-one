@@ -33,6 +33,7 @@ This repository contains a curated collection of cybersecurity resources organiz
 - **[Maigret](https://github.com/soxoj/maigret)** - Collect a dossier on a person by username from thousands of sites
 - **[SpiderFoot](https://github.com/smicallef/spiderfoot)** - Automates OSINT for threat intelligence and mapping your attack surface
 - **[theHarvester](https://github.com/laramies/theHarvester)** - Gather emails, subdomains, hosts, employee names, open ports and banners
+- **[Dark Radar](https://investigation.darkradar.com/investigate)** - Check whether a domain, email or username appears in infostealer logs (free API)
 - **[Amass](https://github.com/OWASP/Amass)** - In-depth attack surface mapping and asset discovery
 
 ### 🛡️ Vulnerability Scanners
