@@ -9,12 +9,9 @@
 # below with what it repairs; the long-term fix for all of them is to land the
 # same change in nixpkgs and shrink the entry back to a bare re-export.
 #
-# Validated present in nixpkgs-unstable (2026-09). If nixpkgs renames or drops
-# one of these, move it into nix/pkgs/<tool>/default.nix as a real derivation --
-# but then delete the entry here: flake.nix computes `passthrough // custom`, so
-# a name defined in both places resolves to nix/pkgs and the attribute here
-# becomes dead, misleading code.
-{ pkgs }:
+# When moving a tool to nix/pkgs/<tool>/default.nix, remove its entry here.
+# Local packages take precedence over these exports in flake.nix.
+{ pkgs, pinnedPkgs }:
 
 let
   inherit (pkgs) lib;
@@ -47,27 +44,18 @@ in
     inherit (pkgs.commix) meta version;
   };
 
+  cyberchef            = pkgs.cyberchef;
   dex2jar              = pkgs.dex2jar;
   dirb                 = pkgs.dirb;
-
-  # dirsearch 0.4.3 imports pkg_resources both while building and at runtime.
-  # Current setuptools has removed that module, while nixpkgs keeps
-  # setuptools_80 specifically for compatibility. Keep the nixpkgs derivation
-  # and swap only that dependency until upstream stops using pkg_resources.
-  dirsearch = py.dirsearch.overridePythonAttrs (old: {
-    build-system = [ py.setuptools_80 ];
-    dependencies = map
-      (dep: if (dep.pname or "") == "setuptools" then py.setuptools_80 else dep)
-      (old.dependencies or [ ]);
-  });
-
+  dirsearch            = pkgs.dirsearch;
   dislocker            = pkgs.dislocker;
-  dsniff               = pkgs.dsniff;
+  dsniff               = pinnedPkgs.dsniff;
   elfkickers           = pkgs.elfkickers;
   exiftool             = pkgs.exiftool;
   feroxbuster          = pkgs.feroxbuster;
   ffuf                 = pkgs.ffuf;
   foremost             = pkgs.foremost;
+  fq                   = pkgs.fq;
   frida-tools          = pkgs.frida-tools;
 
   # Deliberately *not* `.override { withGuile = true; }`. The pre-nix
@@ -98,10 +86,13 @@ in
   imhex                = pkgs.imhex;
   jadx                 = pkgs.jadx;
   john                 = pkgs.john;
+  kuna                 = pkgs.kuna;
   mitmproxy            = pkgs.mitmproxy;
   msieve               = pkgs.msieve;
+  multimon-ng          = pkgs.multimon-ng;
   nikto                = pkgs.nikto;
   nmap                 = pkgs.nmap;
+  oletools             = pkgs.oletools;
   one_gadget           = pkgs.one_gadget;
 
   # Upstream ships `pdf-parser.py`; the pre-nix installer renamed it to
@@ -158,7 +149,7 @@ in
   pwntools             = py.pwntools;
   qemu                 = pkgs.qemu;
   radare2              = pkgs.radare2;
-  rappel               = pkgs.rappel;
+  rappel               = pinnedPkgs.rappel;
   rizin                = pkgs.rizin;
   ropper               = py.ropper;
 
@@ -209,12 +200,14 @@ in
   upx                  = pkgs.upx;
   valgrind             = pkgs.valgrind;
   volatility3          = pkgs.volatility3;
+  wasm-tools           = pkgs.wasm-tools;
   wcc                  = pkgs.wcc;
   wfuzz                = pkgs.wfuzz;
   xsstrike             = pkgs.xsstrike;
   xortool              = pkgs.xortool;
   yara                 = pkgs.yara;
   z3                   = pkgs.z3;
+  zeek                 = pkgs.zeek;
 
   # Two repairs in one derivation: expose all four binstubs (see zstegUnwrapped
   # above), and put file(1) on PATH -- zsteg runs `file` on every candidate by

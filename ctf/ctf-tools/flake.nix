@@ -3,6 +3,9 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    # Later nixpkgs removed dsniff for a security issue and marked rappel broken on ARM.
+    nixpkgs-pinned-tools.url =
+      "github:NixOS/nixpkgs/8edc0c72e3a38faf5434e40d1f19431125fe4b30";
     # cross2 and crosstool are intentionally excluded from global upgrades.
     # Keep their whole package scope on the last validated nixpkgs revision.
     nixpkgs-toolchains.url =
@@ -14,11 +17,9 @@
     nixpkgs-py2.url = "github:NixOS/nixpkgs/nixos-23.05";
   };
 
-  # Binary cache (the Nix-native replacement for pushing Docker images): CI
-  # builds this repo's own tool derivations and locally overridden passthroughs
-  # (`.#ciTargets`), plus the toolchain fleet (`.#ciToolchainTargets`), and
-  # pushes the results to Cachix so users download prebuilt store paths instead
-  # of compiling. Unchanged nixpkgs passthroughs come from cache.nixos.org.
+  # CI pushes the packages in `.#ciTargets` and the toolchain
+  # fleet (`.#ciToolchainTargets`) to Cachix. Upstream packages come from
+  # cache.nixos.org.
   # Trusted users pick this up automatically; others run `cachix use ctftools`
   # or pass --accept-flake-config once.
   nixConfig = {
@@ -26,7 +27,7 @@
     extra-trusted-public-keys = [ "ctftools.cachix.org-1:sBvy7vTAU6dLkJJizYtgYh4/NzpxjwRBrBGJLrVAzgA=" ];
   };
 
-  outputs = { self, nixpkgs, nixpkgs-toolchains, nixpkgs-py2 }:
+  outputs = { self, nixpkgs, nixpkgs-pinned-tools, nixpkgs-toolchains, nixpkgs-py2 }:
     let
       systems = [ "x86_64-linux" "aarch64-linux" ];
       lib = nixpkgs.lib;
@@ -53,31 +54,16 @@
       customNames = builtins.attrNames
         (lib.filterAttrs (_: t: t == "directory") (builtins.readDir pkgDir));
 
-      # Tools CI builds and pushes to Cachix. We cache our own derivations plus
-      # passthroughs with repository-local overrides; unchanged nixpkgs
-      # passthroughs are already served by cache.nixos.org and CI only checks
-      # that they still evaluate (see ciPassthroughCheck).
-      #
-      # cross2's `cross2` bundle is a symlink aggregate; the real work is its
-      # per-target cross2-<target> derivations, which build in the toolchains
-      # matrix (not the light per-tool build). Keep the bundle out of ciTargets.
-      #
-      # burpsuite is excluded for a different reason: it is a ~700 MB unfree
-      # PortSwigger download whose meta.license has redistributable = false, and
-      # everything the build job builds is pushed to the *public* ctftools cache.
-      ciExclude = [ "cross2" "burpsuite" ];
+      canRedistribute = name:
+        let licenses = lib.toList (self.packages.x86_64-linux.${name}.meta.license or [ ]);
+        in licenses != [ ] && lib.all (license: license.redistributable or false) licenses;
 
-      # These live in passthrough.nix but no longer produce the stock nixpkgs
-      # output, so cache our repaired derivations rather than assuming the
-      # official cache has them.
-      ciOverriddenPassthroughs = [ "dirsearch" ];
-
-      # Attribute names of the nixpkgs passthroughs. Only the names are needed
-      # here and they don't depend on the package set (every value in that file
-      # is a lazy thunk that attrNames never forces), so an empty `pkgs` is
-      # enough — which keeps this usable from the system-independent outputs.
-      passthroughNames =
-        builtins.attrNames (import ./nix/passthrough.nix { pkgs = { }; });
+      passthrough = forAll ({ system, pkgs, ... }: import ./nix/passthrough.nix {
+        inherit pkgs;
+        pinnedPkgs = nixpkgs-pinned-tools.legacyPackages.${system};
+      });
+      # Names are the same on both systems. attrNames leaves the packages lazy.
+      passthroughNames = builtins.attrNames passthrough.x86_64-linux;
 
       # Human-facing tools, as distinct from the generated cross-toolchain
       # variants and aggregate profile outputs.
@@ -118,9 +104,18 @@
         ++ map (n: "crosstool-ng-${n}")
              (lib.subtractLists ctBrokenBuild (builtins.attrNames ctHashes));
     in {
-      # Plain list of attr names for the CI build/docker matrices.
-      ciTargets = lib.sort (a: b: a < b)
-        (lib.subtractLists ciExclude customNames ++ ciOverriddenPassthroughs);
+      # Cross2 builds per target in the toolchain matrix. The large proprietary
+      # Burp Suite download is available to local builds.
+      ciBuildTargets = lib.subtractLists [ "cross2" "burpsuite" ] customNames;
+      # Keep publishing Steganabara while upstream's license request is open:
+      # https://github.com/quangntenemy/Steganabara/issues/1
+      ciTargets = builtins.filter
+        (name: name == "steganabara" || canRedistribute name)
+        self.ciBuildTargets;
+
+      # These two images predate their tools' move to nixpkgs.
+      ciDockerTargets = lib.sort builtins.lessThan
+        (self.ciTargets ++ builtins.filter canRedistribute [ "dirsearch" "kuna" ]);
 
       # Heavy toolchain outputs for the (separate) toolchains CI matrix.
       ciToolchainTargets = toolchainNames;
@@ -154,8 +149,6 @@
             inherit system;
             config.allowUnfree = true;
           };
-          # tools we take straight from nixpkgs (see nix/passthrough.nix)
-          passthrough = import ./nix/passthrough.nix { inherit pkgs; };
           # tools with a hand-written derivation under nix/pkgs/<name>/default.nix.
           # pkgsPy2 is put in the callPackage *scope* (auto-args), so it is
           # forwarded (via intersectAttrs) only to the tools whose function
@@ -192,7 +185,7 @@
           # without explicit platform metadata remain available, as usual in
           # nixpkgs. ARM outputs are intentionally not pushed to our Cachix
           # cache: see the evaluation-only guard in .github/workflows/nix.yml.
-          unfiltered = passthrough // custom // toolchainOutputs;
+          unfiltered = passthrough.${system} // custom // toolchainOutputs;
           available = lib.filterAttrs (n: pkg:
             (system == "x86_64-linux" || n != "cross2")
             && (system != "aarch64-linux" || !(builtins.elem n aarch64Unsupported))
@@ -215,8 +208,7 @@
           #
           # Deliberately left out — install them individually with
           # `nix profile install .#<tool>`: burpsuite (a ~700 MB unfree jar) and
-          # angr/angr-management (~1 h of uncached source builds); nobody wants
-          # either of those pulled in by a bare `nix profile install .`.
+          # angr/angr-management (large Python and Qt dependencies).
           default = pkgs.buildEnv {
             name = "ctf-tools";
             paths = builtins.attrValues (lib.getAttrs supportedDefaultNames available);
@@ -238,15 +230,13 @@
       # forces every passthrough's drvPath, so `pkgs.<foo>` disappearing from
       # nixpkgs fails CI with an error naming the attribute instead of shipping
       # a broken `.#<tool>` silently. Deliberately not a build: most underlying
-      # packages are already covered by cache.nixos.org; compatibility
-      # overrides that need a distinct build are promoted into ciTargets.
+      # packages are already covered by cache.nixos.org.
       ciPassthroughCheck = forAll ({ system, pkgs, ... }:
         let
-          candidates = import ./nix/passthrough.nix { inherit pkgs; };
           available = lib.filterAttrs (n: pkg:
             (system != "aarch64-linux" || !(builtins.elem n aarch64Unsupported))
             && lib.meta.availableOn pkgs.stdenv.hostPlatform pkg
-          ) candidates;
+          ) passthrough.${system};
         in lib.concatStringsSep "\n"
           (lib.mapAttrsToList (n: v: "${n} ${v.drvPath}") available));
     };

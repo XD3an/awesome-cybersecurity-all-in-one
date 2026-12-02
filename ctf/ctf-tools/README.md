@@ -29,7 +29,6 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | binary | [forkever](https://github.com/haxkor/forkever) | Debugger with fork-based checkpoints for exploit development. | <!--tool-->
 | binary | [ida](https://hex-rays.com/ida-free) | Decompilation and reversing tool (proprietary: you download it yourself — drop the Hex-Rays tarball in `~/Downloads`, or set `IDA_HOME` to an unpacked install). | <!--tool-->
 | binary | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | MCP server that drives IDA Pro (headless via idalib, or attached to a running IDA; set up with `ida --activate-idalib`). | <!--tool-->
-| binary | [kuna](https://github.com/Noelo-Lab/kuna) | An agent-first decompiler in Rust, originally ported from Ghidra's decompiler. | <!--tool-->
 | binary | [manticore](https://github.com/trailofbits/manticore) | ![Last Build](https://img.shields.io/docker/v/ctftools/manticore?label=built) Manticore is a prototyping tool for dynamic binary analysis, with support for symbolic execution, taint analysis, and binary instrumentation. | <!--tool-->
 | binary | [patchkit](https://github.com/lunixbochs/patchkit) | Python toolkit for patching ELF binaries. | <!--tool-->
 | binary | [preeny](https://github.com/zardus/preeny) | ![Last Build](https://img.shields.io/docker/v/ctftools/preeny?label=built) A collection of helpful preloads (compiled for 64- and 32-bit x86). | <!--tool-->
@@ -65,7 +64,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | web | [burpsuite](http://portswigger.net/burp) | Web proxy to do naughty web stuff. | <!--tool-->
 | web | [subbrute](https://github.com/TheRook/subbrute) | ![Last Build](https://img.shields.io/docker/v/ctftools/subbrute?label=built) A DNS meta-query spider that enumerates DNS records, and subdomains. | <!--tool-->
 | web | [webgrep](https://github.com/dhondta/webgrep) | ![Last Build](https://img.shields.io/docker/v/ctftools/webgrep?label=built) `grep` for Web pages, with JS deobfuscation, CSS unminifying and OCR on images. | <!--tool-->
-| stego | [steganabara](http://www.caesum.com/handbook/stego.htm) | ![Last Build](https://img.shields.io/docker/v/ctftools/steganabara?label=built) Another image stenography solver. | <!--tool-->
+| stego | [steganabara](https://github.com/quangntenemy/Steganabara) | ![Last Build](https://img.shields.io/docker/v/ctftools/steganabara?label=built) Image steganography analysis tool. | <!--tool-->
 | stego | [stegano-tools](https://github.com/dhondta/stegano-tools) | ![Last Build](https://img.shields.io/docker/v/ctftools/stegano-tools?label=built) A collection of text and image steganography tools (incl LSB, PVD, PIT). | <!--tool-->
 | stego | [stegdetect](http://www.outguess.org/) | ![Last Build](https://img.shields.io/docker/v/ctftools/stegdetect?label=built) Stenography detection/breaking tool. | <!--tool-->
 | stego | [stegosaurus](https://github.com/AngelKitty/stegosaurus) | ![Last Build](https://img.shields.io/docker/v/ctftools/stegosaurus?label=built) A steganography tool for embedding arbitrary payloads in Python bytecode (pyc or pyo) files. | <!--tool-->
@@ -74,7 +73,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | misc | [social-analyzer](https://github.com/qeeqbox/social-analyzer) | ![Last Build](https://img.shields.io/docker/v/ctftools/social-analyzer?label=built) Social media reconnaissance tool... | <!--tool-->
 | misc | [veles](https://codisec.com/veles/) | ![Last Build](https://img.shields.io/docker/v/ctftools/veles?label=built) Binary data analysis and visualization tool. | <!--tool-->
 | misc | [xspy](https://gitlab.com/kalilinux/packages/xspy) | ![Last Build](https://img.shields.io/docker/v/ctftools/xspy?label=built) Tiny tool to spy on X sessions. | <!--tool-->
-| game | [df](http://www.bay12games.com/dwarves/) | ![Last Build](https://img.shields.io/docker/v/ctftools/df?label=built) Dwarf Fortress! Something to help you relax after a CTF! | <!--tool-->
+| game | [df](http://www.bay12games.com/dwarves/) | Dwarf Fortress! Something to help you relax after a CTF! | <!--tool-->
 
 ### From nixpkgs
 
@@ -89,6 +88,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | binary | [grap](https://github.com/QuoSecGmbH/grap) | Defines and matches graph patterns in binaries. | <!--tool-->
 | binary | [honggfuzz](https://github.com/google/honggfuzz) | General-purpose security-oriented fuzzer. | <!--tool-->
 | binary | [imhex](https://imhex.werwolv.net/) | Extensible graphical hex editor. | <!--tool-->
+| binary | [kuna](https://github.com/Noelo-Lab/kuna) | An agent-first decompiler in Rust, originally ported from Ghidra's decompiler. | <!--tool-->
 | binary | [one_gadget](https://github.com/david942j/one_gadget) | Finds one-shot code-execution gadgets in libc. | <!--tool-->
 | binary | [poke](https://www.jemarch.net/poke) | Extensible editor for structured binary data. | <!--tool-->
 | binary | [pwninit](https://github.com/io12/pwninit) | Automates preparing binary-exploitation challenges. | <!--tool-->
@@ -103,6 +103,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | binary | [seccomp-tools](https://github.com/david942j/seccomp-tools) | Utilities for seccomp analysis. | <!--tool-->
 | binary | [upx](https://upx.github.io/) | Executable packer and unpacker. | <!--tool-->
 | binary | [valgrind](https://valgrind.org/) | Dynamic instrumentation framework and debugging tools. | <!--tool-->
+| binary | [wasm-tools](https://github.com/bytecodealliance/wasm-tools) | Validates WebAssembly modules and converts them between binary and text formats. | <!--tool-->
 | binary | [wcc](https://github.com/endrazine/wcc) | Witchcraft Compiler Collection for binary analysis. | <!--tool-->
 | mobile | [apktool](https://apktool.org/) | Decodes and rebuilds Android APK resources. | <!--tool-->
 | mobile | [dex2jar](https://github.com/pxb1988/dex2jar) | Tools for Android DEX and Java class files. | <!--tool-->
@@ -113,11 +114,14 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | forensics | [dislocker](https://github.com/Aorimn/dislocker) | Reads BitLocker-encrypted volumes. | <!--tool-->
 | forensics | [exiftool](https://exiftool.org/) | Reads and writes file metadata. | <!--tool-->
 | forensics | [foremost](https://foremost.sourceforge.net/) | File carver based on headers and footers. | <!--tool-->
+| forensics | [fq](https://github.com/wader/fq) | Queries fields in binary formats such as PNG and MP4 with jq-style expressions. | <!--tool-->
+| forensics | [oletools](https://github.com/decalage2/oletools) | Extracts VBA macros and embedded objects from Microsoft Office documents. | <!--tool-->
 | forensics | [pdf-parser](https://blog.didierstevens.com/programs/pdf-tools/) | Inspects objects and streams in PDF files. | <!--tool-->
 | forensics | [sleuthkit](https://www.sleuthkit.org/) | Filesystem and disk-image analysis toolkit. | <!--tool-->
 | forensics | [testdisk](https://www.cgsecurity.org/wiki/TestDisk) | Partition recovery and file undelete tools. | <!--tool-->
 | forensics | [volatility3](https://github.com/volatilityfoundation/volatility3) | Current memory-forensics framework. | <!--tool-->
 | forensics | [yara](https://virustotal.github.io/yara/) | Pattern-matching engine for malware and forensic artifacts. | <!--tool-->
+| crypto | [cyberchef](https://github.com/gchq/CyberChef) | Browser workbench for chaining decoding, decompression, and other data transformations offline. | <!--tool-->
 | crypto | [hash-identifier](https://github.com/blackploit/hash-identifier) | Identifies likely hash algorithms. | <!--tool-->
 | crypto | [hashcat](https://hashcat.net/hashcat/) | GPU-accelerated password recovery tool. | <!--tool-->
 | crypto | [hydra](https://github.com/vanhauser-thc/thc-hydra) | Parallel network-login cracker. | <!--tool-->
@@ -133,6 +137,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | networking | [socat](http://www.dest-unreach.org/socat/) | Bidirectional relay for sockets and many other streams. | <!--tool-->
 | networking | [sslsplit](https://github.com/droe/sslsplit) | SSL/TLS interception proxy. | <!--tool-->
 | networking | [tshark](https://www.wireshark.org/docs/man-pages/tshark.html) | Command-line packet analyzer from Wireshark. | <!--tool-->
+| networking | [zeek](https://zeek.org/) | Turns packet captures into structured connection, DNS, and other protocol logs. | <!--tool-->
 | web | [commix](https://github.com/commixproject/commix) | Command-injection discovery and exploitation tool. | <!--tool-->
 | web | [dirb](https://dirb.sourceforge.net/) | Web content scanner. | <!--tool-->
 | web | [dirsearch](https://github.com/maurosoria/dirsearch) | Web path scanner. | <!--tool-->
@@ -144,6 +149,7 @@ Trust me, I was as skeptical as you are for years, but it is the way.
 | web | [tor-browser](https://www.torproject.org/download/) | Tor-enabled browser bundle. | <!--tool-->
 | web | [wfuzz](https://github.com/xmendez/wfuzz) | Web application fuzzer. | <!--tool-->
 | web | [xsstrike](https://github.com/s0md3v/XSStrike) | Cross-site scripting detection and exploitation suite. | <!--tool-->
+| stego | [multimon-ng](https://github.com/EliasOenal/multimon-ng) | Decodes DTMF tones and digital radio signals from audio recordings. | <!--tool-->
 | stego | [pngtools](https://launchpad.net/ubuntu/+source/pngtools) | Utilities for inspecting PNG files. | <!--tool-->
 | stego | [sonic-visualizer](https://www.sonicvisualiser.org/) | Audio visualization and analysis application. | <!--tool-->
 | stego | [stegsolve](http://www.caesum.com/handbook/stego.htm) | Image steganography solver. | <!--tool-->
@@ -194,8 +200,8 @@ aggregates are x86_64-only.
 
 ### Downloads outside Nix
 
-Package inputs are downloaded by Nix and pinned by SHA-256, including the two
-legacy plain-HTTP sources (`steganabara` and `pkcrack`'s fallback mirror). A
+Package inputs are downloaded by Nix and pinned by SHA-256, including
+`pkcrack`'s plain-HTTP fallback mirror. A
 server or network attacker can make those fetches unavailable, but cannot make
 Nix accept different bytes under the recorded hash.
 
@@ -221,6 +227,10 @@ The ordinary package set is available on both `x86_64-linux` and
 `aarch64-linux`. Packages that nixpkgs or their upstream binary releases mark
 as unsupported are omitted from the ARM package set instead of making the
 whole profile fail to evaluate.
+
+`dsniff` and `rappel` use the October 8, 2026 nixpkgs revision on both
+architectures. Later nixpkgs removed `dsniff` for a security issue and marked
+`rappel` broken on ARM.
 
 The generated `cross2-*` and `crosstool-ng-*` toolchain outputs are x86_64-only.
 ARM packages are evaluated by CI, but are not built or uploaded to the
@@ -299,14 +309,14 @@ Maybe some kind soul will help!
 
 ## Binary cache
 
-CI builds the x86_64 tools packaged in this repo and pushes them to a public [Cachix](https://cachix.org) cache, so x86_64 installs download prebuilt binaries instead of compiling.
+CI pushes the x86_64 packages listed by `nix eval --json .#ciTargets` to the public [ctftools cache](https://ctftools.cachix.org).
 Trusted Nix users pick this up automatically from the flake's `nixConfig`; otherwise run `cachix use ctftools` once (or pass `--accept-flake-config`).
 
-ARM outputs are deliberately not pushed to this cache. Unchanged tools in the
-"From nixpkgs" table use the official `cache.nixos.org` binary cache and do not
-consume space in the ctftools cache. `dirsearch` is the exception on x86_64:
-our setuptools compatibility override produces a distinct output, so CI caches
-it alongside the tools packaged in this repository.
+Nixpkgs passthroughs such as `dirsearch` and `kuna` use `cache.nixos.org` on
+both supported architectures. Steganabara is available from Cachix and Docker Hub.
+The `df` package has a build-only CI job and can be installed directly
+from the flake. The public `ida` package
+contains the launcher and MCP integration. Users supply their own IDA installation.
 
 ## Dockerized Tools
 
@@ -317,7 +327,9 @@ For example:
 $ echo hi | docker run -i ctftools/taintgrind taintgrind --taint-stdin=yes /bin/cat
 ```
 
-The images are generated by CI, which installs the tool into a `nixos/nix` base with `nix profile install`.
+CI installs each tool into a `nixos/nix` base with `nix profile install`.
+The `ctftools/kuna` and `ctftools/dirsearch` images continue to follow the
+flake’s nixpkgs pin. Run `nix eval --json .#ciDockerTargets` for the current image list.
 
 ## Adding Tools
 
