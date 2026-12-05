@@ -1595,7 +1595,7 @@
 <code>aws-mcp-server AWS CLI Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of aws-mcp-server. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the allowed commands list. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the MCP server. Was ZDI-CAN-27969.
 </code>
 
-- [pwn0x000/CVE-2026-5059-poc](https://github.com/pwn0x000/CVE-2026-5059-poc)
+- [0xmuh/CVE-2026-5059-poc](https://github.com/0xmuh/CVE-2026-5059-poc)
 
 ### CVE-2026-5061 (2026-05-12)
 
@@ -4332,6 +4332,7 @@
 
 - [I3IT/CVE-2026-18322](https://github.com/I3IT/CVE-2026-18322)
 - [im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322)
+- [SangSenimanWartefak/CVE-2026-18322](https://github.com/SangSenimanWartefak/CVE-2026-18322)
 
 ### CVE-2026-18351 (2026-09-10)
 
@@ -5458,6 +5459,8 @@
 - [qianlijaingshan/n8n-cve-2026-21858](https://github.com/qianlijaingshan/n8n-cve-2026-21858)
 - [Giangdurian/CVE-2026-21858-and-CVE-2025-68613](https://github.com/Giangdurian/CVE-2026-21858-and-CVE-2025-68613)
 - [yym8538/CVE-2026-21858](https://github.com/yym8538/CVE-2026-21858)
+- [spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway)
+- [spleyapp/stackbay-mcp](https://github.com/spleyapp/stackbay-mcp)
 
 ### CVE-2026-21876 (2026-01-08)
 
@@ -8356,6 +8359,9 @@
 </code>
 
 - [Named1ess/CVE-2026-30741](https://github.com/Named1ess/CVE-2026-30741)
+
+### CVE-2026-30772
+- [SangSenimanWartefak/CVE-2026-30772](https://github.com/SangSenimanWartefak/CVE-2026-30772)
 
 ### CVE-2026-30784
 - [malejdj/CVE-2026-30784-rustdesk-poc](https://github.com/malejdj/CVE-2026-30784-rustdesk-poc)
@@ -12336,7 +12342,7 @@
 - [barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156)
 - [zephyr-xiao/z9x-ghostlock](https://github.com/zephyr-xiao/z9x-ghostlock)
 - [www741327947-lang/Some-Redmi-4-series-models-temp-root](https://github.com/www741327947-lang/Some-Redmi-4-series-models-temp-root)
-- [zfgysyuef/CVE-2026-43499-ALN](https://github.com/zfgysyuef/CVE-2026-43499-ALN)
+- [Misaka-Zhao/CVE-2026-43499-ALN](https://github.com/Misaka-Zhao/CVE-2026-43499-ALN)
 - [lsteiner13/ghostlock-70pus7906](https://github.com/lsteiner13/ghostlock-70pus7906)
 - [173808933/cve-2026-43499-419-poc](https://github.com/173808933/cve-2026-43499-419-poc)
 - [LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk)
@@ -12895,6 +12901,7 @@
 - [fabriziosalmi/tanstack-compromise-checker](https://github.com/fabriziosalmi/tanstack-compromise-checker)
 - [digi4care/shai-scan](https://github.com/digi4care/shai-scan)
 - [nkopylov/tanscript-exploit-check](https://github.com/nkopylov/tanscript-exploit-check)
+- [Lappy000/lockfile-lint](https://github.com/Lappy000/lockfile-lint)
 - [renewablehacking/CVE-2026-45321-Tanstack](https://github.com/renewablehacking/CVE-2026-45321-Tanstack)
 - [7starL/CVE-2026-45321-Tanstack](https://github.com/7starL/CVE-2026-45321-Tanstack)
 - [ghapvharmo/gha-lab-b113cc39e8](https://github.com/ghapvharmo/gha-lab-b113cc39e8)
@@ -14612,6 +14619,7 @@
 - [sgkdev/bad_garbage](https://github.com/sgkdev/bad_garbage)
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
 - [Aoki-Shinshi/CVE-2026-53361](https://github.com/Aoki-Shinshi/CVE-2026-53361)
+- [fvhfn-ai/CVE-2026-53361](https://github.com/fvhfn-ai/CVE-2026-53361)
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)
 
 ### CVE-2026-53362 (2026-07-04)
@@ -15368,6 +15376,13 @@
 
 - [Paradoxis/CVE-2026-57239](https://github.com/Paradoxis/CVE-2026-57239)
 
+### CVE-2026-57516 (2026-07-01)
+
+<code>Ray prior to 2.56.0 contains an unsafe deserialization vulnerability in the WebDataset reader that allows attackers to achieve remote code execution by supplying a malicious tar archive to the read_webdataset() function. The _default_decoder() function in webdataset_datasource.py unconditionally calls pickle.loads() on tar entries with .pkl/.pickle extensions and torch.load() with weights_only=False on .pt/.pth entries, executing arbitrary code inside Ray remote workers on every worker that processes the malicious archive.
+</code>
+
+- [rahulreddykarne/CVE-2026-57516-ray](https://github.com/rahulreddykarne/CVE-2026-57516-ray)
+
 ### CVE-2026-57517 (2026-07-01)
 
 <code>Control Web Panel before 0.9.8.1225 contains a blind SQL injection vulnerability that allows unauthenticated remote attackers to execute arbitrary SQL queries by submitting unsanitized input through the userRes POST parameter at the user endpoint. Attackers can exploit MySQL root privileges obtained via the injection to write arbitrary files using INTO DUMPFILE, enabling deployment of a PHP webshell to the web-accessible roundcube logs directory and achieving remote code execution as the cwpsvc account.
@@ -16038,6 +16053,7 @@
 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)
 - [foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner)
+- [Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500)
 
 ### CVE-2026-61511 (2026-07-27)
 
@@ -18794,6 +18810,7 @@
 </code>
 
 - [Nxploited/CVE-2026-77647](https://github.com/Nxploited/CVE-2026-77647)
+- [SangSenimanWartefak/CVE-2026-77647](https://github.com/SangSenimanWartefak/CVE-2026-77647)
 
 ### CVE-2026-77680 (2026-08-25)
 
@@ -24364,6 +24381,7 @@
 - [ljt1018168/tp8-upgrade-kit](https://github.com/ljt1018168/tp8-upgrade-kit)
 - [patrickgrady321/PHP2Shell_exploit_capstone](https://github.com/patrickgrady321/PHP2Shell_exploit_capstone)
 - [rbtsecurity/php2shell-lab](https://github.com/rbtsecurity/php2shell-lab)
+- [KaulikMakwana/php2shell-lab](https://github.com/KaulikMakwana/php2shell-lab)
 - [JAvito-GC/php2shell-check](https://github.com/JAvito-GC/php2shell-check)
 - [Cybersecly-LLC/php2shell-lab](https://github.com/Cybersecly-LLC/php2shell-lab)
 - [0xnoobsec/PHP2SHELL](https://github.com/0xnoobsec/PHP2SHELL)
@@ -25172,6 +25190,13 @@
 </code>
 
 - [cveForge/CVE-2026-114202](https://github.com/cveForge/CVE-2026-114202)
+
+### CVE-2026-114432 (2026-11-08)
+
+<code>The Contact Form 7 WordPress plugin before 6.2.4 does not validate the type or extension of files uploaded through a form file field, and a flaw in its temporary-file cleanup leaves the uploaded file on disk, allowing unauthenticated users to upload arbitrary files to the site. On a stock Debian or Ubuntu Apache configuration, which lists directory contents and maps .phar to the PHP handler, the stored file can be located and executed, leading to Remote Code Execution. On other configurations, including nginx and Apache with .htaccess overrides enabled, the issue is limited to an arbitrary file written into the uploads directory, which may still be served as active content such as HTML or SVG from the site's own origin.
+</code>
+
+- [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)
 
 ### CVE-2026-114466 (2026-11-12)
 
@@ -26550,6 +26575,13 @@
 </code>
 
 - [cveForge/CVE-2026-121810](https://github.com/cveForge/CVE-2026-121810)
+
+### CVE-2026-121827 (2026-12-04)
+
+<code>ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.
+</code>
+
+- [foxcornlab/applications-manager-scanner](https://github.com/foxcornlab/applications-manager-scanner)
 
 ### CVE-2026-121971 (2026-11-04)
 
@@ -30770,6 +30802,20 @@
 
 - [rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961)
 
+### CVE-2026-144337 (2026-12-04)
+
+<code>osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name survives sanitization and is stored as active markup. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping. Attackers can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket, allowing them to read the CSRF token and create a persistent, attacker-controlled administrator account.
+</code>
+
+- [rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket)
+
+### CVE-2026-144408 (2026-12-03)
+
+<code>Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 and 12.0.0-alpha.4 until 12.0.0-alpha.10, sanitizeTranslatedHtml() in packages/shared/src/sanitize.ts fails to inspect a javascript: URL when escapeParameter is enabled and an attacker-controlled translation ends with an unterminated href or src attribute value. When that translation is rendered as HTML during SSR, the browser continues tokenizing the value into later page markup, closes it at a later quote, and emits the element with the executable URL. This can cause stored XSS in the application origin, including an iframe variant that needs no user interaction. Client-only innerHTML fragment parsing is not affected because the incomplete tag is dropped at the end of the fragment. This issue is fixed in versions 11.4.19 and 12.0.0-alpha.10.
+</code>
+
+- [googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408)
+
 ### CVE-2026-144409 (2026-12-03)
 
 <code>Vue I18n is the internationalization plugin for Vue.js. From 7.0.0 until 11.4.14 and from 12.0.0-alpha.1 until 12.0.0-alpha.5, locale-indexed merge and setter APIs use attacker-controlled locale names without requiring own properties or rejecting names inherited from Object.prototype. In modern releases, mergeLocaleMessage() can write into Object.prototype through the special double-underscore proto accessor. The related setters can replace the prototype of shared message or format containers through the double-underscore proto accessor, allowing cross-instance or cross-request resource injection. Applications that pass untrusted locale values or locale-keyed resource objects can experience prototype pollution, built-in modification, denial of service, bypassed checks, or stronger gadget-dependent effects. This issue is fixed in versions 11.4.14 and 12.0.0-alpha.5.
@@ -30790,6 +30836,13 @@
 </code>
 
 - [D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438)
+
+### CVE-2026-144944 (2026-12-04)
+
+<code>Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permissions, but without access to all projects, to bypass project-level access checks. The create, update, and delete methods call the access check with a project ID of 0, which the check treats as authorized, instead of validating the attendee's actual project. Attackers with a valid low-privilege API token can create, modify, and delete event attendees in private projects they cannot read, and can move attendees into a project they can access to expose private notes, resulting in unauthorized data disclosure, persistent unauthorized modification, and deletion of other users' project data.
+</code>
+
+- [rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
