@@ -7181,6 +7181,13 @@
 - [mbanyamer/CVE-2026-26030-Microsoft-Semantic-Kernel-1.39.4-RCE](https://github.com/mbanyamer/CVE-2026-26030-Microsoft-Semantic-Kernel-1.39.4-RCE)
 - [InertFluid/sk-cve-2026-26030-lab](https://github.com/InertFluid/sk-cve-2026-26030-lab)
 
+### CVE-2026-26048 (2026-02-20)
+
+<code>The Wi-Fi router is vulnerable to de-authentication attacks due to the \nabsence of management frame protection, allowing forged deauthentication\n and disassociation frames to be broadcast without authentication or \nencryption. An attacker can use this to cause unauthorized disruptions \nand create a denial-of-service condition.
+</code>
+
+- [crdiazo/Proyecto-Redes-de-Computadores](https://github.com/crdiazo/Proyecto-Redes-de-Computadores)
+
 ### CVE-2026-26080 (2026-07-20)
 
 <code>HAProxy Community Edition 3.2.x through 3.3.x before 3.3.3 can enter a loop or crash because varint is mishandled. HAProxy Enterprise and ALOHA are also affected.
@@ -8030,7 +8037,7 @@
 - [PtechAmanja/CVE-2026-29000-pac4j-jwt-auth-bypass](https://github.com/PtechAmanja/CVE-2026-29000-pac4j-jwt-auth-bypass)
 - [ClayOfGilgamesh/CVE-2026-29000](https://github.com/ClayOfGilgamesh/CVE-2026-29000)
 - [0xW1LD/CVE-2026-29000](https://github.com/0xW1LD/CVE-2026-29000)
-- [yasirr10/CVE-2026-29000](https://github.com/yasirr10/CVE-2026-29000)
+- [heyyasir10/CVE-2026-29000](https://github.com/heyyasir10/CVE-2026-29000)
 - [Gajraj238/CVE-2026-29000](https://github.com/Gajraj238/CVE-2026-29000)
 - [cipher1x1/CVE-2026-29000](https://github.com/cipher1x1/CVE-2026-29000)
 - [jake-young-dev/CVE-2026-29000](https://github.com/jake-young-dev/CVE-2026-29000)
@@ -12051,6 +12058,7 @@
 - [ChaskarVinit/nginx-rift-cve-2026-42945-lab](https://github.com/ChaskarVinit/nginx-rift-cve-2026-42945-lab)
 - [basesixtythree/B63-POC-CVE-2026-42945](https://github.com/basesixtythree/B63-POC-CVE-2026-42945)
 - [cveForge/CVE-2026-42945](https://github.com/cveForge/CVE-2026-42945)
+- [Piacado/csis4450-nginx-rift](https://github.com/Piacado/csis4450-nginx-rift)
 
 ### CVE-2026-42978 (2026-06-09)
 
@@ -12372,6 +12380,8 @@
 - [felix021/ghostlock](https://github.com/felix021/ghostlock)
 - [Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP)
 - [Dytchem/honor-pad-v8pro-gms](https://github.com/Dytchem/honor-pad-v8pro-gms)
+- [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)
+- [LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19471,6 +19481,13 @@
 
 - [abraxas/CVE-2026-82226](https://github.com/abraxas/CVE-2026-82226)
 
+### CVE-2026-82270 (2026-08-28)
+
+<code>Portkey AI Gateway through 1.15.2 contains a server-side request forgery vulnerability in the /v1/proxy/* route that lacks requestValidator middleware. Attackers can set the x-portkey-custom-host header to internal addresses and forward requests with Authorization headers to reach internal services and exfiltrate provider API keys.
+</code>
+
+- [Teycir/portkey-gateway-cve](https://github.com/Teycir/portkey-gateway-cve)
+
 ### CVE-2026-82286 (2026-08-28)
 
 <code>gpt-crawler through 1.5.1 fails to validate the outputFileName parameter in the POST /crawl endpoint, allowing unauthenticated attackers to write arbitrary files to any filesystem path. Attackers can supply absolute paths or parent-directory segments to overwrite existing files with content sourced from attacker-controlled URLs.
@@ -21783,6 +21800,8 @@
 - [Krittzer/rmg-payloads-e1s-dzf2](https://github.com/Krittzer/rmg-payloads-e1s-dzf2)
 - [brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root)
 - [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
+- [mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern)
+- [faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21923,6 +21942,7 @@
 
 - [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)
 - [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
+- [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -22024,6 +22044,7 @@
 - [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
+- [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -22568,6 +22589,13 @@
 </code>
 
 - [hyderpwn/CVE-aisoc](https://github.com/hyderpwn/CVE-aisoc)
+
+### CVE-2026-103085 (2026-10-05)
+
+<code>Improper Access Control vulnerability in WP User Manager WP User Manager wp-user-manager allows Privilege Abuse.This issue affects WP User Manager: from n/a through 2.9.20.
+</code>
+
+- [pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager)
 
 ### CVE-2026-103355 (2026-10-04)
 
@@ -23785,7 +23813,6 @@
 - [adamtamenne/php2shell-lab](https://github.com/adamtamenne/php2shell-lab)
 - [Liam-G/php2shell-audit](https://github.com/Liam-G/php2shell-audit)
 - [luivc1/php-vuln-responder](https://github.com/luivc1/php-vuln-responder)
-- [maikbehring/php-notbetrieb](https://github.com/maikbehring/php-notbetrieb)
 - [the-berlin/bitrixvm-php-hotfix](https://github.com/the-berlin/bitrixvm-php-hotfix)
 - [SPOTWHALE/php2shell-check](https://github.com/SPOTWHALE/php2shell-check)
 - [denizkoekden/php56-el-backports](https://github.com/denizkoekden/php56-el-backports)
@@ -23862,7 +23889,6 @@
 - [exception0x876/php74-el7-patched](https://github.com/exception0x876/php74-el7-patched)
 - [FranklinF25/php2shell](https://github.com/FranklinF25/php2shell)
 - [codesource/cve-check](https://github.com/codesource/cve-check)
-- [JVCSampaio/php2shell-hardening](https://github.com/JVCSampaio/php2shell-hardening)
 - [hoehyeonlab/php-cve-2026-109618-check](https://github.com/hoehyeonlab/php-cve-2026-109618-check)
 - [skwirrel/php-cve-2026-109618-check](https://github.com/skwirrel/php-cve-2026-109618-check)
 - [1amrahul/php2shell-cve-2026-109618-cve-2026-109619](https://github.com/1amrahul/php2shell-cve-2026-109618-cve-2026-109619)
@@ -24048,7 +24074,6 @@
 - [tuwiliyt/cve-2026-109618](https://github.com/tuwiliyt/cve-2026-109618)
 - [seguridadentrerios/CVE-2026-109618-CVE-2026-109619](https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619)
 - [hyderoo/php2shell-check](https://github.com/hyderoo/php2shell-check)
-- [Shadow-Pixxxel/php-advanced-hunting](https://github.com/Shadow-Pixxxel/php-advanced-hunting)
 - [brentmartinmiller/php2shell-check](https://github.com/brentmartinmiller/php2shell-check)
 - [louzaonet/php2shell_hunt](https://github.com/louzaonet/php2shell_hunt)
 - [Certbn/PHP2Shell-CVE-2026-109618-CVE-2026-109619-](https://github.com/Certbn/PHP2Shell-CVE-2026-109618-CVE-2026-109619-)
@@ -28654,6 +28679,13 @@
 
 - [cveForge/CVE-2026-133185](https://github.com/cveForge/CVE-2026-133185)
 
+### CVE-2026-133199 (2026-11-20)
+
+<code>Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group.\n\n\n\nTo remediate this issue, users should upgrade to version 2.9.5 or later.
+</code>
+
+- [sarath-krishna-prasad/ssosync-reuse-audit](https://github.com/sarath-krishna-prasad/ssosync-reuse-audit)
+
 ### CVE-2026-133202 (2026-11-26)
 
 <code>In Revive Adserver through 6.0.9, an authenticated manager with access to two advertisers can associate a conversion tracker owned by one advertiser with a campaign owned by the other. The tracker-campaign page checks access to each object but does not verify that their actual owners match. The resulting association can expose the first advertiser's tracker name and identifier in the second advertiser's restricted conversion report.
@@ -30688,6 +30720,13 @@
 
 - [Xeyalm/CVE-2026-139877](https://github.com/Xeyalm/CVE-2026-139877)
 
+### CVE-2026-139978 (2026-12-01)
+
+<code>A vulnerability was determined in Statamic CMS up to 6.43.1. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Control Panel Files Fieldtype Handler. This manipulation causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [capivara-research/CVE-2026-139978](https://github.com/capivara-research/CVE-2026-139978)
+
 ### CVE-2026-139995
 - [googlesky/CVE-2026-139995](https://github.com/googlesky/CVE-2026-139995)
 
@@ -31023,12 +31062,61 @@
 
 - [rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr)
 
+### CVE-2026-145240 (2026-12-04)
+
+<code>Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, sidecar TPROXY mode placed the RELATED,ESTABLISHED conntrack fast path in ISTIO_INBOUND before redirection to Envoy port 15006. Reusing the same source IP and port for a new connection to the same destination, and therefore the same full 4-tuple, while a closed connection remains under nf_conntrack_tcp_timeout_close makes the new SYN match the stale entry and jump to ISTIO_DIVERT, delivering plaintext directly to the application without STRICT mTLS or AuthorizationPolicy enforcement. This issue is fixed in versions 1.30.8 and 1.31.4.
+</code>
+
+- [googlesky/CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240)
+
 ### CVE-2026-145364 (2026-12-04)
 
 <code>Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, an operator-precedence error in convertPeerAuthentication() in pilot/pkg/serviceregistry/ambient/authorization.go omitted the workload-policy-unset guard from the mesh-level STRICT check. When a workload-level PeerAuthentication is PERMISSIVE or DISABLE with portLevelMtls: STRICT, the namespace has no STRICT policy, and the root-namespace mesh policy is STRICT, the converter can leave a dangling policy reference and let ztunnel accept plaintext on the port configured for mTLS. This issue is fixed in versions 1.30.8 and 1.31.4.
 </code>
 
 - [googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364)
+
+### CVE-2026-145366 (2026-12-04)
+
+<code>Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, ExtractIDsFromSAN in security/pkg/pki/util/san.go matched GeneralName tag number 6 without checking the ASN.1 class or constructed bit and treated unmapped tags as DNS identities. With an external signer that authorizes the legitimate URI but copies the entire SAN into the leaf certificate, an application-class 0x46, constructed 0xa6, or spiffe:// value in a dNSName or rfc822Name slot can add an identity that the signer and TLS layer do not see but the istiod client-certificate authenticator consumes. Ztunnel specifically decodes constructed 0xa6 as a second URI identity. The forged identity can cross namespaces and expose protected TLS private keys, including a reachable mesh signing key; the built-in Istio CA and plugged-in cacerts are not affected. This issue is fixed in versions 1.30.9, 1.31.5, and 1.32.1.
+</code>
+
+- [googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366)
+
+### CVE-2026-145800 (2026-12-06)
+
+<code>gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim filter in lib/gensio_msgdelim.c that allows unauthenticated remote peers to write past the read buffer due to a CRC size mismatch. Attackers can send a message 2 bytes longer than readbuf to overwrite heap chunk metadata before CRC validation, causing the process to abort when the filter is freed.
+</code>
+
+- [D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800)
+
+### CVE-2026-145801 (2026-12-06)
+
+<code>gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in lib/gensio_mux.c that allows remote peers to read heap memory by closing a mux channel mid-write. Attackers can stall reading until a message is in flight then send MUX_CLOSE_CHANNEL, receiving up to 64 KB of heap memory before an assertion crash.
+</code>
+
+- [D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801)
+
+### CVE-2026-145822 (2026-12-06)
+
+<code>Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by passing shell metacharacters in the directory argument. Attackers with passwordless sudo access to imagemount can inject commands via the unsanitized directory field processed by popen() as root to gain full system control.
+</code>
+
+- [D7EAD/CVE-2026-145822](https://github.com/D7EAD/CVE-2026-145822)
+
+### CVE-2026-145823 (2026-12-06)
+
+<code>Red Star OS 3.0 contains an os command injection vulnerability in the duid root daemon via a world-writable System V shared memory segment. Local attackers can write a mount-VDI command with a malicious image path containing quote-breaking command substitution to execute arbitrary commands as root.
+</code>
+
+- [D7EAD/CVE-2026-145823](https://github.com/D7EAD/CVE-2026-145823)
+
+### CVE-2026-145824 (2026-12-06)
+
+<code>Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
+</code>
+
+- [D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -36353,6 +36441,7 @@
 </code>
 
 - [Atlas-ghostshell/CVE-2025-27558_Patching](https://github.com/Atlas-ghostshell/CVE-2025-27558_Patching)
+- [crdiazo/Proyecto-Redes-de-Computadores](https://github.com/crdiazo/Proyecto-Redes-de-Computadores)
 
 ### CVE-2025-27580 (2025-04-23)
 
@@ -37414,7 +37503,6 @@
 - [razureink/cve-2025-32433-erlang_ssh_rce_reproduction](https://github.com/razureink/cve-2025-32433-erlang_ssh_rce_reproduction)
 - [Liam-Worsley/CVE-2025-32433-PoC-Analysis](https://github.com/Liam-Worsley/CVE-2025-32433-PoC-Analysis)
 - [damnkrishna/CVE-2025-32433-LAB](https://github.com/damnkrishna/CVE-2025-32433-LAB)
-- [Avinash37402/CVE-2025-32433-Erlang-OTP-SSH](https://github.com/Avinash37402/CVE-2025-32433-Erlang-OTP-SSH)
 - [Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce](https://github.com/Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce)
 - [javakhir018/jenkins-erlang-otp-cve-2025-32433](https://github.com/javakhir018/jenkins-erlang-otp-cve-2025-32433)
 
@@ -44754,7 +44842,6 @@
 
 - [watchtowrlabs/palo-alto-panos-cve-2024-0012](https://github.com/watchtowrlabs/palo-alto-panos-cve-2024-0012)
 - [Sachinart/CVE-2024-0012-POC](https://github.com/Sachinart/CVE-2024-0012-POC)
-- [greaselovely/CVE-2024-0012](https://github.com/greaselovely/CVE-2024-0012)
 - [iSee857/CVE-2024-0012-poc](https://github.com/iSee857/CVE-2024-0012-poc)
 - [Gr-1m/cve-2024-0012-poc](https://github.com/Gr-1m/cve-2024-0012-poc)
 - [punitdarji/Paloalto-CVE-2024-0012](https://github.com/punitdarji/Paloalto-CVE-2024-0012)
@@ -67888,6 +67975,7 @@
 - [hrx114514x/vivo-y70s-temp-root](https://github.com/hrx114514x/vivo-y70s-temp-root)
 - [emdzej/sony-bravia-mtk-root](https://github.com/emdzej/sony-bravia-mtk-root)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)
+- [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)
 
 ### CVE-2022-22715 (2022-02-09)
 
@@ -78890,6 +78978,7 @@
 - [alexOarga/CVE-2021-40346](https://github.com/alexOarga/CVE-2021-40346)
 - [BoianEduard/CVE-2021-40346](https://github.com/BoianEduard/CVE-2021-40346)
 - [jmg0929/CVE-2021-40346](https://github.com/jmg0929/CVE-2021-40346)
+- [Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346)
 
 ### CVE-2021-40352 (2021-09-01)
 
@@ -80858,6 +80947,7 @@
 - [googlesky/CVE-2021-44228](https://github.com/googlesky/CVE-2021-44228)
 - [johnyProDev/CVE-2021-44228-Essay](https://github.com/johnyProDev/CVE-2021-44228-Essay)
 - [johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study)
+- [Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS)
 
 ### CVE-2021-44255 (2022-01-31)
 
@@ -81792,6 +81882,7 @@
 </code>
 
 - [ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452)
+- [Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis)
 
 ### CVE-2020-0453 (2020-11-10)
 
@@ -87900,6 +87991,13 @@
 - [CrackerCat/CVE-2019-2107](https://github.com/CrackerCat/CVE-2019-2107)
 - [infiniteLoopers/CVE-2019-2107](https://github.com/infiniteLoopers/CVE-2019-2107)
 
+### CVE-2019-2181 (2019-09-05)
+
+<code>In binder_transaction of binder.c in the Android kernel, there is a possible out of bounds write due to an integer overflow. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.
+</code>
+
+- [R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS)
+
 ### CVE-2019-2196 (2019-11-13)
 
 <code>In Download Provider, there is possible SQL injection. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9 Android-10Android ID: A-135269143
@@ -93918,6 +94016,7 @@
 - [Rubikcuv5/CVE-2018-10933](https://github.com/Rubikcuv5/CVE-2018-10933)
 - [SilasSpringer/CVE-2018-10933](https://github.com/SilasSpringer/CVE-2018-10933)
 - [HSw109/CVE-2018-10933](https://github.com/HSw109/CVE-2018-10933)
+- [jabue2/Cyber_Security_Project](https://github.com/jabue2/Cyber_Security_Project)
 - [bidaoui4905/CVE-2018-10933](https://github.com/bidaoui4905/CVE-2018-10933)
 - [opsifiz/CVE-2018-10933](https://github.com/opsifiz/CVE-2018-10933)
 - [K3ysTr0K3R/CVE-2018-10933](https://github.com/K3ysTr0K3R/CVE-2018-10933)
@@ -99086,6 +99185,7 @@
 - [ASUKA39/CVE-2016-5195](https://github.com/ASUKA39/CVE-2016-5195)
 - [LiEnby/PSSRoot](https://github.com/LiEnby/PSSRoot)
 - [0x3n19m4/CVE-2016-5195](https://github.com/0x3n19m4/CVE-2016-5195)
+- [jabue2/Cyber_Security_Project](https://github.com/jabue2/Cyber_Security_Project)
 - [Samuel-G3/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow](https://github.com/Samuel-G3/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow)
 - [im-mohammad-hosseini/dirtycow-lab](https://github.com/im-mohammad-hosseini/dirtycow-lab)
 - [MarioAlejos-Cs/dirtycow-lab](https://github.com/MarioAlejos-Cs/dirtycow-lab)
