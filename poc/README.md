@@ -2768,6 +2768,7 @@
 - [joaovicdev/EXPLOIT-CVE-2026-9198](https://github.com/joaovicdev/EXPLOIT-CVE-2026-9198)
 - [Riftweld/langflow-cve-2026-9198](https://github.com/Riftweld/langflow-cve-2026-9198)
 - [Edward-w-Jack/CVE-2026-9198](https://github.com/Edward-w-Jack/CVE-2026-9198)
+- [RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit)
 
 ### CVE-2026-9254 (2026-08-24)
 
@@ -3680,6 +3681,13 @@
 
 - [murrez/CVE-2026-13249](https://github.com/murrez/CVE-2026-13249)
 
+### CVE-2026-13341 (2026-07-03)
+
+<code>A vulnerability exists in the Kong Konnect Model Context Protocol (MCP) server prior to version 1.0.0, which could allow a remote attacker to perform an indirect prompt injection attack and execute unintended API requests.
+</code>
+
+- [cokovali10-sketch/BlackBoxGate](https://github.com/cokovali10-sketch/BlackBoxGate)
+
 ### CVE-2026-13355 (2026-09-22)
 
 <code>The Meta Box AIO plugin for WordPress is vulnerable to Privilege Escalation to Administrator in versions up to, and including, 3.11.0. This is due to a chained flaw: the populate_via_query_string() function in the mb-frontend-submission component unconditionally overrides the form's target object_id from the GET parameter 'rwmb_frontend_field_object_id' without any authorization check, and Form::process() lacks the user_can_edit() check present in render(), allowing unauthenticated attackers to overwrite the post_content of any page with an arbitrary shortcode via wp_update_post(); the mb-user-profile component then directly trusts the 'role' and 'auto_login' shortcode attributes in the injected [mb_user_profile_register] shortcode with no role validation. This makes it possible for unauthenticated attackers to elevate their privileges to Administrator. The standalone plugins Meta Box Frontend Submission (in versions up to 4.5.6) and Meta Box User Profile (versions up to 3.11.0) are also affected.
@@ -4396,6 +4404,13 @@
 - [Nxploited/CVE-2026-18366](https://github.com/Nxploited/CVE-2026-18366)
 - [ghostpels/CVE-2026-18366](https://github.com/ghostpels/CVE-2026-18366)
 - [katranSefa/CVE-2026-18366](https://github.com/katranSefa/CVE-2026-18366)
+
+### CVE-2026-18407 (2026-12-10)
+
+<code>node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges.
+</code>
+
+- [hashgraph-online/wkhtmltopdf-18407-command-injection](https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection)
 
 ### CVE-2026-18431 (2026-08-26)
 
@@ -6176,7 +6191,7 @@
 </code>
 
 - [Augmaster/POC-CVE-2026-23520](https://github.com/Augmaster/POC-CVE-2026-23520)
-- [cypher-21/CVE-2026-23520](https://github.com/cypher-21/CVE-2026-23520)
+- [parosh-sec/CVE-2026-23520](https://github.com/parosh-sec/CVE-2026-23520)
 
 ### CVE-2026-23524 (2026-01-21)
 
@@ -12463,6 +12478,9 @@
 - [caoyang202245-ui/jad-al80-research](https://github.com/caoyang202245-ui/jad-al80-research)
 - [haruka-30/HLK-AL10---CVE-2026-43499](https://github.com/haruka-30/HLK-AL10---CVE-2026-43499)
 - [bxffhss/iqoo-z6-temp-root](https://github.com/bxffhss/iqoo-z6-temp-root)
+- [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
+- [seele0019/CVE-2026-43499-HBN-AL10-KernelSU](https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU)
+- [ZhengWill/GhostLock-HonorFne](https://github.com/ZhengWill/GhostLock-HonorFne)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -12551,6 +12569,13 @@
 </code>
 
 - [jvidhan/cve-2026-43687](https://github.com/jvidhan/cve-2026-43687)
+
+### CVE-2026-43689 (2026-09-14)
+
+<code>A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, visionOS 27. A malicious app may be able to gain root privileges.
+</code>
+
+- [glizzy5oblin/rev0ke](https://github.com/glizzy5oblin/rev0ke)
 
 ### CVE-2026-43720 (2026-06-29)
 
@@ -19072,7 +19097,7 @@
 <code>Sliver is a command and control framework. Prior to 1.7.6, an HTTP(S) listener using the PNG encoder accepts attacker-controlled PNG dimensions without an effective decoded-size or pixel limit in util/encoders/images.go, while the listener nonce space implemented in server/encoders/encoders.go is small enough to search remotely. An unauthenticated attacker who identifies a valid nonce can submit a highly compressed image to PNGEncoder.Decode, where it expands during png.Decode, exhausting server memory and causing a complete loss of availability. This vulnerability is fixed in 1.7.6.
 </code>
 
-- [Squ1shification/PNGboomer-CVE-2026-77622](https://github.com/Squ1shification/PNGboomer-CVE-2026-77622)
+- [Squ1shification/PNGbomb](https://github.com/Squ1shification/PNGbomb)
 
 ### CVE-2026-77635 (2026-08-24)
 
@@ -20705,6 +20730,7 @@
 
 - [crisprss/CVE-2026-88235](https://github.com/crisprss/CVE-2026-88235)
 - [wa6n3r/CVE-2026-88235](https://github.com/wa6n3r/CVE-2026-88235)
+- [araizcorp/CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)
 
 ### CVE-2026-88533
 - [HEMLOCK-LYK/CVE-2026-88533](https://github.com/HEMLOCK-LYK/CVE-2026-88533)
@@ -20848,6 +20874,14 @@
 </code>
 
 - [oscerd/CVE-2026-88901](https://github.com/oscerd/CVE-2026-88901)
+
+### CVE-2026-88965 (2026-12-09)
+
+<code>Grafana's signup completion endpoint did not verify that the caller controlled the email address supplied in the request. On an instance where user signup is enabled, an unauthenticated attacker could complete signup for an address they did not control: no verification code was required unless email verification was enabled, and when it was, a code previously issued for that address was accepted even if it had already been used or revoked. Where a pending organization invitation existed for that address, the attacker was granted the invited role, up to Organization Administrator, in the inviting organization without possessing the invitation code, and received an authenticated session in the same response. Where the new account already belonged to the inviting organization, the invitation was consumed without granting any role, so the intended recipient could no longer accept it. Instances where user signup is disabled, which is the default configuration, are not affected.
+</code>
+
+- [ex-cal1bur/CVE-2026-88965](https://github.com/ex-cal1bur/CVE-2026-88965)
+- [hashgraph-online/grafana-88965-signup-invite-bypass](https://github.com/hashgraph-online/grafana-88965-signup-invite-bypass)
 
 ### CVE-2026-88996 (2026-09-25)
 
@@ -20995,6 +21029,7 @@
 </code>
 
 - [HORKimhab/CVE-2026-90898](https://github.com/HORKimhab/CVE-2026-90898)
+- [hashgraph-online/bifrost-90898-gateway-campaign](https://github.com/hashgraph-online/bifrost-90898-gateway-campaign)
 
 ### CVE-2026-90907 (2026-09-29)
 
@@ -21718,6 +21753,13 @@
 - [afterexam/vuln-repro](https://github.com/afterexam/vuln-repro)
 - [hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection](https://github.com/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection)
 
+### CVE-2026-95858 (2026-12-09)
+
+<code>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. From 0.16.1 until 0.19.2, the remote transport can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface, and its Host and Origin checks do not authenticate non-browser clients because those clients control the headers. A network-adjacent unauthenticated caller can invoke the /mcp tools with the server-held organization Personal API Token, including submitting arbitrary pipeline configuration, resulting in code execution in the organization CI environment with access to CI secrets and OIDC identity. This issue is fixed in version 0.19.2.
+</code>
+
+- [googlesky/CVE-2026-95858](https://github.com/googlesky/CVE-2026-95858)
+
 ### CVE-2026-96054 (2026-11-10)
 
 <code>Heap-based buffer overflow in Microsoft Color Management allows an unauthorized attacker to execute code locally.
@@ -22274,6 +22316,7 @@
 - [Agency-Tool-Company/jetson-cve-2026-98432](https://github.com/Agency-Tool-Company/jetson-cve-2026-98432)
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
+- [SonaCreator216/Rootbeer-Mochi](https://github.com/SonaCreator216/Rootbeer-Mochi)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -22314,6 +22357,7 @@
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Save the event file instead of the compatible histogram\n\ncreate_field_var_hist() creates a histogram on the matched event to\nsupply a field variable, and records it on the target so it can be torn\ndown later:\n\n</code>
 
+- [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)
 - [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)
 - [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
@@ -22396,6 +22440,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Fix Use-After-Free in wacom_bamboo_pad\n\nwacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly\nrelative to wacom_remove_shared_data() which nullifies it.  This\ncan lead to a Use-After-Free if the sibling device is removed while\nevents are being processed.\n\nResolve this by introducing RCU protection for pen and touch\npointers:\n\n - Annotate 'pen' and 'touch' in wacom_shared struct with __rcu.\n - Wrap lockless readers in wacom_bamboo_pad_pen_event() with\n   rcu_read_lock() and rcu_dereference().\n - Update writers in wacom_sys.c using rcu_assign_pointer().\n - Use rcu_dereference_protected for comparisons under\n   wacom_udev_list_lock.\n - Also use rcu_access_pointer in wacom_sibling_pending() and\n   wacom_mode_change_work() to avoid warnings (while lockless access in\n   the latter remains a pre-existing issue).
 </code>
 
+- [Yunnijian/CVE-2026-99490](https://github.com/Yunnijian/CVE-2026-99490)
 - [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)
 - [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)
 
@@ -22425,6 +22470,7 @@
 - [xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot)
 - [imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491)
 - [Dounx/pico-box](https://github.com/Dounx/pico-box)
+- [KrisTHL181/diting-temp-root](https://github.com/KrisTHL181/diting-temp-root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23592,6 +23638,10 @@
 - [cve-2026-105519/cve-2026-105519](https://github.com/cve-2026-105519/cve-2026-105519)
 - [covertswarmlabs/IIS-Vuln-Patch-Check](https://github.com/covertswarmlabs/IIS-Vuln-Patch-Check)
 - [valystrum/Valystrum-CVE-2026-105519-Hunt](https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt)
+- [3tternp/CVE-2026-105519-IIS-Checker](https://github.com/3tternp/CVE-2026-105519-IIS-Checker)
+- [litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check)
+- [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
+- [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -24219,6 +24269,8 @@
 
 - [ms5573/puparazee](https://github.com/ms5573/puparazee)
 - [AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io)
+- [Nancyk57/php2shell-ioc](https://github.com/Nancyk57/php2shell-ioc)
+- [Nancyk57/nancyk57.github.io](https://github.com/Nancyk57/nancyk57.github.io)
 - [corelight/php2shell-detect](https://github.com/corelight/php2shell-detect)
 - [zhaoboy9692/CVE-2026-109618](https://github.com/zhaoboy9692/CVE-2026-109618)
 - [zhaoboy9692/CVE-2026-109618_](https://github.com/zhaoboy9692/CVE-2026-109618_)
@@ -25305,6 +25357,7 @@
 
 - [coboliqcom/cve-2026-111182-orjson-safe-rust](https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust)
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
+- [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -25738,6 +25791,7 @@
 
 - [MchinaMd57764/CVE-2026-112706-CoreMedia-fd-leak](https://github.com/MchinaMd57764/CVE-2026-112706-CoreMedia-fd-leak)
 - [794pn2s6fh-hub/CVE-2026-112706-apple-watch](https://github.com/794pn2s6fh-hub/CVE-2026-112706-apple-watch)
+- [DanMianBenMian/CoreMediaPoC](https://github.com/DanMianBenMian/CoreMediaPoC)
 
 ### CVE-2026-112816 (2026-10-30)
 
@@ -26767,6 +26821,13 @@
 
 - [al4n4n/CVE-2026-118306](https://github.com/al4n4n/CVE-2026-118306)
 
+### CVE-2026-118368 (2026-11-11)
+
+<code>Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX item-import workflow. An authenticated Manager can import an item whose name contains HTML. When another authenticated user selects that item while creating a document, Akaunting places the stored name in an invoice or bill line item through Vue v-html, causing attacker-controlled markup to execute in the victim's Akaunting origin.
+</code>
+
+- [k2nguts/akaunting-3.3.0-stored-xss](https://github.com/k2nguts/akaunting-3.3.0-stored-xss)
+
 ### CVE-2026-118378 (2026-10-28)
 
 <code>Tabularis before 0.28.0 contains an SQL injection vulnerability in its SQLite driver that allows MCP clients to execute stacked statements by supplying a crafted table_name to the describe_table tool. Attackers, including AI agents steered by untrusted content, can close the quoted PRAGMA argument and append statements to read, modify, or drop SQLite data, bypassing read-only mode and write approval.
@@ -27286,7 +27347,7 @@
 
 ### CVE-2026-120972 (2026-12-11)
 
-<code>A **missing check** of the session user during SMB reauthentication has been found in the smbd_smb2_reauth_generic_return() function in smb2_sesssetup.c of the SMB file server in the **Samba** package. This occurs because reauthentication keeps the session the first client opened and assigns that session to the user from the new login. A network attacker can open an anonymous session on the file server without an account. The victim has to connect to an SMB or HTTP server that the attacker controls. While that connection is still in progress, the attacker forwards the victim's NTLM login to the file server and submits it as a reauthentication of the session the attacker already opened, without learning the victim's password. The attacker can also do this with Kerberos login that the victim's client produces for this file server, and the attacker can submit that login in the same reauthentication. The server then treats the session as the victim, including when the victim is an administrator. The attacker can read, change, create, and delete that victim's files. When the attacker has victim's domain administrator login, the attacker can also disconnect the other clients of the file server. Those clients can connect again. The attacker cannot stop the file server.
+<code>A **missing check** of the session user during SMB reauthentication has been found in the smbd_smb2_reauth_generic_return() function in smb2_sesssetup.c of the SMB file server in the **Samba** package. This occurs because reauthentication keeps the session the first client opened and assigns that session to the user from the new login. A network attacker can open an anonymous session on the file server without an account. The victim has to connect to an SMB or HTTP server that the attacker controls. While that connection is still in progress, the attacker forwards the victim's NTLM login to the file server and submits it as a reauthentication of the session the attacker already opened, without learning the victim's password. The attacker can also do this with Kerberos login that the victim client produces for this file server, and the attacker can submit that login in the same reauthentication. The server then treats the attacker's session as the victim, including when the victim is an administrator. The attacker can read, change, create, and delete that victim's files. When the attacker has victim's domain administrator login, the attacker can also disconnect the other clients of the file server. Those clients can connect again. The attacker cannot stop the file server.
 </code>
 
 - [hashgraph-online/cve-2026-120972-samba-session-reauthentication](https://github.com/hashgraph-online/cve-2026-120972-samba-session-reauthentication)
@@ -30463,7 +30524,7 @@
 
 ### CVE-2026-135173 (2026-11-23)
 
-<code>PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability that allows attackers to crash applications by supplying crafted PDF documents with self-referencing AcroForm /Kids or deeply nested marked content. Attackers can trigger an uncatchable StackOverflowException in AcroFormFactory.GetAcroField or Page.GetOptionalContentsRecursively, terminating any process reading form fields or optional content.
+<code>UglyToad PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability in AcroFormFactory.GetAcroField that allows attackers to crash applications by supplying self-referencing AcroForm field /Kids entries. Attackers can craft PDFs with cyclic or deeply nested form fields that trigger an uncatchable StackOverflowException, terminating any process reading form fields through PdfDocument.TryGetForm.
 </code>
 
 - [googlesky/CVE-2026-135173](https://github.com/googlesky/CVE-2026-135173)
@@ -30757,13 +30818,6 @@
 </code>
 
 - [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
-
-### CVE-2026-135414 (2026-11-24)
-
-<code>Server-side request forgery in Amazon OpenSearch Service service software before R20260720 might allow an authenticated user with permission to manage snapshots to make the service send requests to network destinations of their choosing via the snapshot repository endpoint setting. This issue is addressed in service software R20260720. Customers should update their domains to R20260720 or later.
-</code>
-
-- [HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF)
 
 ### CVE-2026-135436 (2026-11-23)
 
@@ -31271,6 +31325,15 @@
 
 - [googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139)
 
+### CVE-2026-136270 (2026-12-08)
+
+<code>The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
+</code>
+
+- [Ssss4562/cve-2026-136270-poc](https://github.com/Ssss4562/cve-2026-136270-poc)
+- [suominen/CVE-2026-136270](https://github.com/suominen/CVE-2026-136270)
+- [dexteon/CVE-2026-136270-poc](https://github.com/dexteon/CVE-2026-136270-poc)
+
 ### CVE-2026-136351 (2026-12-02)
 
 <code>Joomla Extension - joomshaper.com - Unauthenticated disclosure of guest order details in payment success task in Easy Store extension 1.0.0-3.1.1 - The payment success task returned the access token of any guest order for a request-supplied order ID, allowing unauthenticated users to read the guest customer's name, address, email address, phone number and order contents.
@@ -31553,6 +31616,7 @@
 - [GabinFqt/CVE-2026-137827-nuclei](https://github.com/GabinFqt/CVE-2026-137827-nuclei)
 - [superslop/CVE-2026-137827](https://github.com/superslop/CVE-2026-137827)
 - [hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes](https://github.com/hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes)
+- [suominen/CVE-2026-137827](https://github.com/suominen/CVE-2026-137827)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -31859,6 +31923,14 @@
 </code>
 
 - [hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass](https://github.com/hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass)
+- [foxcornlab/netscaler-scanner](https://github.com/foxcornlab/netscaler-scanner)
+
+### CVE-2026-141128 (2026-12-09)
+
+<code>Description\n\n\nNGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and the connection transitions to HTTP keepalive, NGINX may replace the handler and repurpose the connection data pointer for keepalive processing. When NGINX later restores and invokes the previously saved stale write handler, it may be called with a connection data pointer of an unexpected type. This vulnerability may allow a remote unauthenticated attacker to cause the NGINX worker process to restart.\n\n\n\nImpact\n\n\nThis vulnerability may allow an \n\nunauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+</code>
+
+- [suominen/CVE-2026-141128](https://github.com/suominen/CVE-2026-141128)
 
 ### CVE-2026-141380
 - [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
@@ -32078,6 +32150,7 @@
 - [ikow/nemesiis-poc](https://github.com/ikow/nemesiis-poc)
 - [MHT-LAB/nemesiis-cve-2026-142748](https://github.com/MHT-LAB/nemesiis-cve-2026-142748)
 - [Ta0ing/EMN_NemesIIS](https://github.com/Ta0ing/EMN_NemesIIS)
+- [CaptainAI-Labs/CVE-2026-142748-public](https://github.com/CaptainAI-Labs/CVE-2026-142748-public)
 - [ukmihiran/CVE-2026-142748-NemesIIS-PoC](https://github.com/ukmihiran/CVE-2026-142748-NemesIIS-PoC)
 - [Jinxia62/NemesIIS-Detector](https://github.com/Jinxia62/NemesIIS-Detector)
 - [AustinTechnology/nemesiis-fleet-check](https://github.com/AustinTechnology/nemesiis-fleet-check)
@@ -32172,7 +32245,7 @@
 - [D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting](https://github.com/D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting)
 - [hashgraph-online/cve-2026-142748-nemesiis-iis-rce](https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce)
 - [Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR](https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR)
-- [ZSHYSRC/POC_CVE-2026-142748](https://github.com/ZSHYSRC/POC_CVE-2026-142748)
+- [lubansec/CVE-2026-142748_GUI](https://github.com/lubansec/CVE-2026-142748_GUI)
 - [pjcampbe11/nemesiis-detection](https://github.com/pjcampbe11/nemesiis-detection)
 - [cloudek-hosting-team/nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)
 - [Salehswt/Hunt-NemesIISBleedPass](https://github.com/Salehswt/Hunt-NemesIISBleedPass)
@@ -32188,7 +32261,27 @@
 - [mattm225/IIS_Security_Check](https://github.com/mattm225/IIS_Security_Check)
 - [HS4Solutions/CVE-2026-142748-NemesIIS-Scanner](https://github.com/HS4Solutions/CVE-2026-142748-NemesIIS-Scanner)
 - [cloud-secure-ai/nemesiis-machine-key-rotation](https://github.com/cloud-secure-ai/nemesiis-machine-key-rotation)
+- [zeallag/NemesIISChecker](https://github.com/zeallag/NemesIISChecker)
+- [dexteon/CVE-2026-142748-poc](https://github.com/dexteon/CVE-2026-142748-poc)
+- [r4vencrane/Zero-NemesIIS](https://github.com/r4vencrane/Zero-NemesIIS)
+- [Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-](https://github.com/Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-)
+- [sardine-web/nemesiis-CVE-2026-142748](https://github.com/sardine-web/nemesiis-CVE-2026-142748)
+- [lubansec/CVE-2026-142748_CVE-2026-105519_GUI](https://github.com/lubansec/CVE-2026-142748_CVE-2026-105519_GUI)
+- [Tokami05/NemesIIS-CVE-2026-142748](https://github.com/Tokami05/NemesIIS-CVE-2026-142748)
+- [Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper](https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper)
+- [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS)
 - [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
+- [ZafranYusof/nemes-iis-toolkit](https://github.com/ZafranYusof/nemes-iis-toolkit)
+- [secdev02/IISniper](https://github.com/secdev02/IISniper)
+- [l3tchupkt/NemesIIS-CVE-2026-142748](https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748)
+- [Tenrion618/nemesiis-poc-audit](https://github.com/Tenrion618/nemesiis-poc-audit)
+- [NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix](https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix)
+- [RekhanshRajput/CVE-2026-142748-IIS](https://github.com/RekhanshRajput/CVE-2026-142748-IIS)
+- [davisdre/cve-2026-142748-az-checker](https://github.com/davisdre/cve-2026-142748-az-checker)
+- [kediadz/IIS-Shield](https://github.com/kediadz/IIS-Shield)
+- [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
+- [renmizo/msf_nemesiis](https://github.com/renmizo/msf_nemesiis)
+- [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32221,6 +32314,13 @@
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 
+### CVE-2026-143951 (2026-12-09)
+
+<code>A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_SERIAL header. libdbus may treat that forged message as a legitimate reply. Depending on the service, this can allow bypass of authorization checks such as polkit and lead to privilege escalation or loss of confidentiality and integrity.
+</code>
+
+- [suominen/CVE-2026-143951](https://github.com/suominen/CVE-2026-143951)
+
 ### CVE-2026-143961 (2026-12-03)
 
 <code>Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through the foodle_id parameter of the foodle_copy_non_voters_to_tooltip AJAX action. Attackers can append boolean or time-based SQL to the unquoted numeric query context to extract database contents such as WordPress user password hashes.
@@ -32234,6 +32334,13 @@
 </code>
 
 - [rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket)
+
+### CVE-2026-144346 (2026-12-11)
+
+<code>The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its 'ID' or 'meta' fields; supplying a non-empty integer 'ID' routes Appointment_Model::save() to update_appointment(), which calls maybe_unserialize() on each attacker-controlled meta value (includes/resources/appointment-model.php:448) — a live object-injection sink. This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site; where such a gadget is present (e.g. GuzzleHttp\Cookie\FileCookieJar) it may allow actions such as arbitrary file deletion, sensitive data retrieval, or remote code execution depending on the chain. Preconditions: the companion plugin JetEngine must be active (JetAppointment is inert without it), and the sink is reached only after a booking that passes the form's validation (a valid, available slot) — i.e. a completed booking carrying the attacker's meta, not merely a non-empty 'ID'.
+</code>
+
+- [im0xfay/CVE-2026-144346](https://github.com/im0xfay/CVE-2026-144346)
 
 ### CVE-2026-144408 (2026-12-03)
 
@@ -32290,6 +32397,13 @@
 </code>
 
 - [rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr)
+
+### CVE-2026-144982 (2026-12-12)
+
+<code>Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic.\n\nMint installs a default partial_chain handler that returns as the trusted anchor any certificate in the server's chain whose public key matches a certificate in the trust store. When that certificate is the server's own end-entity certificate, OTP validates an empty path from it and doesn't check the hostname. A client that trusts an end-entity certificate, for example to pin one server, therefore accepts that server for every hostname, as long as the server sends its issuer's certificate after it. The holder of that certificate's key can also sign a new certificate for any hostname with it and send the new certificate followed by the trusted one, which the handler then returns as the anchor.\n\nThis issue affects mint: from 0.1.0 before 1.12.0.
+</code>
+
+- [hashgraph-online/mint-144982-cert-validation](https://github.com/hashgraph-online/mint-144982-cert-validation)
 
 ### CVE-2026-145240 (2026-12-04)
 
@@ -32363,6 +32477,7 @@
 - [kasem545/IIS2Bleed-CVE-2026-145705](https://github.com/kasem545/IIS2Bleed-CVE-2026-145705)
 - [JW-0042/server-update-manager](https://github.com/JW-0042/server-update-manager)
 - [valystrum/Valystrum-IIS2Bleed-Hunt](https://github.com/valystrum/Valystrum-IIS2Bleed-Hunt)
+- [seifallahhomrani1/CVE-2026-145705](https://github.com/seifallahhomrani1/CVE-2026-145705)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -32459,6 +32574,14 @@
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
 - [Sable-Research/CVE-2026-147577-Private-Module](https://github.com/Sable-Research/CVE-2026-147577-Private-Module)
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
+- [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
+
+### CVE-2026-147791 (2026-12-09)
+
+<code>OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can invoke arbitrary Java methods and run operating system commands as the OpenL service account.
+</code>
+
+- [YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791)
 
 ### CVE-2026-147818 (2026-12-10)
 
@@ -32473,6 +32596,13 @@
 </code>
 
 - [hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf](https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf)
+
+### CVE-2026-148857 (2026-12-09)
+
+<code>OpenEMR before 8.6.0 contains a missing authorization vulnerability in multi_patients_finder_ajax.php and multi_patients_finder.php that lets authenticated low-privilege users access patient data. Attackers lacking the patients/demo ACL can enumerate the full roster via by-name or by-id searches, then retrieve each patient's SSN, DOB, and phone via patient-by-id.
+</code>
+
+- [N3o-Qwerty/CVE-2026-148857](https://github.com/N3o-Qwerty/CVE-2026-148857)
 
 ### CVE-2026-149029 (2026-12-09)
 
@@ -32584,6 +32714,34 @@
 </code>
 
 - [begzaad/CVE-2026-150509-poc](https://github.com/begzaad/CVE-2026-150509-poc)
+
+### CVE-2026-150603 (2026-12-12)
+
+<code>Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later install's checksum has passed, while the archive is extracted. The substituted archive is installed and run, and stays in the cache that `nvm install --offline` uses without a checksum. Exploitation requires an attacker who controls the archive downloads but not `SHASUMS256.txt`, such as a mirror (`NVM_NODEJS_ORG_MIRROR`) that serves archives from a different CDN, redirect target, or caching proxy than its checksums, and two overlapping installs of the same version, which the install lock in 0.40.7 and later prevents unless it was removed by `nvm cache clear`, taken over as stale, or deleted by hand. Version 0.42.0 downloads each archive into a new private temporary directory.
+</code>
+
+- [hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race)
+
+### CVE-2026-150649 (2026-12-12)
+
+<code>Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.
+</code>
+
+- [hashgraph-online/letta-150649-default-database](https://github.com/hashgraph-online/letta-150649-default-database)
+
+### CVE-2026-150674 (2026-12-12)
+
+<code>better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or forgetPasswordEmailOTP on accent-insensitive databases, receiving the victim's OTP to take over the account.
+</code>
+
+- [hashgraph-online/better-auth-150674-account-takeover](https://github.com/hashgraph-online/better-auth-150674-account-takeover)
+
+### CVE-2026-150683 (2026-12-12)
+
+<code>Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.
+</code>
+
+- [googlesky/CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -36380,6 +36538,7 @@
 </code>
 
 - [ELF-RC/mtk_logo_toolkit](https://github.com/ELF-RC/mtk_logo_toolkit)
+- [ELF-RC/mtk_dtbo_toolkit](https://github.com/ELF-RC/mtk_dtbo_toolkit)
 
 ### CVE-2025-21042 (2025-09-12)
 
@@ -46634,6 +46793,7 @@
 - [dopaminauta/onetwoseven-writeup](https://github.com/dopaminauta/onetwoseven-writeup)
 - [Vedantk6403/KOOBE-Guard](https://github.com/Vedantk6403/KOOBE-Guard)
 - [mc493/kshield](https://github.com/mc493/kshield)
+- [JashanVirk07/cve-2024-1086-project](https://github.com/JashanVirk07/cve-2024-1086-project)
 
 ### CVE-2024-1112 (2024-01-31)
 
@@ -47120,6 +47280,7 @@
 - [axisops/CVE-2024-3094](https://github.com/axisops/CVE-2024-3094)
 - [Skytheguy7/xz-utils-case-study](https://github.com/Skytheguy7/xz-utils-case-study)
 - [Seif-Abdelhamid/tarball-tag-audit](https://github.com/Seif-Abdelhamid/tarball-tag-audit)
+- [yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit)
 
 ### CVE-2024-3095 (2024-06-06)
 
@@ -48122,7 +48283,6 @@
 - [Symbolexe/CVE-2024-6387](https://github.com/Symbolexe/CVE-2024-6387)
 - [harshinsecurity/sentinelssh](https://github.com/harshinsecurity/sentinelssh)
 - [t3rry327/cve-2024-6387-poc](https://github.com/t3rry327/cve-2024-6387-poc)
-- [jocker2410/CVE-2024-6387_poc](https://github.com/jocker2410/CVE-2024-6387_poc)
 - [turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker](https://github.com/turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker)
 - [sms2056/CVE-2024-6387](https://github.com/sms2056/CVE-2024-6387)
 - [invaderslabs/regreSSHion-CVE-2024-6387-](https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-)
@@ -58301,6 +58461,13 @@
 
 - [lrh2000/CVE-2023-2002](https://github.com/lrh2000/CVE-2023-2002)
 
+### CVE-2023-2006 (2023-04-24)
+
+<code>A race condition was found in the Linux kernel's RxRPC network protocol, within the processing of RxRPC bundles. This issue results from the lack of proper locking when performing operations on an object. This may allow an attacker to escalate privileges and execute arbitrary code in the context of the kernel.
+</code>
+
+- [McYoloSwagHam/CVE-2023-2006](https://github.com/McYoloSwagHam/CVE-2023-2006)
+
 ### CVE-2023-2008 (2023-04-14)
 
 <code>A flaw was found in the Linux kernel's udmabuf device driver, within a fault handler. This issue occurs due to the lack of proper validation of user-supplied data, which can result in memory access past the end of an array. This may allow an attacker to escalate privileges and execute arbitrary code in the context of the kernel.
@@ -59857,6 +60024,7 @@
 - [kasnria001/pwnage24mtk](https://github.com/kasnria001/pwnage24mtk)
 - [wzy114514sb/pwnage24mtk](https://github.com/wzy114514sb/pwnage24mtk)
 - [ELF-RC/mtk_logo_toolkit](https://github.com/ELF-RC/mtk_logo_toolkit)
+- [ELF-RC/mtk_dtbo_toolkit](https://github.com/ELF-RC/mtk_dtbo_toolkit)
 
 ### CVE-2023-20768 (2023-07-04)
 
@@ -62788,6 +62956,7 @@
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)
 - [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)
+- [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)
 
 ### CVE-2023-33177 (2023-05-30)
 
@@ -63177,6 +63346,7 @@
 - [googlesky/CVE-2023-34362](https://github.com/googlesky/CVE-2023-34362)
 - [tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study)
 - [mim2021/moveit-sqli-lab](https://github.com/mim2021/moveit-sqli-lab)
+- [Seif-Abdelhamid/moveit-iis-scoper](https://github.com/Seif-Abdelhamid/moveit-iis-scoper)
 
 ### CVE-2023-34468 (2023-06-12)
 
@@ -66300,7 +66470,7 @@
 - [Theocyg/CVE-2023-46604](https://github.com/Theocyg/CVE-2023-46604)
 - [basesixtythree/B63-POC-CVE-2023-46604](https://github.com/basesixtythree/B63-POC-CVE-2023-46604)
 - [krevetkqqq/cve-2023-46604-activemq-lab](https://github.com/krevetkqqq/cve-2023-46604-activemq-lab)
-- [Abdelhalim11/CyberDefenders-OpenWire](https://github.com/Abdelhalim11/CyberDefenders-OpenWire)
+- [Abdelhalim-Mostafa/CyberDefenders-OpenWire](https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire)
 
 ### CVE-2023-46615 (2024-02-12)
 
@@ -69751,6 +69921,7 @@
 - [CyberCTF/vulhub-spring-cve-2022-22965](https://github.com/CyberCTF/vulhub-spring-cve-2022-22965)
 - [beulahhh-coder/-CVE-2022-22965-Spring4Shell](https://github.com/beulahhh-coder/-CVE-2022-22965-Spring4Shell)
 - [googlesky/CVE-2022-22965](https://github.com/googlesky/CVE-2022-22965)
+- [K3ysTr0K3R/CVE-2022-22965](https://github.com/K3ysTr0K3R/CVE-2022-22965)
 
 ### CVE-2022-22968 (2022-04-14)
 
@@ -81063,6 +81234,7 @@
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)
 - [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)
+- [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -81355,6 +81527,7 @@
 - [gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard)
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
 - [Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal)
+- [hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine)
 
 ### CVE-2021-42662 (2021-11-05)
 
@@ -81742,7 +81915,7 @@
 - [Asbawy/GrafTraverse-CVE-2021-43798](https://github.com/Asbawy/GrafTraverse-CVE-2021-43798)
 - [Okymi-X/CVE-2021-43798](https://github.com/Okymi-X/CVE-2021-43798)
 - [Lim-ahmin/CVE-2021-43798](https://github.com/Lim-ahmin/CVE-2021-43798)
-- [Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798](https://github.com/Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798)
+- [Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator)
 - [shivamg2004/-INE_Shivam_Gupta_23104003](https://github.com/shivamg2004/-INE_Shivam_Gupta_23104003)
 - [khanna419/cve-2021-43798-lab](https://github.com/khanna419/cve-2021-43798-lab)
 - [CyberCTF/vulhub-grafana-cve-2021-43798](https://github.com/CyberCTF/vulhub-grafana-cve-2021-43798)
@@ -84736,6 +84909,13 @@
 </code>
 
 - [dannyEndorTest/node-prompt-here](https://github.com/dannyEndorTest/node-prompt-here)
+
+### CVE-2020-7656 (2020-05-19)
+
+<code>jquery prior to 1.9.0 allows Cross-site Scripting attacks via the load method. The load method fails to recognize and remove &quot;&lt;script&gt;&quot; HTML tags that contain a whitespace character, i.e: &quot;&lt;/script &gt;&quot;, which results in the enclosed script logic to be executed.
+</code>
+
+- [tukiyo/jquery-1.12.4-SecPatched.js](https://github.com/tukiyo/jquery-1.12.4-SecPatched.js)
 
 ### CVE-2020-7661 (2020-06-04)
 
@@ -91135,6 +91315,7 @@
 - [chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020](https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020)
 - [Snorlyd/https-nj.gov---CVE-2019-11358](https://github.com/Snorlyd/https-nj.gov---CVE-2019-11358)
 - [isacaya/CVE-2019-11358](https://github.com/isacaya/CVE-2019-11358)
+- [tukiyo/jquery-1.12.4-SecPatched.js](https://github.com/tukiyo/jquery-1.12.4-SecPatched.js)
 
 ### CVE-2019-11395 (2019-04-21)
 
@@ -91756,6 +91937,13 @@
 </code>
 
 - [alealeluyah/CVE-2019-13292-WebERP_4.15](https://github.com/alealeluyah/CVE-2019-13292-WebERP_4.15)
+
+### CVE-2019-13358 (2019-07-05)
+
+<code>lib/DocumentToText.php in OpenCats before 0.9.4-3 has XXE that allows remote users to read files on the underlying operating system. The attacker must upload a file in the docx or odt format.
+</code>
+
+- [DevBlocks42/CVE-2019-13358](https://github.com/DevBlocks42/CVE-2019-13358)
 
 ### CVE-2019-13361 (2019-09-05)
 
@@ -95496,6 +95684,7 @@
 </code>
 
 - [johnyProDev/CVE-2018-11236-Study](https://github.com/johnyProDev/CVE-2018-11236-Study)
+- [johnyProDev/CVE-2018-11236-PoC](https://github.com/johnyProDev/CVE-2018-11236-PoC)
 
 ### CVE-2018-11311 (2018-05-20)
 
@@ -101798,6 +101987,7 @@
 - [bcononugbor-source/OpenVAS-Vulnerability-Analysis-Incident-Response-Report](https://github.com/bcononugbor-source/OpenVAS-Vulnerability-Analysis-Incident-Response-Report)
 - [diegslva/cve-2015-3306-lab](https://github.com/diegslva/cve-2015-3306-lab)
 - [cveForge/CVE-2015-3306](https://github.com/cveForge/CVE-2015-3306)
+- [RootedByVivek/kenobi-thm-writeup](https://github.com/RootedByVivek/kenobi-thm-writeup)
 
 ### CVE-2015-3337 (2015-05-01)
 
@@ -102327,6 +102517,7 @@
 - [moften/CVE-2015-9251](https://github.com/moften/CVE-2015-9251)
 - [hackgiver/CVE-2015-9251](https://github.com/hackgiver/CVE-2015-9251)
 - [rox-11/xss](https://github.com/rox-11/xss)
+- [tukiyo/jquery-1.12.4-SecPatched.js](https://github.com/tukiyo/jquery-1.12.4-SecPatched.js)
 
 ### CVE-2015-9357 (2019-08-28)
 
@@ -103373,9 +103564,6 @@
 
 ### CVE-2014-91371
 - [jamaal001/CVE-2014-91371-Wordpress-](https://github.com/jamaal001/CVE-2014-91371-Wordpress-)
-
-### CVE-2014-1106691
-- [lucauL2dlek/java-sms-aye](https://github.com/lucauL2dlek/java-sms-aye)
 
 
 ## 2013
