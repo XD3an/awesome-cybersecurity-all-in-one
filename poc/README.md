@@ -3603,6 +3603,13 @@
 
 - [HORKimhab/CVE-2025-64702-more](https://github.com/HORKimhab/CVE-2025-64702-more)
 
+### CVE-2026-12537 (2026-06-24)
+
+<code>Improper Neutralization used in an OS Command in the container launcher in Google Gemini CLI (versions prior to 0.39.1) and run-gemini-cli GitHub Action (versions prior to 0.1.22) on headless CI platforms allows an unprivileged attacker to achieve pre-sandbox host-level code execution a maliciously crafted .gemini/.env file.
+</code>
+
+- [intius/preagent-gate](https://github.com/intius/preagent-gate)
+
 ### CVE-2026-12664 (2026-10-21)
 
 <code>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.2 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, under certain conditions, could have allowed an authenticated user with a read_api-scoped token to retrieve a project's incoming email address and create work items, bypassing the token's restrictions, due to insufficient scope enforcement on a GraphQL field.
@@ -5838,6 +5845,7 @@
 </code>
 
 - [horizon3ai/CVE-2026-22200](https://github.com/horizon3ai/CVE-2026-22200)
+- [araizcorp/CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL)
 
 ### CVE-2026-22226 (2026-02-02)
 
@@ -6214,6 +6222,13 @@
 </code>
 
 - [bluedragonsecurity/CVE-2026-23416-POC](https://github.com/bluedragonsecurity/CVE-2026-23416-POC)
+
+### CVE-2026-23448 (2026-04-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check\n\ncdc_ncm_rx_verify_ndp16() validates that the NDP header and its DPE\nentries fit within the skb. The first check correctly accounts for\nndpoffset:\n\n  if ((ndpoffset + sizeof(struct usb_cdc_ncm_ndp16)) &gt; skb_in-&gt;len)\n\nbut the second check omits it:\n\n  if ((sizeof(struct usb_cdc_ncm_ndp16) +\n       ret * (sizeof(struct usb_cdc_ncm_dpe16))) &gt; skb_in-&gt;len)\n\nThis validates the DPE array size against the total skb length as if\nthe NDP were at offset 0, rather than at ndpoffset. When the NDP is\nplaced near the end of the NTB (large wNdpIndex), the DPE entries can\nextend past the skb data buffer even though the check passes.\ncdc_ncm_rx_fixup() then reads out-of-bounds memory when iterating\nthe DPE array.\n\nAdd ndpoffset to the nframes bounds check and use struct_size_t() to\nexpress the NDP-plus-DPE-array size more clearly.
+</code>
+
+- [tobgaertner/cdc-ncm-ndp-bounds-check](https://github.com/tobgaertner/cdc-ncm-ndp-bounds-check)
 
 ### CVE-2026-23479 (2026-05-05)
 
@@ -6650,6 +6665,7 @@
 - [skyejacobson/CyberhawksLab-telnetCVE](https://github.com/skyejacobson/CyberhawksLab-telnetCVE)
 - [Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass](https://github.com/Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass)
 - [hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner)
+- [araizcorp/CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE)
 
 ### CVE-2026-24072 (2026-05-04)
 
@@ -8425,6 +8441,13 @@
 
 - [tharunchidurala-cyber/BACkupCVE-2026-29971](https://github.com/tharunchidurala-cyber/BACkupCVE-2026-29971)
 - [Tharooon/CVE-2026-29971](https://github.com/Tharooon/CVE-2026-29971)
+
+### CVE-2026-30007 (2026-03-23)
+
+<code>XnSoft NConvert 7.230 is vulnerable to Use-After-Free via a crafted .tiff file
+</code>
+
+- [lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc)
 
 ### CVE-2026-30039
 - [bx33661/CVE-2026-30039](https://github.com/bx33661/CVE-2026-30039)
@@ -12588,6 +12611,7 @@
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
 - [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)
+- [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -12692,6 +12716,7 @@
 </code>
 
 - [qwecvw/ps5-unix](https://github.com/qwecvw/ps5-unix)
+- [pinkythegawd/PS5-14.23-Research](https://github.com/pinkythegawd/PS5-14.23-Research)
 
 ### CVE-2026-43724 (2026-06-29)
 
@@ -17506,6 +17531,7 @@
 </code>
 
 - [theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field](https://github.com/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field)
+- [arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748)
 
 ### CVE-2026-66749 (2026-07-28)
 
@@ -22662,6 +22688,7 @@
 - [wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)
+- [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -22765,7 +22792,7 @@
 - [Rachamchen/CVE-2026-99491-iQOO12-10.5-port](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port)
 - [miaocuijiaoo/CVE-2026-99491-Root](https://github.com/miaocuijiaoo/CVE-2026-99491-Root)
 - [gsmchen/CVE-2026-99491-SAMSUNG-S25-POC](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)
-- [MaheshSharan/T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/T3Ultra-CVE-2026-99491)
+- [MaheshSharan/Vivo-T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491)
 - [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
@@ -24005,6 +24032,7 @@
 - [valystrum/Valystrum-CVE-2026-105519-Hunt](https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt)
 - [3tternp/CVE-2026-105519-IIS-Checker](https://github.com/3tternp/CVE-2026-105519-IIS-Checker)
 - [litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check)
+- [um3b0shi/CVE-2026-105519](https://github.com/um3b0shi/CVE-2026-105519)
 - [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
 - [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 - [funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks)
@@ -26405,6 +26433,13 @@
 </code>
 
 - [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)
+
+### CVE-2026-114461 (2026-12-15)
+
+<code>A flaw was found in the WebAuthn Passwordless Authenticator component of Keycloak, which provides secure, password-free login capabilities. The issue occurs when the system fails to verify if a user identity is already set before accepting a new username during the authentication process. This allows an attacker to silently swap their identity for a victim's identity, leading to a complete account takeover without needing the victim's credentials.
+</code>
+
+- [shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461)
 
 ### CVE-2026-114466 (2026-11-12)
 
@@ -29329,6 +29364,7 @@
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)
 - [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)
+- [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -33248,6 +33284,9 @@
 - [10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1)
 - [johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce)
 - [rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH)
+- [cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit)
+- [Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys)
+- [Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33274,6 +33313,7 @@
 - [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
+- [Ki123e/143204](https://github.com/Ki123e/143204)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33309,6 +33349,7 @@
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
+- [olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -33485,6 +33526,7 @@
 - [dexteon/cve-2026-145705-iis2bleed-poc](https://github.com/dexteon/cve-2026-145705-iis2bleed-poc)
 - [hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak)
 - [amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis)
+- [cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -33567,6 +33609,7 @@
 - [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)
 - [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)
 - [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
+- [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33628,6 +33671,13 @@
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
 - [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
 - [Fland0ru/CVE-2026-147577-Exploit](https://github.com/Fland0ru/CVE-2026-147577-Exploit)
+
+### CVE-2026-147579 (2026-12-08)
+
+<code>AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.
+</code>
+
+- [numoru-ia/aio-sandbox-gateway-check](https://github.com/numoru-ia/aio-sandbox-gateway-check)
 
 ### CVE-2026-147791 (2026-12-09)
 
@@ -33767,6 +33817,13 @@
 </code>
 
 - [xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle)
+
+### CVE-2026-149818 (2026-12-16)
+
+<code>A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.
+</code>
+
+- [jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC)
 
 ### CVE-2026-149920 (2026-12-10)
 
@@ -33951,6 +34008,13 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
+### CVE-2026-152654 (2026-12-17)
+
+<code>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
+</code>
+
+- [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
+
 ### CVE-2026-152762 (2026-12-15)
 
 <code>XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.\n\n\n\nA vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwiki-platform/commit/bde0c96af4613b29d8607c7f4b14835c60605f1b  to the XWiki.ChildrenMacro page.
@@ -34031,6 +34095,9 @@
 </code>
 
 - [Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve)
+
+### CVE-2026-155970
+- [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38310,7 +38377,7 @@
 <code>External control of file name or path in Windows NTLM allows an unauthorized attacker to perform spoofing over a network.
 </code>
 
-- [basekilll/CVE-2025-24054_PoC](https://github.com/basekilll/CVE-2025-24054_PoC)
+- [ravensec-co-uk/CVE-2025-24054_PoC](https://github.com/ravensec-co-uk/CVE-2025-24054_PoC)
 - [helidem/CVE-2025-24054_CVE-2025-24071-PoC](https://github.com/helidem/CVE-2025-24054_CVE-2025-24071-PoC)
 - [S4mma3l/CVE-2025-24054](https://github.com/S4mma3l/CVE-2025-24054)
 - [moften/CVE-2025-24054](https://github.com/moften/CVE-2025-24054)
@@ -44099,6 +44166,7 @@
 - [zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin)
 - [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)
 - [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
+- [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -83308,6 +83376,7 @@
 - [Jiahe114514/hdu-is-lab1-secure-api](https://github.com/Jiahe114514/hdu-is-lab1-secure-api)
 - [str1keboo/CVE-2021-43798](https://github.com/str1keboo/CVE-2021-43798)
 - [Wobomba/grafana-decrypt](https://github.com/Wobomba/grafana-decrypt)
+- [airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC)
 
 ### CVE-2021-43799 (2022-01-25)
 
@@ -83982,6 +84051,13 @@
 </code>
 
 - [Mister-Joe/CVE-2021-44593](https://github.com/Mister-Joe/CVE-2021-44593)
+
+### CVE-2021-44595 (2022-04-29)
+
+<code>Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.
+</code>
+
+- [hackpatato/cve-2021-44595](https://github.com/hackpatato/cve-2021-44595)
 
 ### CVE-2021-44667 (2022-03-11)
 
@@ -100584,6 +100660,7 @@
 - [wunmi-commits/phishing-analysis-thm](https://github.com/wunmi-commits/phishing-analysis-thm)
 - [googlesky/CVE-2017-11882](https://github.com/googlesky/CVE-2017-11882)
 - [ugartificalg8djpg/SOC114-Phishing-Malware-Containment](https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment)
+- [crycetmostesia/CVE-2017-11882-py3](https://github.com/crycetmostesia/CVE-2017-11882-py3)
 
 ### CVE-2017-12149 (2017-10-04)
 
@@ -104458,7 +104535,7 @@
 - [fbm31/Audit-BlackBox-Web-to-Root](https://github.com/fbm31/Audit-BlackBox-Web-to-Root)
 - [adfortunato/metasploitable3-pentest-writeup](https://github.com/adfortunato/metasploitable3-pentest-writeup)
 - [CyberCTF/vulhub-drupal-cve-2014-3704](https://github.com/CyberCTF/vulhub-drupal-cve-2014-3704)
-- [Mohamed-Koko/vulnhub-DC1-pentest-lab3](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3)
+- [Mohamed-Koko/vulnhub-DC1-pentest-lab](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab)
 
 ### CVE-2014-4014 (2014-06-23)
 
