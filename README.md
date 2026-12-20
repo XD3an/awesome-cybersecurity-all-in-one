@@ -239,3 +239,4 @@ This repository contains a curated collection of cybersecurity resources organiz
 - **[The Hacker News](https://thehackernews.com/)** - Cybersecurity news and updates
 - **[Dark Reading](https://www.darkreading.com/)** - Cybersecurity news and analysis
 - **[Threatpost](https://threatpost.com/)** - Security news and research
+- **[CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)** - Live 24/7 cybersecurity news channel on YouTube: outages, breaches, ransomware claims, CVEs and CISA alerts
