@@ -1821,6 +1821,13 @@
 
 - [tibrn/CVE-2026-5724](https://github.com/tibrn/CVE-2026-5724)
 
+### CVE-2026-5747 (2026-04-07)
+
+<code>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations.\n\nTo remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.
+</code>
+
+- [qyz-pi/cve-2026-5747-arm64](https://github.com/qyz-pi/cve-2026-5747-arm64)
+
 ### CVE-2026-5760 (2026-04-20)
 
 <code>SGLang's reranking endpoint (/v1/rerank) achieves Remote Code Execution (RCE) when a model file containing a malcious tokenizer.chat_template is loaded, as the Jinja2 chat templates are rendered using an unsandboxed jinja2.Environment().
@@ -6391,6 +6398,7 @@
 - [sonnelon/CVE-2026-23744-PoC](https://github.com/sonnelon/CVE-2026-23744-PoC)
 - [itsC1SCO/mcpjam-to-root](https://github.com/itsC1SCO/mcpjam-to-root)
 - [01xJB/CVE-2026-23744-POC](https://github.com/01xJB/CVE-2026-23744-POC)
+- [dua2z3rr/CVE-2026-23744-PoC](https://github.com/dua2z3rr/CVE-2026-23744-PoC)
 
 ### CVE-2026-23745 (2026-01-16)
 
@@ -12614,6 +12622,7 @@
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
 - [FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo)
+- [starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -13067,6 +13076,7 @@
 </code>
 
 - [grassplatypus/cve-2026-45033-class](https://github.com/grassplatypus/cve-2026-45033-class)
+- [toshicloud/safe-git](https://github.com/toshicloud/safe-git)
 
 ### CVE-2026-45034 (2026-06-22)
 
@@ -16103,7 +16113,6 @@
 <code>ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full reflection, type references, and arbitrary method invocation, rather than a context limited to its documented request-matching operations.\n\n\n\n Because Spring Framework's data binding auto-discovers a property editor for this type by naming convention, an application that binds untrusted input to a bean property of this matcher type can have that input evaluated as a SpEL expression under this permissive context, if invoked by the application.\n\n\n\n This can allow an attacker who controls such bound input to achieve remote code execution in the application's process.
 </code>
 
-- [afernandesvigo/PoC-CVE-2026-59273](https://github.com/afernandesvigo/PoC-CVE-2026-59273)
 - [abraxas/cve-2026-59273-spring-security-elmatcher](https://github.com/abraxas/cve-2026-59273-spring-security-elmatcher)
 
 ### CVE-2026-59309 (2026-07-30)
@@ -20951,7 +20960,6 @@
 - [bhideki/CVE-2026-87902](https://github.com/bhideki/CVE-2026-87902)
 - [tc4dy/CVE-2026-87902-Toolkit](https://github.com/tc4dy/CVE-2026-87902-Toolkit)
 - [nextco/wordpress-cve-2026-87902](https://github.com/nextco/wordpress-cve-2026-87902)
-- [zyphorixofficialmain-lab/cve-2026-87902](https://github.com/zyphorixofficialmain-lab/cve-2026-87902)
 - [crowsec-edtech/CVE-2026-87902](https://github.com/crowsec-edtech/CVE-2026-87902)
 - [joaovicdev/EXPLOIT-CVE-2026-87902](https://github.com/joaovicdev/EXPLOIT-CVE-2026-87902)
 - [SVTagan/WP-CVE-2026-87902](https://github.com/SVTagan/WP-CVE-2026-87902)
@@ -22668,6 +22676,7 @@
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
+- [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -25574,6 +25583,7 @@
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
 - [iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 - [sweetpotatohack/CVE-2026-109619](https://github.com/sweetpotatohack/CVE-2026-109619)
+- [yakeworld/php2shell](https://github.com/yakeworld/php2shell)
 
 ### CVE-2026-109652 (2026-10-12)
 
@@ -27280,6 +27290,9 @@
 ### CVE-2026-117226
 - [xherogasm/CVE-Disclosures](https://github.com/xherogasm/CVE-Disclosures)
 
+### CVE-2026-117348
+- [GuiSchet/CVE-2026-117348-research](https://github.com/GuiSchet/CVE-2026-117348-research)
+
 ### CVE-2026-117368
 - [yukinkoNo1/prestashop-security-advisories](https://github.com/yukinkoNo1/prestashop-security-advisories)
 
@@ -27703,6 +27716,13 @@
 </code>
 
 - [karollooool/CVE-2026-119987-writeup](https://github.com/karollooool/CVE-2026-119987-writeup)
+
+### CVE-2026-120017 (2026-11-10)
+
+<code>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.
+</code>
+
+- [helixml/sap-saml-ebpf-shield](https://github.com/helixml/sap-saml-ebpf-shield)
 
 ### CVE-2026-120019 (2026-10-31)
 
@@ -28890,6 +28910,7 @@
 - [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)
 - [hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce)
 - [h0tak88r/rmit-marker](https://github.com/h0tak88r/rmit-marker)
+- [alsoftspoken/CVE-2026-125812](https://github.com/alsoftspoken/CVE-2026-125812)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -32286,6 +32307,7 @@
 </code>
 
 - [foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner)
+- [pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check)
 
 ### CVE-2026-136950 (2026-11-26)
 
@@ -33324,6 +33346,18 @@
 - [MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima)
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 - [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
+- [ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip)
+- [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation)
+- [K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner)
+
+### CVE-2026-143147 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
+</code>
+
+- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1)
+- [tsalulsatou/CVE-2026-143147-PoC-pagecache](https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache)
+- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33352,6 +33386,7 @@
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 - [Ki123e/143204](https://github.com/Ki123e/143204)
 - [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
+- [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33370,6 +33405,7 @@
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)
+- [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -33651,6 +33687,7 @@
 - [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
 - [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
 - [Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go)
+- [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -34064,6 +34101,13 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
+### CVE-2026-152070 (2026-12-17)
+
+<code>Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.
+</code>
+
+- [Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC)
+
 ### CVE-2026-152654 (2026-12-17)
 
 <code>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
@@ -34138,6 +34182,13 @@
 
 - [dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121)
 
+### CVE-2026-155441 (2026-12-19)
+
+<code>In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.
+</code>
+
+- [gh5sty/CVE-2026-155441-](https://github.com/gh5sty/CVE-2026-155441-)
+
 ### CVE-2026-155645 (2026-12-18)
 
 <code>phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code, which executes via eval() when the client wraps that server.
@@ -34166,7 +34217,18 @@
 
 - [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)
 
-### CVE-2026-156237
+### CVE-2026-156125 (2026-12-19)
+
+<code>Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.
+</code>
+
+- [googlesky/CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125)
+
+### CVE-2026-156237 (2026-12-20)
+
+<code>A vulnerability has been found in Hangzhou Shandong Information Service Shandong School App up to 8.8.1 on Android. Impacted is an unknown function of the component com.huachenjie.shandong_school. The manipulation of the argument url leads to permissive list of allowed inputs. Remote exploitation of the attack is possible. The attack's complexity is rated as high. The exploitability is considered difficult. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge)
 
 ### CVE-2026-350234
@@ -49399,7 +49461,6 @@
 - [art-of-defence/CVE-2024-4956](https://github.com/art-of-defence/CVE-2024-4956)
 - [Buff3st-0v3rfl0w/CVE-2024-4956](https://github.com/Buff3st-0v3rfl0w/CVE-2024-4956)
 - [amalpvatayam67/day04-nexus-4956](https://github.com/amalpvatayam67/day04-nexus-4956)
-- [Orewek/Charykov_Danila_HW10](https://github.com/Orewek/Charykov_Danila_HW10)
 
 ### CVE-2024-5009 (2024-06-25)
 
@@ -53852,13 +53913,6 @@
 - [ThaySolis/CVE-2024-29296](https://github.com/ThaySolis/CVE-2024-29296)
 - [Lavender-exe/CVE-2024-29296-PoC](https://github.com/Lavender-exe/CVE-2024-29296-PoC)
 
-### CVE-2024-29375 (2024-04-04)
-
-<code>CSV Injection vulnerability in Addactis IBNRS v.3.10.3.107 allows a remote attacker to execute arbitrary code via a crafted .ibnrs file to the Project Description, Identifiers, Custom Triangle Name (inside Input Triangles) and Yield Curve Name parameters.
-</code>
-
-- [ismailcemunver/CVE-2024-29375](https://github.com/ismailcemunver/CVE-2024-29375)
-
 ### CVE-2024-29399 (2024-04-11)
 
 <code>An issue was discovered in GNU Savane v.3.13 and before, allows a remote attacker to execute arbitrary code and escalate privileges via a crafted file to the upload.php component.
@@ -56518,6 +56572,13 @@
 </code>
 
 - [theMcSam/CVE-2024-42471-PoC](https://github.com/theMcSam/CVE-2024-42471-PoC)
+
+### CVE-2024-42483 (2024-09-12)
+
+<code>ESP-NOW Component provides a connectionless Wi-Fi communication protocol. An replay attacks vulnerability was discovered in the implementation of the ESP-NOW because the caches is not differentiated by message types, it is a single, shared resource for all kinds of messages, whether they are broadcast or unicast, and regardless of whether they are ciphertext or plaintext. This can result an attacker to clear the cache of its legitimate entries, there by creating an opportunity to re-inject previously captured packets. This vulnerability is fixed in 2.5.2.
+</code>
+
+- [KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-](https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-)
 
 ### CVE-2024-42640 (2024-10-11)
 
@@ -67401,7 +67462,6 @@
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
 - [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
-- [danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2)
 
 ### CVE-2023-44758 (2023-10-06)
 
@@ -82938,6 +82998,7 @@
 - [ly4k/Pachine](https://github.com/ly4k/Pachine)
 - [cybersecurityworks553/noPac-detection](https://github.com/cybersecurityworks553/noPac-detection)
 - [xLTJ/noPac](https://github.com/xLTJ/noPac)
+- [araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC)
 
 ### CVE-2021-42287 (2021-11-10)
 
@@ -91248,6 +91309,7 @@
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)
 - [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)
+- [cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root)
 
 ### CVE-2019-2525 (2019-01-16)
 
@@ -96858,6 +96920,7 @@
 
 - [lsw29475/CVE-2018-8611](https://github.com/lsw29475/CVE-2018-8611)
 - [ahm3dgg/cve-2018-8611](https://github.com/ahm3dgg/cve-2018-8611)
+- [0xNullShadow/CVE-2018-8611-PoC](https://github.com/0xNullShadow/CVE-2018-8611-PoC)
 
 ### CVE-2018-8639 (2018-12-12)
 
