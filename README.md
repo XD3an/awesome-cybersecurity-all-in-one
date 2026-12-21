@@ -95,6 +95,7 @@ This repository contains a curated collection of cybersecurity resources organiz
 - **[Nikto](https://cirt.net/Nikto2)** - Web server scanner
 - **[Dirb](http://dirb.sourceforge.net/)** - Web content scanner
 - **[Gobuster](https://github.com/OJ/gobuster)** - Directory/file, DNS and VHost busting tool
+- **[HackerMe](https://hackerme.ai/)** - External website security scanner with a free tier
 
 ### 🎭 Malware Development (Educational)
 
