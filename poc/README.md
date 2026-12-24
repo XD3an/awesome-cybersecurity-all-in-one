@@ -129,6 +129,7 @@
 - [tushargurav28/CVE-2026-0257](https://github.com/tushargurav28/CVE-2026-0257)
 - [grayxploit/CVE-2026-0257](https://github.com/grayxploit/CVE-2026-0257)
 - [Ez4rd1x1/CVE-2026-0257](https://github.com/Ez4rd1x1/CVE-2026-0257)
+- [Keller-EC/CVE-2026-0257](https://github.com/Keller-EC/CVE-2026-0257)
 
 ### CVE-2026-0265 (2026-05-13)
 
@@ -1820,13 +1821,6 @@
 
 - [tibrn/CVE-2026-5724](https://github.com/tibrn/CVE-2026-5724)
 
-### CVE-2026-5747 (2026-04-07)
-
-<code>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations.\n\nTo remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.
-</code>
-
-- [qyz-pi/cve-2026-5747-arm64](https://github.com/qyz-pi/cve-2026-5747-arm64)
-
 ### CVE-2026-5760 (2026-04-20)
 
 <code>SGLang's reranking endpoint (/v1/rerank) achieves Remote Code Execution (RCE) when a model file containing a malcious tokenizer.chat_template is loaded, as the Jinja2 chat templates are rendered using an unsandboxed jinja2.Environment().
@@ -2186,6 +2180,7 @@
 </code>
 
 - [stevejiang0509/zyxel-cve-2026-6952-model-scope](https://github.com/stevejiang0509/zyxel-cve-2026-6952-model-scope)
+- [ggottes/zyxel_ex3501-t0_root](https://github.com/ggottes/zyxel_ex3501-t0_root)
 
 ### CVE-2026-6992 (2026-04-25)
 
@@ -4095,6 +4090,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
+- [Keller-EC/CVE-2026-15409](https://github.com/Keller-EC/CVE-2026-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -10487,6 +10483,13 @@
 - [wa6n3r/CVE-2026-35616](https://github.com/wa6n3r/CVE-2026-35616)
 - [HORKimhab/CVE-2026-35616](https://github.com/HORKimhab/CVE-2026-35616)
 
+### CVE-2026-35628 (2026-04-09)
+
+<code>OpenClaw before 2026.3.25 contains a missing rate limiting vulnerability in Telegram webhook authentication that allows attackers to brute-force weak webhook secrets. The vulnerability enables repeated authentication guesses without throttling, permitting attackers to systematically guess webhook secrets through brute-force attacks.
+</code>
+
+- [Halimovku/CVE-2026-35628-Demon-Atack](https://github.com/Halimovku/CVE-2026-35628-Demon-Atack)
+
 ### CVE-2026-35678
 - [sharma19d/CVE-2026-35678](https://github.com/sharma19d/CVE-2026-35678)
 
@@ -12341,6 +12344,7 @@
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
+- [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12593,7 +12597,6 @@
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
-- [xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel)
 - [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
@@ -12612,6 +12615,7 @@
 - [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)
 - [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)
 - [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
+- [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14848,6 +14852,7 @@
 - [yolkfull/cve-2026-52910-poc](https://github.com/yolkfull/cve-2026-52910-poc)
 - [seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910)
 - [hashgraph-online/cve-2026-52910-linux-kernel-kev](https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev)
+- [FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910)
 
 ### CVE-2026-52923 (2026-06-24)
 
@@ -18120,7 +18125,6 @@
 </code>
 
 - [fj016/CVE-2026-69451-PoC](https://github.com/fj016/CVE-2026-69451-PoC)
-- [CreeperMPG/PasswordToolCVE](https://github.com/CreeperMPG/PasswordToolCVE)
 
 ### CVE-2026-69836 (2026-08-20)
 
@@ -20008,6 +20012,13 @@
 </code>
 
 - [FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day](https://github.com/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day)
+
+### CVE-2026-82104 (2026-10-30)
+
+<code>In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution.\n\n\n\nThis issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.
+</code>
+
+- [Christbowel/CVE-2026-82104-POC](https://github.com/Christbowel/CVE-2026-82104-POC)
 
 ### CVE-2026-82216 (2026-11-24)
 
@@ -22726,6 +22737,7 @@
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 - [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
+- [Jamlee/oppo_r17pro_su](https://github.com/Jamlee/oppo_r17pro_su)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -22905,6 +22917,7 @@
 - [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)
 - [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)
 - [lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root)
+- [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -26503,6 +26516,7 @@
 - [0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker)
 - [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
 - [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
+- [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -28934,7 +28948,6 @@
 <code>Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.
 </code>
 
-- [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 
 ### CVE-2026-125632 (2026-12-22)
@@ -29407,6 +29420,13 @@
 
 - [LLCForge/CVE-2026-126978](https://github.com/LLCForge/CVE-2026-126978)
 - [cveForge/CVE-2026-126978](https://github.com/cveForge/CVE-2026-126978)
+
+### CVE-2026-126983 (2026-12-11)
+
+<code>A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A network attacker or user who can intercept the traffic can collect two signatures under the same key and nonce, then forge signed requests and responses for that session. The attacker can read the files available to that user, which discloses those files, and can change them.
+</code>
+
+- [hasan-Adibara/CVE-2026-126983-SAMBA](https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA)
 
 ### CVE-2026-126997 (2026-11-12)
 
@@ -29983,6 +30003,7 @@
 - [Yanixos/APACHE-CVE-2026-129448](https://github.com/Yanixos/APACHE-CVE-2026-129448)
 - [foxcornlab/apache-roller-scanner](https://github.com/foxcornlab/apache-roller-scanner)
 - [evenomn/CVE-2026-129448](https://github.com/evenomn/CVE-2026-129448)
+- [psikoma/CVE-2026-129448-RCE-apache-xmlrpc](https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc)
 - [cveForge/CVE-2026-129448](https://github.com/cveForge/CVE-2026-129448)
 
 ### CVE-2026-129474 (2026-11-19)
@@ -30248,6 +30269,7 @@
 - [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)
 - [donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook)
 - [H7m0ng/asav-9202-mirror](https://github.com/H7m0ng/asav-9202-mirror)
+- [abbishal/cve-2026-131524](https://github.com/abbishal/cve-2026-131524)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -32862,6 +32884,13 @@
 
 - [Xeyalm/CVE-2026-139877](https://github.com/Xeyalm/CVE-2026-139877)
 
+### CVE-2026-139968 (2026-12-23)
+
+<code>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.
+</code>
+
+- [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
+
 ### CVE-2026-139978 (2026-12-01)
 
 <code>A vulnerability was determined in Statamic CMS up to 5.74.7/6.44.2. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Extension Handler. This manipulation causes unrestricted upload. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 5.74.8 and 6.44.3 is capable of addressing this issue. Patch name: caa9114f4ca3ed3e9437c26d6b2d0afe1acf221a. Upgrading the affected component is advised.
@@ -33204,6 +33233,13 @@
 </code>
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
+
+### CVE-2026-142621 (2026-12-22)
+
+<code>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.
+</code>
+
+- [Christbowel/CVE-2026-142621-POC](https://github.com/Christbowel/CVE-2026-142621-POC)
 
 ### CVE-2026-142640 (2026-12-05)
 
@@ -33591,6 +33627,7 @@
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)
 - [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)
+- [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -33891,6 +33928,7 @@
 </code>
 
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
+- [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
 
@@ -34511,6 +34549,13 @@
 
 - [krishnakushwah0310/My-CVE](https://github.com/krishnakushwah0310/My-CVE)
 
+### CVE-2026-153512 (2026-12-23)
+
+<code>A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG editor library. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.
+</code>
+
+- [7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512)
+
 ### CVE-2026-154161 (2026-12-16)
 
 <code>Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.
@@ -34536,6 +34581,13 @@
 
 - [googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719)
 
+### CVE-2026-154740 (2026-12-17)
+
+<code>SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.
+</code>
+
+- [3j27/sqlite2shell](https://github.com/3j27/sqlite2shell)
+
 ### CVE-2026-154815 (2026-12-17)
 
 <code>Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.
@@ -34556,6 +34608,7 @@
 </code>
 
 - [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)
+- [Christbowel/CVE-2026-155101-POC](https://github.com/Christbowel/CVE-2026-155101-POC)
 
 ### CVE-2026-155121 (2026-12-18)
 
@@ -34570,6 +34623,13 @@
 </code>
 
 - [begzaad/CVE-2026-155420-poc](https://github.com/begzaad/CVE-2026-155420-poc)
+
+### CVE-2026-155421 (2026-12-21)
+
+<code>The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.
+</code>
+
+- [TheMalwareGuardian/CVE-2026-155421](https://github.com/TheMalwareGuardian/CVE-2026-155421)
 
 ### CVE-2026-155441 (2026-12-19)
 
@@ -34784,12 +34844,26 @@
 
 - [googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813)
 
+### CVE-2026-158826 (2026-12-23)
+
+<code>Flextype CMS through 1.0.0-alpha.3 contains an incorrect authorization vulnerability in the Entries REST API that allows API token holders to access the tokens collection. Attackers can fetch tokens entries to read hashed access tokens, or PATCH another token's hashed_access_token to authenticate as that token, bypassing the Tokens API.
+</code>
+
+- [jennofrie/cve-2026-158826](https://github.com/jennofrie/cve-2026-158826)
+
 ### CVE-2026-158941 (2026-12-23)
 
 <code>Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to write up to 7680 bytes past scratch buffers, crashing Janus.
 </code>
 
 - [D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941)
+
+### CVE-2026-159159 (2026-12-23)
+
+<code>libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.
+</code>
+
+- [googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37509,6 +37583,13 @@
 </code>
 
 - [ryanmroth/Orbit-Fox_SSRF_CVE-2025-10874](https://github.com/ryanmroth/Orbit-Fox_SSRF_CVE-2025-10874)
+
+### CVE-2025-10890 (2025-09-24)
+
+<code>Side-channel information leakage in V8 in Google Chrome prior to 140.0.7339.207 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: High)
+</code>
+
+- [SpiralBL0CK/CVE-2025-10890-lab](https://github.com/SpiralBL0CK/CVE-2025-10890-lab)
 
 ### CVE-2025-10891 (2025-09-24)
 
@@ -40425,7 +40506,7 @@
 - [0xb1lal/CVE-2025-29927](https://github.com/0xb1lal/CVE-2025-29927)
 - [JOOJIII/CVE-2025-29927](https://github.com/JOOJIII/CVE-2025-29927)
 - [Naveen-005/Next.Js-middleware-bypass-vulnerability-CVE-2025-29927](https://github.com/Naveen-005/Next.Js-middleware-bypass-vulnerability-CVE-2025-29927)
-- [Gokul-Krishnan-V-R/cve-2025-29927](https://github.com/Gokul-Krishnan-V-R/cve-2025-29927)
+- [Fr35aaa/cve-2025-29927](https://github.com/Fr35aaa/cve-2025-29927)
 - [fahimalshihab/NextBypass](https://github.com/fahimalshihab/NextBypass)
 - [all3njk/NextJS_CVE-2025-29927](https://github.com/all3njk/NextJS_CVE-2025-29927)
 - [Balajih4kr/cve-2025-29927](https://github.com/Balajih4kr/cve-2025-29927)
@@ -41209,6 +41290,7 @@
 - [2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot)
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)
 - [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)
+- [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)
 
 ### CVE-2025-32579 (2025-04-11)
 
@@ -59328,7 +59410,7 @@
 <code>Mongoose before 8.8.3 can improperly use $where in match, leading to search injection.
 </code>
 
-- [Gokul-Krishnan-V-R/CVE-2024-53900](https://github.com/Gokul-Krishnan-V-R/CVE-2024-53900)
+- [Fr35aaa/CVE-2024-53900](https://github.com/Fr35aaa/CVE-2024-53900)
 - [www-spam/CVE-2024-53900](https://github.com/www-spam/CVE-2024-53900)
 
 ### CVE-2024-53924 (2025-04-17)
@@ -70307,7 +70389,7 @@
 
 - [killvxk/CVE-2022-1040](https://github.com/killvxk/CVE-2022-1040)
 - [jam620/Sophos-Vulnerability](https://github.com/jam620/Sophos-Vulnerability)
-- [Keith-amateur/cve-2022-1040](https://github.com/Keith-amateur/cve-2022-1040)
+- [kebpf/cve-2022-1040](https://github.com/kebpf/cve-2022-1040)
 - [jackson5sec/CVE-2022-1040](https://github.com/jackson5sec/CVE-2022-1040)
 - [michealadams30/CVE-2022-1040](https://github.com/michealadams30/CVE-2022-1040)
 - [Cyb3rEnthusiast/CVE-2022-1040](https://github.com/Cyb3rEnthusiast/CVE-2022-1040)
@@ -93710,6 +93792,7 @@
 - [k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932](https://github.com/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932)
 - [Tabni/https-github.com-awakened1712-CVE-2019-11932](https://github.com/Tabni/https-github.com-awakened1712-CVE-2019-11932)
 - [0759104103/cd-CVE-2019-11932](https://github.com/0759104103/cd-CVE-2019-11932)
+- [Ahm1t/cve-2019-11932-lab](https://github.com/Ahm1t/cve-2019-11932-lab)
 
 ### CVE-2019-11933 (2019-10-23)
 
@@ -98418,6 +98501,7 @@
 - [TheMalwareGuardian/CVE-2018-14847](https://github.com/TheMalwareGuardian/CVE-2018-14847)
 - [mourafuseti/VULNERAVEL-CVE-2018-14847---CREDENCIAIS-EXTRAIDAS](https://github.com/mourafuseti/VULNERAVEL-CVE-2018-14847---CREDENCIAIS-EXTRAIDAS)
 - [luel-4013/misfortune-cookie](https://github.com/luel-4013/misfortune-cookie)
+- [VictorAzariah/MikroTik-RouterOS-CVE-2024-54772](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772)
 
 ### CVE-2018-14879 (2019-10-03)
 
@@ -101269,6 +101353,13 @@
 ### CVE-2017-10797
 - [n4xh4ck5/CVE-2017-10797](https://github.com/n4xh4ck5/CVE-2017-10797)
 
+### CVE-2017-10951 (2017-08-29)
+
+<code>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within app.launchURL method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4724.
+</code>
+
+- [SpiralBL0CK/CVE-2017-10951](https://github.com/SpiralBL0CK/CVE-2017-10951)
+
 ### CVE-2017-10952 (2017-08-29)
 
 <code>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.2.0.2051. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the saveAs JavaScript function. The issue results from the lack of proper validation of user-supplied data, which can lead to writing arbitrary files into attacker controlled locations. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4518.
@@ -102709,7 +102800,6 @@
 - [vonderchild/CVE-2016-3088](https://github.com/vonderchild/CVE-2016-3088)
 - [cl4ym0re/CVE-2016-3088](https://github.com/cl4ym0re/CVE-2016-3088)
 - [YutuSec/ActiveMQ_Crack](https://github.com/YutuSec/ActiveMQ_Crack)
-- [HeArtE4t3r/CVE-2016-3088](https://github.com/HeArtE4t3r/CVE-2016-3088)
 - [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [CyberCTF/vulhub-activemq-cve-2016-3088](https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088)
 
