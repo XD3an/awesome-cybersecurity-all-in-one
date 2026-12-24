@@ -3491,6 +3491,7 @@
 </code>
 
 - [uday952/CVE-2026-12118-POC-](https://github.com/uday952/CVE-2026-12118-POC-)
+- [overflowed7/CVE-2026-12118-PoC](https://github.com/overflowed7/CVE-2026-12118-PoC)
 
 ### CVE-2026-12166 (2026-07-02)
 
@@ -3844,6 +3845,13 @@
 
 - [nullwhisper/CVE-2026-14282](https://github.com/nullwhisper/CVE-2026-14282)
 
+### CVE-2026-14284 (2026-12-23)
+
+<code>A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the 'module' key is routed to a legacy deserializer, which fails to enforce safe-mode protections. This results in the execution of marshalled Python bytecode during model graph construction. The issue arises because the safe_mode parameter defaults to None, which is treated as falsy, allowing the deserialization to proceed without safeguards. Other deserialization methods, such as keras.saving.load_model() and keras.models.model_from_json(), are not affected as they establish a SafeModeScope(True).
+</code>
+
+- [googlesky/CVE-2026-14284](https://github.com/googlesky/CVE-2026-14284)
+
 ### CVE-2026-14290 (2026-08-14)
 
 <code>The Embed Google Photos album WordPress plugin through 2.2.1 does not escape a shortcode attribute value before outputting it inside an HTML attribute, allowing users with the Contributor role or above to inject arbitrary JavaScript that executes in the browser of any user, including administrators, who views the affected post.
@@ -3924,7 +3932,11 @@
 
 - [googlesky/CVE-2026-14535](https://github.com/googlesky/CVE-2026-14535)
 
-### CVE-2026-14593
+### CVE-2026-14593 (2026-12-23)
+
+<code>NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total computational complexity becomes quadratic in the segmentation length. Additionally, the per-position slice count is recomputed from scratch each time rather than being maintained incrementally, leading to inefficiency. This vulnerability can result in a denial of service, as processing large segmentations (e.g., about a megabyte) can consume significant CPU resources, potentially pinning a worker. The issue arises when these metrics are computed on segmentation output derived from untrusted text, without requiring authentication or user interaction.
+</code>
+
 - [psauxwwf/CVE-2026-14593-DirtyWrap](https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap)
 
 ### CVE-2026-14628 (2026-07-04)
@@ -4462,6 +4474,13 @@
 - [Nxploited/CVE-2026-18366](https://github.com/Nxploited/CVE-2026-18366)
 - [ghostpels/CVE-2026-18366](https://github.com/ghostpels/CVE-2026-18366)
 - [katranSefa/CVE-2026-18366](https://github.com/katranSefa/CVE-2026-18366)
+
+### CVE-2026-18389 (2026-12-15)
+
+<code>A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths from project-specific settings without proper validation. A remote attacker could exploit this by creating a malicious project with specially crafted settings. When a developer opens such a project and views a dependency manifest file, the extension can execute arbitrary code with the developer's full user privileges. This could lead to significant security breaches, including the theft of credentials, exfiltration of sensitive data, or compromise of the developer's system.
+</code>
+
+- [aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389)
 
 ### CVE-2026-18407 (2026-12-10)
 
@@ -12892,6 +12911,7 @@
 </code>
 
 - [ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit](https://github.com/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit)
+- [thiagosmith/CVE-2026-44403](https://github.com/thiagosmith/CVE-2026-44403)
 
 ### CVE-2026-44431 (2026-05-13)
 
@@ -17746,6 +17766,13 @@
 
 - [googlesky/CVE-2026-67429](https://github.com/googlesky/CVE-2026-67429)
 
+### CVE-2026-67467 (2026-12-22)
+
+<code>NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.
+</code>
+
+- [Dannners/CVE-2026-67467_POC](https://github.com/Dannners/CVE-2026-67467_POC)
+
 ### CVE-2026-67532 (2026-12-10)
 
 <code>FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.
@@ -20673,7 +20700,7 @@
 - [bahirul/cve-2026-86060](https://github.com/bahirul/cve-2026-86060)
 - [digiprosec/MicroTrick](https://github.com/digiprosec/MicroTrick)
 - [gagaltotal/CVE-2026-mikrotik-poc](https://github.com/gagaltotal/CVE-2026-mikrotik-poc)
-- [VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker)
+- [VictorAzariah/MikroTik-RouterOS-CVE-2026-86060](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060)
 
 ### CVE-2026-86076 (2026-09-08)
 
@@ -22599,6 +22626,7 @@
 - [ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker)
 - [murordev/MuraByte](https://github.com/murordev/MuraByte)
 - [1745761934/yupei-temp-root-notes](https://github.com/1745761934/yupei-temp-root-notes)
+- [sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22747,6 +22775,7 @@
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)
 - [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)
+- [xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -22754,6 +22783,13 @@
 </code>
 
 - [googlesky/CVE-2026-99273](https://github.com/googlesky/CVE-2026-99273)
+
+### CVE-2026-99284 (2026-11-07)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: propagate shared-frag marker in skb_zerocopy()\n\nskb_zerocopy() moves frag descriptors from @from into @to and takes a\nreference on each frag, but it does not copy skb_shinfo(from)-&gt;flags into\nskb_shinfo(to)-&gt;flags.  A destination skb holding the same page-cache\nbacked frags as the source therefore reports skb_has_shared_frag() as\nfalse.\n\nThat breaks the invariant relied on by later in-place writers.  ESP input\nchecks skb_has_shared_frag() before deciding whether an uncloned\nnonlinear skb can skip skb_cow_data(); with the marker lost, an skb that\nskb_zerocopy() built for nfnetlink_queue or for an openvswitch upcall is\ndecrypted in place, letting an unprivileged user write into the page\ncache of a root-owned read-only file.\n\nPropagate SKBFL_SHARED_FRAG when frag descriptors are copied, as done for\nthe other frag-transfer helpers.
+</code>
+
+- [Foresight5247/CVE-2026-99284-alpine-poc](https://github.com/Foresight5247/CVE-2026-99284-alpine-poc)
 
 ### CVE-2026-99288 (2026-11-10)
 
@@ -26459,9 +26495,14 @@
 - [jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge)
 - [Reukix/Reloc2](https://github.com/Reukix/Reloc2)
 - [huami1314/mloc](https://github.com/huami1314/mloc)
-- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 - [Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork)
 - [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
+- [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)
+- [Officeyutong/cve-2026-114015-fix](https://github.com/Officeyutong/cve-2026-114015-fix)
+- [sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap)
+- [0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker)
+- [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
+- [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -32413,6 +32454,7 @@
 
 - [foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner)
 - [pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check)
+- [Fl0sec/CVE-2026-136858](https://github.com/Fl0sec/CVE-2026-136858)
 
 ### CVE-2026-136950 (2026-11-26)
 
@@ -32738,6 +32780,13 @@
 </code>
 
 - [googlesky/CVE-2026-138223](https://github.com/googlesky/CVE-2026-138223)
+
+### CVE-2026-138269 (2026-12-17)
+
+<code>Improper validation of specified quantity in input in WHMCS 8.13.x before 8.13.9, 9.0.x before 9.0.11, and 9.1.x before 9.1.1 allows remote authenticated users to obtain services and account credit without payment.
+</code>
+
+- [DesignMaster-Solutions/whmcs-audit-queries](https://github.com/DesignMaster-Solutions/whmcs-audit-queries)
 
 ### CVE-2026-138286 (2026-11-29)
 
@@ -33541,6 +33590,14 @@
 - [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)
+- [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)
+
+### CVE-2026-143210 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: uncharge trimmed zerocopy frags on error\n\n__zerocopy_sg_from_iter() accounts for the frags that it adds even when\nit returns an error: it adds the growth of skb-&gt;truesize to\nsk_wmem_queued and, unless the skb is pure zerocopy, charges it to the\nsocket.\n\nOn error, skb_zerocopy_iter_stream() cannot free the skb, as it may hold\ndata from an earlier send. It trims the new frags, but leaves\nskb-&gt;truesize and their accounting in place.\n\nRepeated failed sends to the same skb accumulate this stale accounting.\nThis can inflate TCP memory accounting past tcp_mem, and can wrap\nskb-&gt;truesize, leading to a use-after-free of the socket.\n\nUndo the accounting after the trim. If the trim fails, the frags and\ntheir accounting remain. The trim only fails if the skb is cloned,\nwhich is not expected for the unsent skb at the TCP write queue tail.\n\nThe issue was found by an LLM.\n\n[willemb: revised commit message]
+</code>
+
+- [FuckYourAndroid/CVE-2026-143210](https://github.com/FuckYourAndroid/CVE-2026-143210)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33764,6 +33821,8 @@
 </code>
 
 - [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)
+- [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)
+- [tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit)
 
 ### CVE-2026-145535 (2026-12-08)
 
@@ -33824,6 +33883,7 @@
 - [cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit)
 - [thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705)
 - [godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705)
+- [hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -34490,6 +34550,13 @@
 
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
 
+### CVE-2026-155101 (2026-12-22)
+
+<code>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.
+</code>
+
+- [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)
+
 ### CVE-2026-155121 (2026-12-18)
 
 <code>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.
@@ -34531,6 +34598,13 @@
 </code>
 
 - [Teycir/cli-mcp-server-jail-escape-cve-ready](https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready)
+
+### CVE-2026-155832 (2026-12-23)
+
+<code>NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.
+</code>
+
+- [googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832)
 
 ### CVE-2026-155908 (2026-12-18)
 
@@ -34702,6 +34776,20 @@
 </code>
 
 - [googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336)
+
+### CVE-2026-158813 (2026-12-23)
+
+<code>Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access logs to write files.
+</code>
+
+- [googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813)
+
+### CVE-2026-158941 (2026-12-23)
+
+<code>Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to write up to 7680 bytes past scratch buffers, crashing Janus.
+</code>
+
+- [D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -39830,6 +39918,13 @@
 - [andreglock/axios-ssrf](https://github.com/andreglock/axios-ssrf)
 - [davidblakecoe/axios-CVE-2025-27152-PoC](https://github.com/davidblakecoe/axios-CVE-2025-27152-PoC)
 
+### CVE-2025-27209 (2025-07-18)
+
+<code>The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the strings to be hashed can generate many hash collisions - an attacker can generate collisions even without knowing the hash-seed.\r\n\r\n* This vulnerability affects Node.js v24.x users.
+</code>
+
+- [SpiralBL0CK/CVE-2025-27209](https://github.com/SpiralBL0CK/CVE-2025-27209)
+
 ### CVE-2025-27210 (2025-07-18)
 
 <code>An incomplete fix has been identified for CVE-2025-23084 in Node.js, specifically affecting Windows device names like CON, PRN, and AUX. \r\n\r\nThis vulnerability affects Windows users of `path.join` API.
@@ -41925,7 +42020,6 @@
 - [veniversum/cve-2025-43300](https://github.com/veniversum/cve-2025-43300)
 - [ticofookfook/CVE-2025-43300](https://github.com/ticofookfook/CVE-2025-43300)
 - [Dark-life944/CVE-2025](https://github.com/Dark-life944/CVE-2025)
-- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 
 ### CVE-2025-43400 (2025-09-29)
 
@@ -42318,6 +42412,13 @@
 </code>
 
 - [1Altruist/CVE-2025-46271-Reverse-Shell-PoC](https://github.com/1Altruist/CVE-2025-46271-Reverse-Shell-PoC)
+
+### CVE-2025-46279 (2025-12-17)
+
+<code>A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS 26.2, watchOS 26.2. An app may be able to identify what other apps a user has installed.
+</code>
+
+- [SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279)
 
 ### CVE-2025-46295 (2025-12-16)
 
@@ -42817,6 +42918,13 @@
 </code>
 
 - [garatc/BitUnlocker](https://github.com/garatc/BitUnlocker)
+
+### CVE-2025-48815 (2025-07-08)
+
+<code>Access of resource using incompatible type ('type confusion') in Windows SSDP Service allows an authorized attacker to elevate privileges locally.
+</code>
+
+- [SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815)
 
 ### CVE-2025-48827 (2025-05-27)
 
@@ -57498,7 +57606,6 @@
 </code>
 
 - [wyyazjjl/CVE-2024-45195](https://github.com/wyyazjjl/CVE-2024-45195)
-- [rogant7991/CVE-2024-45195](https://github.com/rogant7991/CVE-2024-45195)
 
 ### CVE-2024-45200 (2024-09-30)
 
@@ -59381,6 +59488,7 @@
 
 - [deauther890/CVE-2024-54772](https://github.com/deauther890/CVE-2024-54772)
 - [Seven11Eleven/CVE-2024-54772](https://github.com/Seven11Eleven/CVE-2024-54772)
+- [VictorAzariah/MikroTik-RouterOS-CVE-2024-54772](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772)
 
 ### CVE-2024-54819 (2025-01-07)
 
@@ -64439,6 +64547,7 @@
 </code>
 
 - [mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal](https://github.com/mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal)
+- [thiagosmith/CVE-2023-31059](https://github.com/thiagosmith/CVE-2023-31059)
 
 ### CVE-2023-31070
 - [bugprove/cve-2023-31070](https://github.com/bugprove/cve-2023-31070)
@@ -70021,7 +70130,6 @@
 - [breachnix/dirty-pipe-poc](https://github.com/breachnix/dirty-pipe-poc)
 - [Shotokhan/cve_2022_0847_shellcode](https://github.com/Shotokhan/cve_2022_0847_shellcode)
 - [githublihaha/DirtyPIPE-CVE-2022-0847](https://github.com/githublihaha/DirtyPIPE-CVE-2022-0847)
-- [MrP1xel/CVE-2022-0847-dirty-pipe-kernel-checker](https://github.com/MrP1xel/CVE-2022-0847-dirty-pipe-kernel-checker)
 - [jpts/CVE-2022-0847-DirtyPipe-Container-Breakout](https://github.com/jpts/CVE-2022-0847-DirtyPipe-Container-Breakout)
 - [LudovicPatho/CVE-2022-0847_dirty-pipe](https://github.com/LudovicPatho/CVE-2022-0847_dirty-pipe)
 - [DanaEpp/pwncat_dirtypipe](https://github.com/DanaEpp/pwncat_dirtypipe)
@@ -70082,6 +70190,7 @@
 - [real-tim-johnston/megaquagga-pentest-report](https://github.com/real-tim-johnston/megaquagga-pentest-report)
 - [JeevanAnand1202/Penetration-Test](https://github.com/JeevanAnand1202/Penetration-Test)
 - [gaganhm3018-art/CVE-2022-0847-Dirty-Pipe-](https://github.com/gaganhm3018-art/CVE-2022-0847-Dirty-Pipe-)
+- [android-cve-exploits/MrP1xel--CVE-2022-0847-dirty-pipe-kernel-checker](https://github.com/android-cve-exploits/MrP1xel--CVE-2022-0847-dirty-pipe-kernel-checker)
 - [t1ckprivate/CVE-2022-0847-Dirty-Pipe](https://github.com/t1ckprivate/CVE-2022-0847-Dirty-Pipe)
 - [vudangducminh/CVE-2022-0847](https://github.com/vudangducminh/CVE-2022-0847)
 - [mlucianoeze/linux-backport-CVE-2022-0847](https://github.com/mlucianoeze/linux-backport-CVE-2022-0847)
@@ -70189,6 +70298,7 @@
 - [r0lh/kygocera](https://github.com/r0lh/kygocera)
 - [h4po0n/kyocera-cve-2022-1026_SOAP1.1](https://github.com/h4po0n/kyocera-cve-2022-1026_SOAP1.1)
 - [D4RKMATT3R/KyoceraCredsDump](https://github.com/D4RKMATT3R/KyoceraCredsDump)
+- [VictorAzariah/Kyocera-Net-View-Address-Book-Exposure](https://github.com/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure)
 
 ### CVE-2022-1040 (2022-03-25)
 
@@ -80990,6 +81100,7 @@
 - [rdana55/CVE-2021-29447-PoC](https://github.com/rdana55/CVE-2021-29447-PoC)
 - [danilo1992-sys/CVE-2021-29447](https://github.com/danilo1992-sys/CVE-2021-29447)
 - [Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447](https://github.com/Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447)
+- [hvmin1/CVE-2021-29447-lab](https://github.com/hvmin1/CVE-2021-29447-lab)
 
 ### CVE-2021-29505 (2021-05-28)
 
@@ -93102,7 +93213,7 @@
 - [h8handles/CVE-2019-9978-Python3](https://github.com/h8handles/CVE-2019-9978-Python3)
 - [0xMoonrise/cve-2019-9978](https://github.com/0xMoonrise/cve-2019-9978)
 - [MAHajian/CVE-2019-9978](https://github.com/MAHajian/CVE-2019-9978)
-- [echoosso/CVE-2019-9978](https://github.com/echoosso/CVE-2019-9978)
+- [echosso/CVE-2019-9978](https://github.com/echosso/CVE-2019-9978)
 - [Housma/CVE-2019-9978-Social-Warfare-WordPress-Plugin-RCE](https://github.com/Housma/CVE-2019-9978-Social-Warfare-WordPress-Plugin-RCE)
 - [Vaidehim55/CVE-2019-9978-RCE-PoC](https://github.com/Vaidehim55/CVE-2019-9978-RCE-PoC)
 - [yup-Ivan/CVE-2019-9978](https://github.com/yup-Ivan/CVE-2019-9978)
@@ -103725,13 +103836,6 @@
 
 - [christopher-leese/cve-2015-1187-dir820l-firmware-reverse-engineering](https://github.com/christopher-leese/cve-2015-1187-dir820l-firmware-reverse-engineering)
 
-### CVE-2015-1201 (2015-01-20)
-
-<code>Privoxy before 3.0.22 allows remote attackers to cause a denial of service (file descriptor consumption) via unspecified vectors.  NOTE: the provenance of this information is unknown; the details are obtained solely from third party information.
-</code>
-
-- [Akshit0203/CVE-2015-1201-wordpress-Reflex-Gallery-plugin-RCE-PoC](https://github.com/Akshit0203/CVE-2015-1201-wordpress-Reflex-Gallery-plugin-RCE-PoC)
-
 ### CVE-2015-1318 (2015-04-17)
 
 <code>The crash reporting feature in Apport 2.13 through 2.17.x before 2.17.1 allows local users to gain privileges via a crafted usr/share/apport/apport file in a namespace (container).
@@ -104203,6 +104307,7 @@
 
 - [D3Ext/CVE-2015-4133](https://github.com/D3Ext/CVE-2015-4133)
 - [sug4r-wr41th/CVE-2015-4133](https://github.com/sug4r-wr41th/CVE-2015-4133)
+- [Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC](https://github.com/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC)
 
 ### CVE-2015-4495 (2015-08-08)
 
@@ -107421,6 +107526,13 @@
 - [NoTrustedx/Exploit_MS08-067](https://github.com/NoTrustedx/Exploit_MS08-067)
 - [BinRacer/ms08-067.py](https://github.com/BinRacer/ms08-067.py)
 - [BinRacer/ms08-067](https://github.com/BinRacer/ms08-067)
+
+### CVE-2008-4309 (2008-10-31)
+
+<code>Integer overflow in the netsnmp_create_subtree_cache function in agent/snmp_agent.c in net-snmp 5.4 before 5.4.2.1, 5.3 before 5.3.2.3, and 5.2 before 5.2.5.1 allows remote attackers to cause a denial of service (crash) via a crafted SNMP GETBULK request, which triggers a heap-based buffer overflow,  related to the number of responses or repeats.
+</code>
+
+- [VictorAzariah/SNMP-GETBULK-Reflection-DDoS](https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS)
 
 ### CVE-2008-4609 (2008-10-20)
 
