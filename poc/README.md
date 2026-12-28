@@ -119,7 +119,7 @@
 <code>There is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
 </code>
 
-- [z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
+- [tiezhuSeek/pixel8pro-arb-unbrick-guide](https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide)
 
 ### CVE-2026-01443
 - [gduma-phData/patch-CVE-2026-01443](https://github.com/gduma-phData/patch-CVE-2026-01443)
@@ -7803,6 +7803,7 @@
 - [Cobrastrike62/CVE-2026-27626-POC](https://github.com/Cobrastrike62/CVE-2026-27626-POC)
 - [abdelhakimgaferNetworkSec/Enigm-Writeup](https://github.com/abdelhakimgaferNetworkSec/Enigm-Writeup)
 - [Shisones/CVE-2026-27626](https://github.com/Shisones/CVE-2026-27626)
+- [Amoru-Bek/CVE-2026-27626-POC](https://github.com/Amoru-Bek/CVE-2026-27626-POC)
 
 ### CVE-2026-27636 (2026-02-25)
 
@@ -9068,7 +9069,6 @@
 - [yangh-beep/CVE-2026-31431-C](https://github.com/yangh-beep/CVE-2026-31431-C)
 - [JimmyPughtron/CVE-2026-31431-Copy-Fail---Minified-LPE-PoC](https://github.com/JimmyPughtron/CVE-2026-31431-Copy-Fail---Minified-LPE-PoC)
 - [4n4s4zi/copyfail-alpine](https://github.com/4n4s4zi/copyfail-alpine)
-- [1m1ssher/copy-fail-python](https://github.com/1m1ssher/copy-fail-python)
 - [ridhinva/linux-kernel-algif-aead-checker](https://github.com/ridhinva/linux-kernel-algif-aead-checker)
 - [Iamliuxiaozhen/copy_fail](https://github.com/Iamliuxiaozhen/copy_fail)
 - [songzzzz/CVE-2026-31431](https://github.com/songzzzz/CVE-2026-31431)
@@ -12619,7 +12619,7 @@
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
 - [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
-- [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
+- [kknong/CVE-2026-43499-WLZ-AN00-KernelSU](https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU)
 - [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
@@ -12650,6 +12650,8 @@
 - [sallybean/FireKernel](https://github.com/sallybean/FireKernel)
 - [sosukigara/oppo-a5-root](https://github.com/sosukigara/oppo-a5-root)
 - [llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock)
+- [sofa7320/CVE-2026-43499-for-nova6](https://github.com/sofa7320/CVE-2026-43499-for-nova6)
+- [janewas/vivo-z3i-ghostlock-temproot](https://github.com/janewas/vivo-z3i-ghostlock-temproot)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -13373,6 +13375,13 @@
 - [bluedragonsecurity/CVE-2026-46215-EXPLOIT](https://github.com/bluedragonsecurity/CVE-2026-46215-EXPLOIT)
 - [bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable](https://github.com/bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable)
 
+### CVE-2026-46227 (2026-05-28)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: revalidate list cursor after sctp_sendmsg_to_asoc() in SCTP_SENDALL\n\nThe SCTP_SENDALL path in sctp_sendmsg() iterates ep-&gt;asocs with\nlist_for_each_entry_safe(), which caches the next entry in @tmp before\nthe loop body runs.  The body calls sctp_sendmsg_to_asoc(), which may\ndrop the socket lock inside sctp_wait_for_sndbuf().\n\nWhile the lock is dropped, another thread can SCTP_SOCKOPT_PEELOFF the\nassociation cached in @tmp, migrating it to a new endpoint via\nsctp_sock_migrate() (list_del_init() + list_add_tail() to\nnewep-&gt;asocs), and optionally close the new socket which frees the\nassociation via kfree_rcu().  The cached @tmp can also be freed by a\nnetwork ABORT for that association, processed in softirq while the\nlock is dropped.\n\nsctp_wait_for_sndbuf() revalidates @asoc (the current entry) on re-lock\nvia the &quot;sk != asoc-&gt;base.sk&quot; and &quot;asoc-&gt;base.dead&quot; checks, but nothing\nrevalidates @tmp.  After a successful return, the iterator advances to\nthe stale @tmp, yielding either a use-after-free (if the peeled socket\nwas closed) or a list-walk onto the new endpoint's list head (type\nconfusion of &amp;newep-&gt;asocs as a struct sctp_association *).\n\nBoth are reachable from CapEff=0; the type-confusion path gives\ncontrolled indirect call via the outqueue.sched-&gt;init_sid pointer.\n\nFix by re-deriving @tmp from @asoc after sctp_sendmsg_to_asoc()\nreturns.  @asoc is known to still be on ep-&gt;asocs at that point: the\nonly callers that list_del an association from ep-&gt;asocs are\nsctp_association_free() (which sets asoc-&gt;base.dead) and\nsctp_assoc_migrate() (which changes asoc-&gt;base.sk), and\nsctp_wait_for_sndbuf() checks both under the lock before any\nsuccessful return; a tripped check propagates as err &lt; 0 and the loop\nbails before the re-derive.\n\nThe SCTP_ABORT path in sctp_sendmsg_check_sflags() returns 0 and the\nloop hits 'continue' before sctp_sendmsg_to_asoc() is ever called, so\nthe @tmp cached by list_for_each_entry_safe() still covers the\nlock-held free that ba59fb027307 (&quot;sctp: walk the list of asoc\nsafely&quot;) was added for.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-46227](https://github.com/xaocx-poc/le_grind_CVE-2026-46227)
+
 ### CVE-2026-46242 (2026-05-30)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\neventpoll: fix ep_remove struct eventpoll / struct file UAF\n\nep_remove() (via ep_remove_file()) cleared file-&gt;f_ep under\nfile-&gt;f_lock but then kept using @file inside the critical section\n(is_file_epoll(), hlist_del_rcu() through the head, spin_unlock).\nA concurrent __fput() taking the eventpoll_release() fastpath in\nthat window observed the transient NULL, skipped\neventpoll_release_file() and ran to f_op-&gt;release / file_free().\n\nFor the epoll-watches-epoll case, f_op-&gt;release is\nep_eventpoll_release() -&gt; ep_clear_and_put() -&gt; ep_free(), which\nkfree()s the watched struct eventpoll. Its embedded -&gt;refs\nhlist_head is exactly where epi-&gt;fllink.pprev points, so the\nsubsequent hlist_del_rcu()'s &quot;*pprev = next&quot; scribbles into freed\nkmalloc-192 memory.\n\nIn addition, struct file is SLAB_TYPESAFE_BY_RCU, so the slot\nbacking @file could be recycled by alloc_empty_file() --\nreinitializing f_lock and f_ep -- while ep_remove() is still\nnominally inside that lock. The upshot is an attacker-controllable\nkmem_cache_free() against the wrong slab cache.\n\nPin @file via epi_fget() at the top of ep_remove() and gate the\ncritical section on the pin succeeding. With the pin held @file\ncannot reach refcount zero, which holds __fput() off and\ntransitively keeps the watched struct eventpoll alive across the\nhlist_del_rcu() and the f_lock use, closing both UAFs.\n\nIf the pin fails @file has already reached refcount zero and its\n__fput() is in flight. Because we bailed before clearing f_ep,\nthat path takes the eventpoll_release() slow path into\neventpoll_release_file() and blocks on ep-&gt;mtx until the waiter\nside's ep_clear_and_put() drops it. The bailed epi's share of\nep-&gt;refcount stays intact, so the trailing ep_refcount_dec_and_test()\nin ep_clear_and_put() cannot free the eventpoll out from under\neventpoll_release_file(); the orphaned epi is then cleaned up\nthere.\n\nA successful pin also proves we are not racing\neventpoll_release_file() on this epi, so drop the now-redundant\nre-check of epi-&gt;dying under f_lock. The cheap lockless\nREAD_ONCE(epi-&gt;dying) fast-path bailout stays.
@@ -13416,6 +13425,13 @@
 - [Kentox493/CVE-2026-46300_Fragnesia](https://github.com/Kentox493/CVE-2026-46300_Fragnesia)
 - [porcumarcooo/THM-CVE-2026-46300-Fragnesia-Exploit](https://github.com/porcumarcooo/THM-CVE-2026-46300-Fragnesia-Exploit)
 - [foxcornlab/fragnesia-scanner](https://github.com/foxcornlab/fragnesia-scanner)
+
+### CVE-2026-46315 (2026-06-09)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nio_uring/waitid: clear waitid info before copying it to userspace\n\nIORING_OP_WAITID stores its result fields in struct io_waitid::info and\nlater copies them to userspace siginfo. The prep path initializes the\nrequest arguments, but it does not initialize info itself.\n\nIf the wait operation completes without reporting a child event, the common\nwait code can return without writing wo_info. In that case io_waitid_finish()\nstill copies iw-&gt;info to userspace, exposing stale bytes from the reused\nio_kiocb command storage.\n\nClear the result storage during prep so the io_uring path matches the\nregular waitid syscall, which uses a zero-initialized struct waitid_info.
+</code>
+
+- [AwesomeHyper/CVE-2026-46315](https://github.com/AwesomeHyper/CVE-2026-46315)
 
 ### CVE-2026-46316 (2026-06-09)
 
@@ -14433,6 +14449,13 @@
 - [bibotai/secveri-cve-2026-50011-positive](https://github.com/bibotai/secveri-cve-2026-50011-positive)
 - [bibotai/secveri-cve-2026-50011-negative](https://github.com/bibotai/secveri-cve-2026-50011-negative)
 
+### CVE-2026-50023 (2026-06-23)
+
+<code>yt-dlp is a command-line audio/video downloader. Prior to 2026.06.09, a vulnerability exists in yt-dlp that allows a remote attacker to write arbitrary OS-shortcut files (such as .desktop, .url, .webloc) to the user's filesystem, bypassing the remediation for CVE-2024-38519. The allowlist explicitly included the unsafe extensions .desktop, .url, and .webloc so that the functionality of the --write-link option (and its variants) could be preserved. These allowlist inclusions can be exploited by an attacker to write malicious OS-shortcut files in the context of a media or subtitles download. This vulnerability is fixed in 2026.06.09.
+</code>
+
+- [pavanchow/CVE-2026-50023](https://github.com/pavanchow/CVE-2026-50023)
+
 ### CVE-2026-50055 (2026-10-08)
 
 <code>A policy-enforcement flaw in Zimbra Collaboration Suite allows an authenticated user to bypass disabled mail forwarding by using a Sieve notify action to send copies of email content and headers to an arbitrary address.
@@ -14984,6 +15007,7 @@
 - [fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape)
 - [matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362)
 - [aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab)
+- [AwesomeHyper/CVE-2026-53362](https://github.com/AwesomeHyper/CVE-2026-53362)
 
 ### CVE-2026-53365 (2026-07-13)
 
@@ -15597,6 +15621,13 @@
 </code>
 
 - [danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn](https://github.com/danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn)
+
+### CVE-2026-56286 (2026-06-30)
+
+<code>Capgo before 12.128.2 contains an authentication bypass vulnerability in the account deletion endpoint that allows deletion without password re-authentication or secondary verification. Attackers can delete user accounts via session hijacking, CSRF attacks, or parameter tampering, resulting in unauthorized account deletion, data loss, and denial-of-service.
+</code>
+
+- [SaikiranJourney/SaikiranJourney](https://github.com/SaikiranJourney/SaikiranJourney)
 
 ### CVE-2026-56290 (2026-06-29)
 
@@ -17053,6 +17084,13 @@
 - [ashrafzaryouh/CVE-2026-64531](https://github.com/ashrafzaryouh/CVE-2026-64531)
 - [HackSpeak/CVE-2026-64531](https://github.com/HackSpeak/CVE-2026-64531)
 
+### CVE-2026-64556 (2026-07-29)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf/core: Detach event groups during remove_on_exec\n\nperf_event_remove_on_exec() removes events by calling\nperf_event_exit_event(). For top-level events, this removes the event from\nthe context with DETACH_EXIT only.\n\nThis can leave inconsistent group state when a removed event is a group\nleader and the group contains siblings without remove_on_exec. If the group\nwas active, the surviving siblings can remain active and attached to the\nremoved leader's sibling list, but are no longer represented by a valid\ngroup leader on the PMU context active lists.\n\nA later close of the removed leader uses DETACH_GROUP and can promote the\nstill-active siblings from this stale group state. The next schedule-in can\nthen add an already-linked active_list entry again, corrupting the PMU\ncontext active list.\n\nWith DEBUG_LIST enabled, this is caught as a list_add double-add in\nmerge_sched_in().\n\nFix this by detaching group relationships when remove_on_exec removes an\nevent. This preserves the existing task-exit and revoke behavior, while\nensuring surviving siblings are ungrouped before the removed event leaves\nthe context.
+</code>
+
+- [AwesomeHyper/CVE-2026-64556](https://github.com/AwesomeHyper/CVE-2026-64556)
+
 ### CVE-2026-64560 (2026-07-29)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nposix-cpu-timers: Prevent UAF caused by non-leader exec() race\n\nWongi and Jungwoo decoded and reported a non-leader exec() related race\nwhich can result in an UAF:\n\n sys_timer_delete()</code>
@@ -17959,6 +17997,13 @@
 
 - [aramosf/CVE-2026-68398](https://github.com/aramosf/CVE-2026-68398)
 
+### CVE-2026-68458 (2026-08-15)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nbinder: cache secctx size before release zeroes it\n\nbinder_transaction() bounds the scatter-gather buffer area with\nsg_buf_end_offset and subtracts the aligned LSM context size because\nthe secctx is written at the tail of that area.  The subtraction reads\nlsmctx.len, but that field has already been cleared by the time the\nline runs:\n\n    security_secid_to_secctx(secid, &amp;lsmctx)   /* lsmctx.len set */\n    lsmctx_aligned_size = ALIGN(lsmctx.len, sizeof(u64))\n    extra_buffers_size += lsmctx_aligned_size\n    ...\n    security_release_secctx(&amp;lsmctx)            /* memset zeroes len */\n    ...\n    sg_buf_end_offset = sg_buf_offset + extra_buffers_size\n                        - ALIGN(lsmctx.len, sizeof(u64)) /* ALIGN(0,8) */\n\nsecurity_release_secctx() does memset(cp, 0, sizeof(*cp)), so lsmctx.len\nreads back as 0 and the subtraction contributes nothing, leaving\nsg_buf_end_offset too large by the aligned secctx size on every\ntransaction to a txn_security_ctx node.\n\nEach BINDER_TYPE_PTR object then derives buf_left = sg_buf_end_offset -\nsg_buf_offset as the sole upper bound on its copy, so the inflated end\noffset lets the copy run into the bytes that already hold the secctx.\n\nThe aligned size must therefore be cached before release rather than\nre-read from the now-cleared field.  Fix by caching it in\nlsmctx_aligned_size at function scope when it is first computed and\nsubtracting lsmctx_aligned_size instead of re-reading lsmctx.len after\nrelease.  Reuse the same value for the earlier buf_offset computation.
+</code>
+
+- [AwesomeHyper/CVE-2026-68458](https://github.com/AwesomeHyper/CVE-2026-68458)
+
 ### CVE-2026-68524 (2026-11-05)
 
 <code>An unauthenticated attacker can exploit temporary-file handling, access an open file descriptor, and inject a &quot;file:&quot; URI to cause OFBiz to load an attacker-controlled Screen definition.\n\n\n\nThe described vulnerability was discovered independantly twice, with each having a CVE assigned. See References.\n\n\n\nThis issue affects Apache OFBiz: before 24.09.08.\n\n\n\nUsers are recommended to upgrade to version 24.09.08, which fixes the issue.
@@ -18409,6 +18454,13 @@
 </code>
 
 - [ashrafzaryouh/CVE-2026-72018](https://github.com/ashrafzaryouh/CVE-2026-72018)
+
+### CVE-2026-72402 (2026-08-15)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Mask pseudo pointer values in verifier logs\n\nprint_bpf_insn() masks ldimm64 immediates for pointer-bearing pseudo\nsources when pointer leaks are not allowed, but the mask only covers\nBPF_PSEUDO_MAP_FD and BPF_PSEUDO_MAP_VALUE.\n\nBPF_PSEUDO_MAP_IDX, BPF_PSEUDO_MAP_IDX_VALUE, and BPF_PSEUDO_BTF_ID can\nalso be resolved to kernel pointer values before the verifier log prints\nthe instruction. Include them in the existing pointer classification so\nthe log prints 0x0 instead of the rewritten address.
+</code>
+
+- [AwesomeHyper/CVE-2026-72402](https://github.com/AwesomeHyper/CVE-2026-72402)
 
 ### CVE-2026-72422 (2026-08-15)
 
@@ -19922,6 +19974,13 @@
 - [ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775)
 - [AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775)
 
+### CVE-2026-80778 (2026-09-04)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nfutex/pi: Reject cross-mm private futex owners\n\nA private futex key borrows the waiter's mm without taking an mm_users\nreference. Nevertheless, attach_to_pi_owner() currently accepts an owner\nfrom a different address space and copies the private key into the owner's\nPI state.\n\nWhen that owner exits, exit_pi_state_list() uses the saved key to find the\nhash bucket and acquires a reference to the waiter's private hash. If the\nlast user of the waiter's mm exits concurrently, futex_hash_free() frees\nthe hash while the owner still uses its bucket and reference.\n\nPrevent this by validating in attach_to_pi_owner() that, for private\nfutexes, the owner mm and waiter mm are the same. Perform the check with\nthe owner's pi_lock held and after validating owner::futex::state to\nserialize against a concurrent PI-state exit cleanup.\n\n[ tglx: Amended comment ]
+</code>
+
+- [AwesomeHyper/CVE-2026-80778](https://github.com/AwesomeHyper/CVE-2026-80778)
+
 ### CVE-2026-80844 (2026-09-04)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: ah6: validate routing header segments_left\n\nAH6 rearranges routing-header addresses before computing or verifying the\nICV. ipv6_rearrange_rthdr() assumes that segments_left is not larger than\nthe number of addresses described by the routing header's hdrlen field.\n\nThat assumption does not hold for raw IPv6 HDRINCL packets. A packet with\nhdrlen equal to 2 describes one address, but can carry an arbitrary\nsegments_left value. With segments_left equal to 255, the function moves\nits address pointer 4,064 bytes backwards and passes a 4,064-byte length to\nmemmove(), resulting in an out-of-bounds access.\n\nValidate the invariant locally before modifying the routing header or\nperforming any address-pointer arithmetic, and propagate malformed-header\nerrors to the existing AH6 input and output error paths.
@@ -21355,6 +21414,13 @@
 </code>
 
 - [rockmelodies/CVE-2026-89633](https://github.com/rockmelodies/CVE-2026-89633)
+
+### CVE-2026-89746 (2026-09-11)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Fix use-after-free with same-name named triggers\n\nWhen two hist triggers on different events are registered with the same\nname=, the second one reuses the first as named_data.  Both are added to\ntr-&gt;hist_vars by save_hist_vars() during event_hist_trigger_parse(),\nbecause save_hist_vars() is called before event_trigger_register() while\nthe named reuse is only detected later, in hist_register_trigger().\n\nIn the named-data branch hist_register_trigger() then frees the second\nhistogram's hist_data via destroy_hist_data(), but never removes its\ntr-&gt;hist_vars list entry, leaving a dangling pointer and leaking the\ntrace_array reference it holds.\n\nA later hist trigger that references a variable makes find_var_file()\nwalk tr-&gt;hist_vars and dereference the freed hist_data.  The bug is\nreproducible from userspace by writing three hist triggers to tracefs:\n\n  cd /sys/kernel/tracing\n  echo 'hist:keys=common_pid:x=common_pid:name=mh' &gt; events/sched/sched_switch/trigger\n  echo 'hist:keys=common_pid:x=common_pid:name=mh' &gt; events/sched/sched_process_fork/trigger\n  echo 'hist:keys=common_pid:vals=$x' &gt; events/sched/sched_process_exit/trigger\n\nThe third write panics the kernel:\n\n  BUG: KASAN: slab-use-after-free in find_var_file.part.0+0x272/0x290\n  Read of size 8 at addr ffff888001f8a0e0 by task sh/1\n  CPU: 1 UID: 0 PID: 1 Comm: sh Tainted: G      D          N\n  Call Trace:\n    find_var_file.part.0\n    find_event_var\n    parse_atom\n    parse_expr\n    __create_val_field\n    event_hist_trigger_parse\n    trigger_process_regex\n    event_trigger_write\n    vfs_write\n    ksys_write\n    do_syscall_64\n    entry_SYSCALL_64_after_hwframe\n  Allocated by task 1:\n    event_hist_trigger_parse\n  Freed by task 1:\n    hist_register_trigger+0x618/0xa30\n    event_hist_trigger_parse\n  The buggy address belongs to freed 2048-byte region\n  Oops: general protection fault ... RIP: find_var_file.part.0\n  Kernel panic - not syncing: Attempted to kill init! exitcode=0x0000000b\n\nFix by removing the hist_data from tr-&gt;hist_vars and releasing the\ntrace_array reference in the named-data branch of hist_register_trigger()\nbefore freeing the hist_data.
+</code>
+
+- [AwesomeHyper/CVE-2026-89746](https://github.com/AwesomeHyper/CVE-2026-89746)
 
 ### CVE-2026-89754 (2026-09-11)
 
@@ -22797,7 +22863,6 @@
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 - [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
-- [Jamlee/oppo_r17pro_su](https://github.com/Jamlee/oppo_r17pro_su)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -22805,6 +22870,7 @@
 
 - [woshigenm/CVE-2026-98499](https://github.com/woshigenm/CVE-2026-98499)
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
+- [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -22812,6 +22878,7 @@
 </code>
 
 - [woshigenm/CVE-2026-98937](https://github.com/woshigenm/CVE-2026-98937)
+- [AwesomeHyper/CVE-2026-98937](https://github.com/AwesomeHyper/CVE-2026-98937)
 
 ### CVE-2026-99163 (2026-10-28)
 
@@ -22826,6 +22893,7 @@
 </code>
 
 - [0xdeadcat/CVE-2026-99223](https://github.com/0xdeadcat/CVE-2026-99223)
+- [AwesomeHyper/CVE-2026-99223](https://github.com/AwesomeHyper/CVE-2026-99223)
 
 ### CVE-2026-99233 (2026-11-02)
 
@@ -22984,6 +23052,7 @@
 - [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
 - [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
 - [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
+- [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -22991,6 +23060,13 @@
 </code>
 
 - [Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP](https://github.com/Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP)
+
+### CVE-2026-99730 (2026-11-20)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: finish fault cleanup before dropping the fault lock\n\nOn a retried fault, a fatal signal interrupting the folio lock wait\nmakes lock_folio_maybe_drop_mmap() drop the fault lock without pinning\nthe file. However, filemap_fault() may still need to release\nmapping-&gt;invalidate_lock. A concurrent munmap() can release the last\nfile reference and free the mapping before that unlock.\n\nDefer dropping the fault lock to filemap_fault()'s retry cleanup, after\nreleasing invalidate_lock. If the fault lock was already dropped for\nI/O, release the existing file reference instead. Keep the fault lock\nheld for FAULT_FLAG_RETRY_NOWAIT as before.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-99730](https://github.com/xaocx-poc/le_grind_CVE-2026-99730)
 
 ### CVE-2026-99999 (2026-10-15)
 
@@ -23490,7 +23566,6 @@
 
 - [fixedbyreboot/CVE-2026-102895-POC](https://github.com/fixedbyreboot/CVE-2026-102895-POC)
 - [i2319900-netizen/dz10python](https://github.com/i2319900-netizen/dz10python)
-- [sdkhhp/CVE-2026-102895](https://github.com/sdkhhp/CVE-2026-102895)
 
 ### CVE-2026-102945 (2026-11-19)
 
@@ -24158,6 +24233,9 @@
 </code>
 
 - [CompleteTech-Security/docker-hub-ghostpat-check](https://github.com/CompleteTech-Security/docker-hub-ghostpat-check)
+
+### CVE-2026-105478
+- [suce0155/CVE-2026-105478](https://github.com/suce0155/CVE-2026-105478)
 
 ### CVE-2026-105481 (2026-10-23)
 
@@ -25700,6 +25778,7 @@
 - [hazartaspinar/PHP-Exploit-Pack](https://github.com/hazartaspinar/PHP-Exploit-Pack)
 - [jakeloai/jlf-php2shell](https://github.com/jakeloai/jlf-php2shell)
 - [sedat0kara/php2shell-defense-toolkit](https://github.com/sedat0kara/php2shell-defense-toolkit)
+- [Yordanosmelaku/php2shell-hunter](https://github.com/Yordanosmelaku/php2shell-hunter)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -26902,6 +26981,7 @@
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
 - [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
+- [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -28667,6 +28747,7 @@
 - [araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH)
 - [Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit)
 - [Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC)
+- [d0t0toxin/cve-2026-123158-poc](https://github.com/d0t0toxin/cve-2026-123158-poc)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -28912,6 +28993,20 @@
 
 - [Nxploited/CVE-2026-124450](https://github.com/Nxploited/CVE-2026-124450)
 
+### CVE-2026-124499 (2026-11-08)
+
+<code>A vulnerability was identified in Fengoffice Feng Office up to 3.11.13.11/4.2.1.2. This affects the function write_translations of the file application/controllers/ToolController.class.php of the component Translation Tool. The manipulation of the argument lang leads to code injection. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [Marsh232/CVE-2026-124499](https://github.com/Marsh232/CVE-2026-124499)
+
+### CVE-2026-124500 (2026-11-08)
+
+<code>A security flaw has been discovered in Fengoffice Feng Office up to 3.11.13.11/4.2.1.2. This impacts the function upload_document_image of the file application/controllers/FilesController.class.php of the component File Handler. The manipulation of the argument url results in server-side request forgery. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [Marsh232/CVE-2026-124500](https://github.com/Marsh232/CVE-2026-124500)
+
 ### CVE-2026-124552 (2026-11-08)
 
 <code>Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Shorewall and Shorewall6 modules' list.cgi, which renders table fields and COMMENT lines unescaped. Authenticated users with table edit permission can store JavaScript via savecmt.cgi or table entries that executes when other users, including root, view the list page.
@@ -28945,6 +29040,7 @@
 - [Christbowel/CVE-2026-124827-POC](https://github.com/Christbowel/CVE-2026-124827-POC)
 - [Luscious8/Django4shell](https://github.com/Luscious8/Django4shell)
 - [flexEST/django4shell-checker](https://github.com/flexEST/django4shell-checker)
+- [Yordanosmelaku/django4shell-checker](https://github.com/Yordanosmelaku/django4shell-checker)
 
 ### CVE-2026-124851 (2026-11-23)
 
@@ -33423,6 +33519,7 @@
 </code>
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
+- [tegos-blog/article-laravel-11-trimstrings](https://github.com/tegos-blog/article-laravel-11-trimstrings)
 
 ### CVE-2026-142621 (2026-12-22)
 
@@ -33696,7 +33793,6 @@
 - [DustyStudy/cs-iis-bouncer](https://github.com/DustyStudy/cs-iis-bouncer)
 - [c4bbage/nemesiis-waf](https://github.com/c4bbage/nemesiis-waf)
 - [GitJump/NemesIIS-Triage](https://github.com/GitJump/NemesIIS-Triage)
-- [1m1ssher/NemesIIS-CVE-2026-142748](https://github.com/1m1ssher/NemesIIS-CVE-2026-142748)
 - [TSVgroup1/nemesiis-iis-check](https://github.com/TSVgroup1/nemesiis-iis-check)
 - [NCBrady/NemesIIS](https://github.com/NCBrady/NemesIIS)
 - [saiedatef/CVE-2026-142748-NemesIIS-Detections](https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections)
@@ -33819,6 +33915,7 @@
 - [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
 - [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)
+- [xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -33858,6 +33955,13 @@
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 - [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
+
+### CVE-2026-143568 (2026-12-07)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: stop fault-around when the walk steps back\n\nfilemap_map_pages() can dereference a PTE pointer outside the page table\nit locked.  KASAN has reported this as a use-after-free read [1].  The\nsame path can also write out of bounds.  When the stray entry reads as\nnone, the fault-around loop maps a page there with set_pte_range().\n\nIts fault-around loop walks the page cache and moves vmf-&gt;pte by the\nchange in index.  A lower index moves it back.  xas_find() can step back\nto a lower index when a multi-index entry is split during the walk.\n\n[1] fixes xas_find(), but the loop still relies on the walk never stepping\nback.  Stop the fault-around when the walk steps back.  -&gt;fault() maps the\nfaulting page if the loop did not.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-143568](https://github.com/xaocx-poc/le_grind_CVE-2026-143568)
 
 ### CVE-2026-143665 (2026-12-07)
 
@@ -34135,7 +34239,7 @@
 </code>
 
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
-- [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
+- [GoubaLab/BIG-IP-F5-CVE-2026-145717](https://github.com/GoubaLab/BIG-IP-F5-CVE-2026-145717)
 - [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
@@ -34218,6 +34322,18 @@
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 - [Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go)
 - [Luscious8/-CVE-2026-145930](https://github.com/Luscious8/-CVE-2026-145930)
+- [Quaerendir/cve-2026-145930-dirtywrap-ktls-audit](https://github.com/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit)
+- [MrDreamReal/Dirty-Wrap-CVE-2026-145930](https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930)
+- [sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6)
+- [imzlh/CVE-2026-145930-PLQ110](https://github.com/imzlh/CVE-2026-145930-PLQ110)
+- [hylivibecoder/6.12.96-altlinux-temp-root](https://github.com/hylivibecoder/6.12.96-altlinux-temp-root)
+
+### CVE-2026-145931 (2026-12-16)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: fix OOB write in attr_wof_frame_info()\n\nIn attr_wof_frame_info(), the offset-table read range for a nonresident\nWofCompressedData stream is:\n\n    u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1);\n    u64 to   = min(from + PAGE_SIZE, wof_size);\n    ...\n    ntfs_read_run(sbi, run, addr, from, to - from);\n\nA crafted image sets WofCompressedData.nres.data_size to 0xfff while the\nfile is large enough to request frame 1024 (offset 0x400000). This gives\nfrom=0x1000, to=0xfff. The unsigned (to - from) wraps to 0xffffffffffffffff\nand ntfs_read_write_run() overflows the single-page offs_folio via memcpy.\n\nTriggered by pread() on a mounted NTFS image. Depending on adjacent\nmemory layout at the time of the overflow, KASAN reports this as\nslab-out-of-bounds, use-after-free, or slab-use-after-free all at\nntfs_read_write_run(). Secondary corruption/panic paths were also observed.\n\nReject the read when the offset-table page is outside the stream.
+</code>
+
+- [akiyamatsiyuki/CVE-2026-145931](https://github.com/akiyamatsiyuki/CVE-2026-145931)
 
 ### CVE-2026-146294 (2026-12-22)
 
@@ -34225,6 +34341,13 @@
 </code>
 
 - [tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF)
+
+### CVE-2026-146299 (2026-12-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER\n\nUnder perf_event_paranoid = 2, an unprivileged caller can open a\ntask-scoped counting trace event (including tracepoints and tracefs\nuprobes) with attr.exclude_kernel = 1 and attach trace event filters via\nPERF_EVENT_IOC_SET_FILTER without passing perf_allow_kernel(). Trace\nevent filter predicates are parsed by create_filter() and support kernel\nsymbol and address matching (such as the .function modifier), exposing\nkernel address information to callers that are not allowed kernel\nprofiling.\n\nRequire perf_allow_kernel() before applying trace event filters in\nperf_event_set_filter().
+</code>
+
+- [AwesomeHyper/CVE-2026-146299](https://github.com/AwesomeHyper/CVE-2026-146299)
 
 ### CVE-2026-146388 (2026-12-22)
 
@@ -34424,6 +34547,13 @@
 
 - [googlesky/CVE-2026-149109](https://github.com/googlesky/CVE-2026-149109)
 
+### CVE-2026-149118 (2026-12-27)
+
+<code>Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS connector must be enabled and reachable to be exploitable; WebSocket transport is disabled by default in the standard broker configuration.\n\n\n\nThis issue affects Apache ActiveMQ HTTP: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.
+</code>
+
+- [Christbowel/CVE-2026-149118-POC](https://github.com/Christbowel/CVE-2026-149118-POC)
+
 ### CVE-2026-149136 (2026-12-09)
 
 <code>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.
@@ -34598,6 +34728,13 @@
 
 - [Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro)
 
+### CVE-2026-150638 (2026-12-12)
+
+<code>changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability because state-changing actions such as /delete, /settings/reset-api-key and /tags/delete_all are registered as GET routes without CSRF token or Origin checks. Attackers can lure a logged-in operator to a page navigating to these URLs to delete all watches, pause monitoring, mute notifications, regenerate API tokens, or remove backups.
+</code>
+
+- [ashrexon/CVE-2026-150638](https://github.com/ashrexon/CVE-2026-150638)
+
 ### CVE-2026-150648 (2026-12-12)
 
 <code>SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager's bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transfer entries.
@@ -34765,6 +34902,13 @@
 </code>
 
 - [neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check)
+
+### CVE-2026-153129 (2026-12-15)
+
+<code>Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-153129](https://github.com/xaocx-poc/le_grind_CVE-2026-153129)
 
 ### CVE-2026-153343 (2026-12-16)
 
@@ -35234,6 +35378,13 @@
 
 - [superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212)
 
+### CVE-2026-160414 (2026-12-26)
+
+<code>OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
+</code>
+
+- [Christbowel/CVE-2026-160414-POC](https://github.com/Christbowel/CVE-2026-160414-POC)
+
 ### CVE-2026-160415 (2026-12-26)
 
 <code>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.
@@ -35271,7 +35422,7 @@
 
 ### CVE-2026-160584 (2026-12-27)
 
-<code>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.
+<code>ECC (ecc-universal) 1.9.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.
 </code>
 
 - [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)
@@ -35282,6 +35433,60 @@
 </code>
 
 - [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)
+- [evenomn/CVE-2026-160591](https://github.com/evenomn/CVE-2026-160591)
+- [rockmelodies/vim-modeline-rce-poc](https://github.com/rockmelodies/vim-modeline-rce-poc)
+- [YuzuSa1t/CVE-2026-160591-vim](https://github.com/YuzuSa1t/CVE-2026-160591-vim)
+- [Nullbyte0x/CVE-2026-160591-WSL-PoC](https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC)
+- [ashrafzaryouh/CVE-2026-160591](https://github.com/ashrafzaryouh/CVE-2026-160591)
+
+### CVE-2026-160603 (2026-12-28)
+
+<code>A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [xiaobai718-ab/CVE-2026-160603](https://github.com/xiaobai718-ab/CVE-2026-160603)
+
+### CVE-2026-160639 (2026-12-27)
+
+<code>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.
+</code>
+
+- [googlesky/CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639)
+
+### CVE-2026-160651 (2026-12-28)
+
+<code>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.
+</code>
+
+- [googlesky/CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651)
+
+### CVE-2026-160661 (2026-12-28)
+
+<code>TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.
+</code>
+
+- [superslop/CVE-2026-160661](https://github.com/superslop/CVE-2026-160661)
+
+### CVE-2026-160662 (2026-12-28)
+
+<code>Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.
+</code>
+
+- [superslop/CVE-2026-160662](https://github.com/superslop/CVE-2026-160662)
+
+### CVE-2026-160695 (2026-12-28)
+
+<code>The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with attacker-chosen commands to coding-agent configuration, and run commands on the machine through the terminal WebSocket.
+</code>
+
+- [superslop/CVE-2026-160695](https://github.com/superslop/CVE-2026-160695)
+
+### CVE-2026-160697 (2026-12-28)
+
+<code>LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.
+</code>
+
+- [googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -39010,6 +39215,7 @@
 - [abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE](https://github.com/abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE)
 - [grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco)
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)
+- [mister-utka/CVE-2025-20281-PoC](https://github.com/mister-utka/CVE-2025-20281-PoC)
 
 ### CVE-2025-20282 (2025-06-25)
 
@@ -41343,9 +41549,6 @@
 ### CVE-2025-31336
 - [coleleavitt/AAMVA-PDF417-Vulnerability-Research](https://github.com/coleleavitt/AAMVA-PDF417-Vulnerability-Research)
 
-### CVE-2025-31337
-- [1numak1/CVE-2025-31337](https://github.com/1numak1/CVE-2025-31337)
-
 ### CVE-2025-31486 (2025-04-03)
 
 <code>Vite is a frontend tooling framework for javascript. The contents of arbitrary files can be returned to the browser. By adding ?.svg with ?.wasm?init or with sec-fetch-dest: script header, the server.fs.deny restriction was able to bypass. This bypass is only possible if the file is smaller than build.assetsInlineLimit (default: 4kB) and when using Vite 6.0+. Only apps explicitly exposing the Vite dev server to the network (using --host or server.host config option) are affected. This vulnerability is fixed in 4.5.12, 5.4.17, 6.0.14, 6.1.4, and 6.2.5.
@@ -41718,6 +41921,7 @@
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)
 - [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)
 - [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)
+- [exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup](https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup)
 
 ### CVE-2025-32579 (2025-04-11)
 
@@ -41895,6 +42099,13 @@
 </code>
 
 - [cppghoul/CVE-2025-34071](https://github.com/cppghoul/CVE-2025-34071)
+
+### CVE-2025-34073 (2025-07-02)
+
+<code>An unauthenticated command injection vulnerability exists in stamparm/maltrail (Maltrail) versions &lt;=0.54. A remote attacker can execute arbitrary operating system commands via the username parameter in a POST request to the /login endpoint. This occurs due to unsafe handling of user-supplied input passed to subprocess.check_output() in core/http.py, allowing injection of shell metacharacters. Exploitation does not require authentication and commands are executed with the privileges of the Maltrail process.
+</code>
+
+- [Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073)
 
 ### CVE-2025-34077 (2025-07-09)
 
@@ -45395,6 +45606,7 @@
 - [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
 - [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)
+- [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -63895,7 +64107,7 @@
 - [pbj2647/CVE-2023-25813](https://github.com/pbj2647/CVE-2023-25813)
 - [numbbvi/CVE-2023-25813](https://github.com/numbbvi/CVE-2023-25813)
 - [sea-middle/cve-2023-25813](https://github.com/sea-middle/cve-2023-25813)
-- [h-gunp/CVE-2023-25813-TEST](https://github.com/h-gunp/CVE-2023-25813-TEST)
+- [c1avis/CVE-2023-25813-TEST](https://github.com/c1avis/CVE-2023-25813-TEST)
 - [junhye-park/homework-sequelize-cve-2023-25813](https://github.com/junhye-park/homework-sequelize-cve-2023-25813)
 
 ### CVE-2023-25950 (2023-04-11)
@@ -66707,6 +66919,7 @@
 
 - [d0rb/CVE-2023-36899](https://github.com/d0rb/CVE-2023-36899)
 - [midisec/CVE-2023-36899](https://github.com/midisec/CVE-2023-36899)
+- [harshdhamaniya/aspnet-cookieless-exfil](https://github.com/harshdhamaniya/aspnet-cookieless-exfil)
 
 ### CVE-2023-36900 (2023-08-08)
 
@@ -72488,7 +72701,6 @@
 - [randallbanner/Spring-Cloud-Function-Vulnerability-CVE-2022-22963-RCE](https://github.com/randallbanner/Spring-Cloud-Function-Vulnerability-CVE-2022-22963-RCE)
 - [gunzf0x/CVE-2022-22963](https://github.com/gunzf0x/CVE-2022-22963)
 - [nikn0laty/RCE-in-Spring-Cloud-CVE-2022-22963](https://github.com/nikn0laty/RCE-in-Spring-Cloud-CVE-2022-22963)
-- [xmqaq/CVE-2022-22963](https://github.com/xmqaq/CVE-2022-22963)
 - [jrbH4CK/CVE-2022-22963](https://github.com/jrbH4CK/CVE-2022-22963)
 - [Shayz614/CVE-2022-22963](https://github.com/Shayz614/CVE-2022-22963)
 - [808rsec/CVE-2022-22963](https://github.com/808rsec/CVE-2022-22963)
@@ -75219,8 +75431,8 @@
 <code>In PHP versions prior to 7.4.33, 8.0.25 and 8.1.12, when using imageloadfont() function in gd extension, it is possible to supply a specially crafted font file, such as if the loaded font is used with imagechar() function, the read outside allocated buffer will be used. This can lead to crashes or disclosure of confidential information. 
 </code>
 
-- [sepkascurty-cpu/CVE-2022-31630---Proof-of-Concept-Exploit-untuk-PHP-7.4.33](https://github.com/sepkascurty-cpu/CVE-2022-31630---Proof-of-Concept-Exploit-untuk-PHP-7.4.33)
-- [sepkascurty-cpu/php-exploit_cve-2022-31630](https://github.com/sepkascurty-cpu/php-exploit_cve-2022-31630)
+- [Subpebble/CVE-2022-31630---Proof-of-Concept-Exploit-untuk-PHP-7.4.33](https://github.com/Subpebble/CVE-2022-31630---Proof-of-Concept-Exploit-untuk-PHP-7.4.33)
+- [Subpebble/php-exploit_cve-2022-31630](https://github.com/Subpebble/php-exploit_cve-2022-31630)
 
 ### CVE-2022-31691 (2022-11-04)
 
@@ -76406,6 +76618,7 @@
 - [MissMudan/e5u-root-notes](https://github.com/MissMudan/e5u-root-notes)
 - [DazBot13-boopt/sc9863a-flash-free](https://github.com/DazBot13-boopt/sc9863a-flash-free)
 - [FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock)
+- [GensOsOfc/oem-unlock](https://github.com/GensOsOfc/oem-unlock)
 
 ### CVE-2022-38725 (2023-01-23)
 
@@ -89129,6 +89342,7 @@
 
 - [b4ny4n/CVE-2020-13151](https://github.com/b4ny4n/CVE-2020-13151)
 - [ByteMe1001/CVE-2020-13151-POC-Aerospike-Server-Host-Command-Execution-RCE-](https://github.com/ByteMe1001/CVE-2020-13151-POC-Aerospike-Server-Host-Command-Execution-RCE-)
+- [muhammadhendro/CVE-2020-13151-](https://github.com/muhammadhendro/CVE-2020-13151-)
 
 ### CVE-2020-13158 (2020-06-22)
 
@@ -92437,6 +92651,7 @@
 - [cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root)
 - [lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215)
 - [marinkovicPavle/w204-ch007-root](https://github.com/marinkovicPavle/w204-ch007-root)
+- [diknom/diknom-l01j-root](https://github.com/diknom/diknom-l01j-root)
 
 ### CVE-2019-2525 (2019-01-16)
 
@@ -94526,6 +94741,7 @@
 <code>In Webmin through 1.910, any user authorized to the &quot;Package Updates&quot; module can execute arbitrary commands with root privileges via the data parameter to update.cgi.
 </code>
 
+- [berkaycokgor/exploits](https://github.com/berkaycokgor/exploits)
 - [bkaraceylan/CVE-2019-12840_POC](https://github.com/bkaraceylan/CVE-2019-12840_POC)
 - [KrE80r/webmin_cve-2019-12840_poc](https://github.com/KrE80r/webmin_cve-2019-12840_poc)
 - [anasbousselham/webminscan](https://github.com/anasbousselham/webminscan)
@@ -95294,7 +95510,6 @@
 - [0xDivyanshu-new/CVE-2019-16098](https://github.com/0xDivyanshu-new/CVE-2019-16098)
 - [Fl0sec/RTCore64-CVE-2019-16098](https://github.com/Fl0sec/RTCore64-CVE-2019-16098)
 - [Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE](https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE)
-- [VortexCry-Organization/VortexCry-Ransomware-Release](https://github.com/VortexCry-Organization/VortexCry-Ransomware-Release)
 - [CrowTheArchfiend/RTCore64-probe](https://github.com/CrowTheArchfiend/RTCore64-probe)
 - [00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)
 
@@ -105482,6 +105697,7 @@
 - [Bri2327/vulnerables](https://github.com/Bri2327/vulnerables)
 - [gigirahamaa/heartbleed-project-](https://github.com/gigirahamaa/heartbleed-project-)
 - [googlesky/CVE-2014-0160](https://github.com/googlesky/CVE-2014-0160)
+- [Sinclair-293/CVE-2014-0160-Heart-Bleed](https://github.com/Sinclair-293/CVE-2014-0160-Heart-Bleed)
 
 ### CVE-2014-0166 (2014-04-09)
 
@@ -106094,6 +106310,7 @@
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2014-6271-Shellshock](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2014-6271-Shellshock)
 - [ItzSteve04/shellshock-linux-host-hardening-lab](https://github.com/ItzSteve04/shellshock-linux-host-hardening-lab)
 - [edyekomu/CVE-2014-6271-PoC](https://github.com/edyekomu/CVE-2014-6271-PoC)
+- [Sinclair-293/CVE_2014_6271-Shell-shock](https://github.com/Sinclair-293/CVE_2014_6271-Shell-shock)
 
 ### CVE-2014-6287 (2014-10-07)
 
