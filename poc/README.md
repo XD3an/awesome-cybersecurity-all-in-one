@@ -4075,6 +4075,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
+- [Keller-EC/SMA-15409](https://github.com/Keller-EC/SMA-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -5078,6 +5079,13 @@
 
 - [HORKimhab/Cisco-CVE-2026-20303-More](https://github.com/HORKimhab/Cisco-CVE-2026-20303-More)
 
+### CVE-2026-20305 (2026-09-16)
+
+<code>A vulnerability in the diagnostic tools of Cisco ISE and ISE-PIC could allow an authenticated, remote attacker to perform command injection attacks on the underlying operating system and elevate privileges to&amp;nbsp;root. To exploit this vulnerability, the attacker must have valid administrative credentials.\r\n\r\nThis vulnerability is due to improper validation of user-supplied input. An attacker could exploit this vulnerability by sending crafted commands to the web-based management interface of an affected device. A successful exploit could allow the attacker to execute arbitrary code on the device and elevate privileges to root. In single-node deployments, successful exploitation of this vulnerability could cause the affected ISE node to become unavailable, resulting in a denial of service (DoS) condition. In that condition, endpoints that have not already authenticated would be unable to access the network until the node is restored.
+</code>
+
+- [mister-utka/CVE-2026-20305-PoC-Reverse-Shell](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
+
 ### CVE-2026-20320 (2026-08-19)
 
 <code>A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. \r\n\r This vulnerability exists because XML entries are improperly parsed due to external entity resolution being allowed by default. An attacker could exploit this vulnerability by sending a crafted XML message to the Open Client Interface &amp;ndash; Provisioning (OCI-P) service. A successful exploit could allow the attacker to view sensitive files from the filesystem with the privileges of the Cisco BroadWorks user.
@@ -5598,6 +5606,7 @@
 - [TreRB/ai-ide-config-guard](https://github.com/TreRB/ai-ide-config-guard)
 - [Perufitlife/dotclaude-security](https://github.com/Perufitlife/dotclaude-security)
 - [abhishek2512mishra/claude-code-security-audit](https://github.com/abhishek2512mishra/claude-code-security-audit)
+- [quorumpulse/audit-action](https://github.com/quorumpulse/audit-action)
 
 ### CVE-2026-21857 (2026-01-07)
 
@@ -7055,6 +7064,7 @@
 
 - [InformatiquePro/Unlock_Samsung](https://github.com/InformatiquePro/Unlock_Samsung)
 - [console-ramoops/m55s-unlock-research](https://github.com/console-ramoops/m55s-unlock-research)
+- [NoNameBuilder/oneunlock](https://github.com/NoNameBuilder/oneunlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -11922,6 +11932,7 @@
 - [0xgh057r3c0n/CVE-2026-41940](https://github.com/0xgh057r3c0n/CVE-2026-41940)
 - [Xrzmodz444/cve-2026-41940-PoC-Linux](https://github.com/Xrzmodz444/cve-2026-41940-PoC-Linux)
 - [cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940)
+- [Keller-EC/CP-41940](https://github.com/Keller-EC/CP-41940)
 
 ### CVE-2026-42016 (2026-07-27)
 
@@ -12372,6 +12383,7 @@
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
 - [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
 - [shini159/vivo-iqoo-root-kernel-lt-6.6.138](https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138)
+- [Sayan201/dfroot-pipa](https://github.com/Sayan201/dfroot-pipa)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12595,7 +12607,7 @@
 - [anVzdGFtb25/GhostLock-P50Pro-JAD-AL00](https://github.com/anVzdGFtb25/GhostLock-P50Pro-JAD-AL00)
 - [anVzdGFtb25/GhostLock-Honor90-REA-AN00](https://github.com/anVzdGFtb25/GhostLock-Honor90-REA-AN00)
 - [stellaqwq/ghostlock-root5-pd2118c](https://github.com/stellaqwq/ghostlock-root5-pd2118c)
-- [xiaquwan1001/P40pro-ghostlock](https://github.com/xiaquwan1001/P40pro-ghostlock)
+- [xuqianhui1001/P40pro-ghostlock](https://github.com/xuqianhui1001/P40pro-ghostlock)
 - [xiaobright/ghostlock-hlk-al00](https://github.com/xiaobright/ghostlock-hlk-al00)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)
 - [Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19)
@@ -12664,6 +12676,7 @@
 - [sheanly/zte-z2359-root-](https://github.com/sheanly/zte-z2359-root-)
 - [Lasar105ch/ghostlock-y2s](https://github.com/Lasar105ch/ghostlock-y2s)
 - [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)
+- [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16549,6 +16562,13 @@
 
 - [googlesky/CVE-2026-61534](https://github.com/googlesky/CVE-2026-61534)
 
+### CVE-2026-61539 (2026-08-21)
+
+<code>Xinference is an inference API for running open-source, speech, and multimodal models. In 2.5.0 and earlier, Xinference passes attacker-influenced Llama3 tool-call output to eval() in xinference/model/llm/tool_parsers/llama3_tool_parser.py and xinference/model/llm/utils.py. Requests to /v1/chat/completions with a tools field flow through xinference/api/restful_api.py, xinference/model/llm/transformers/core.py, handle_chat_result_non_streaming(), and _post_process_completion() before extract_tool_calls() or _eval_llama3_chat_arguments() evaluates the model-generated Python expression. An unauthenticated remote attacker can influence that output through a crafted prompt and execute commands in the Xinference server process context. This issue is fixed in version 2.7.0.
+</code>
+
+- [Konata0223/yasa-nday-repro-2026](https://github.com/Konata0223/yasa-nday-repro-2026)
+
 ### CVE-2026-61547 (2026-11-10)
 
 <code>rabbitmq-c is a C-language AMQP client library for RabbitMQ. Prior to version 0.17.0, a heap buffer overflow exists in rabbitmq-c when the public amqp_send_frame() API is used to serialize an oversized AMQP_FRAME_BODY. The issue occurs because amqp_frame_to_bytes() copies frame.payload.body_fragment.len bytes into the connection outbound buffer without validating that the body fragment fits within the allocated frame buffer. An application that passes an oversized body frame to amqp_send_frame() can trigger a heap out-of-bounds write, resulting in process crash and memory corruption. This issue has been patched in version 0.17.0.
@@ -19766,6 +19786,9 @@
 
 - [4ybrick/CVE-2026-79303](https://github.com/4ybrick/CVE-2026-79303)
 
+### CVE-2026-79381
+- [orca0xeaa5a/CVE-2026-79381](https://github.com/orca0xeaa5a/CVE-2026-79381)
+
 ### CVE-2026-79387 (2026-09-09)
 
 <code>SQL injection vulnerability in PbootCMS versions 3.2.0 through 3.2.5 allows an authenticated user to modify arbitrary user account fields (including passwords and roles) via crafted parameters to the User/mod interface, enabling account takeover.
@@ -19983,7 +20006,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nfutex: Fix race on the initial mm-&gt;futex.phash.ref allocation\n\nfutex_hash_allocate() allocates mm-&gt;futex.phash.ref without any locking.\nCommit d9b05321e21e (&quot;futex: Move futex_hash_free() back to __mmput()&quot;)\nmoved the allocation here and assumed that the process has just a single\nthread at this point.\n\nCommit ee9dce44362b (&quot;futex: Drop CLONE_THREAD requirement for private\ndefault hash alloc&quot;) widened need_futex_hash_allocate_default() to cover\nany CLONE_VM clone, but left out vfork because the parent is suspended and\ncannot race.\n\nThat no longer holds once vfork is nested. If a vfork child calls vfork\nagain and is then killed with SIGKILL, the parent is released from its\nvfork wait and runs concurrently with the grandchild in the same mm.\nNeither of them went through futex_hash_allocate_default().\n\nWhen both call prctl(PR_FUTEX_HASH, PR_FUTEX_HASH_SET_SLOTS) at the same\ntime, each one sees mm-&gt;futex.phash.ref as NULL and stores its own percpu\ncounter. Only the last store survives. The counter stored first is no\nlonger reachable from the mm, so the references on it are not seen by\n__futex_ref_atomic_end(). A private hash that still has references is then\nconsidered dead and freed, and a task that still holds one of its buckets\nwrites into freed memory in futex_q_lock().\n\nStore the counter once with cmpxchg() and let the loser free_percpu() its\nown. The initial reference has to be taken before the store, otherwise\nanother task can install a private hash while the counter is still 0.
 </code>
 
-- [ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775)
+- [imeiplus/InfinityCore-Android-CVE-2026-80775](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-80775)
 - [AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775)
 
 ### CVE-2026-80778 (2026-09-04)
@@ -21455,7 +21478,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/pagewalk: fix stale walk-&gt;action escaping walk_pmd_range()\n\nIf -&gt;pmd_entry() sets walk-&gt;action = ACTION_AGAIN, the pmd_none() check is\nretried.  The PMD entry may be cleared at the point of retry.\n\nIn this case, if walk-&gt;ops-&gt;install_pte is not specified, the code\ncontinues to the next PMD entry in the range without resetting\nwalk-&gt;action to ACTION_SUBTREE.\n\nThis leaves walk-&gt;action erroneously set to ACTION_AGAIN, which is\nincorrect.\n\nThis was incorrect but not problematic up until commit 3b89863c3fa4\n(&quot;mm/pagewalk: fix race between concurrent split and refault&quot;) which\nupdated walk_pud_range() to check for walk-&gt;action == ACTION_AGAIN upon\nwalk_pmd_range()'s return, causing the PUD walk to be retried.\n\nIn this case this results in duplicate walk callbacks being invoked,\nwhich is erroneous and will break any caller that is not idempotent\nwith respect to this (and waste time for those which are).  The result\nis an out-of-bounds write, triggered by a local fuzzer:\n\n[    2.272695] ==================================================================\n[    2.273471] BUG: KASAN: slab-out-of-bounds in __mincore_unmapped_range+0x14f/0x190\n[    2.274302] Write of size 1 at addr ffff888008d9b000 by task poc/106\n[    2.274966]\n[    2.275154] CPU: 0 UID: 1000 PID: 106 Comm: poc Not tainted 7.2.0-rc6-00429-ga7c7074b58d2 #55 PREEMPT(lazy)\n[    2.275159] Hardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014\n[    2.275164] Call Trace:\n[    2.275170]  &lt;TASK&gt;\n[    2.275172]  dump_stack_lvl+0x53/0x70\n[    2.275200]  print_report+0xd0/0x630\n[    2.275210]  ? __pfx__raw_spin_lock_irqsave+0x10/0x10\n[    2.275219]  ? irqentry_exit+0xd2/0x670\n[    2.275224]  ? irqentry_exit+0xd2/0x670\n[    2.275226]  ? __virt_addr_valid+0xef/0x1a0\n[    2.275239]  ? __mincore_unmapped_range+0x14f/0x190\n[    2.275242]  kasan_report+0xce/0x100\n[    2.275245]  ? __mincore_unmapped_range+0x14f/0x190\n[    2.275248]  __mincore_unmapped_range+0x14f/0x190\n[    2.275252]  mincore_unmapped_range+0x45/0x70\n[    2.275254]  walk_pgd_range+0xafc/0xfc0\n[    2.275261]  ? __pfx_walk_pgd_range+0x10/0x10\n[    2.275264]  ? __update_load_avg_se+0x3d1/0x670\n[    2.275275]  __walk_page_range+0xc0/0x310\n[    2.275278]  ? __pfx_find_vma+0x10/0x10\n[    2.275281]  ? finish_task_switch.isra.0+0x16d/0x4f0\n[    2.275290]  walk_page_range_mm_unsafe+0x26f/0x3a0\n[    2.275293]  ? __pfx_mtree_load+0x10/0x10\n[    2.275298]  ? __pfx_walk_page_range_mm_unsafe+0x10/0x10\n[    2.275302]  ? __free_frozen_pages+0x54d/0x7e0\n[    2.275308]  __do_sys_mincore+0x132/0x380\n[    2.275311]  do_syscall_64+0xf9/0x540\n[    2.275316]  entry_SYSCALL_64_after_hwframe+0x77/0x7f\n[    2.275322] RIP: 0033:0x422ccd\n[    2.275326] Code: b3 66 2e 0f 1f 84 00 00 00 00 00 66 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 &lt;48&gt; 3d 01 f0 ff ff 73 01 c3 48 c7 c1 b8 ff ff ff f7 d8 64 89 01 48\n[    2.275329] RSP: 002b:00007fffffffec18 EFLAGS: 00000287 ORIG_RAX: 000000000000001b\n[    2.275337] RAX: ffffffffffffffda RBX: 0000000000000066 RCX: 0000000000422ccd\n[    2.275339] RDX: 00000000004d0940 RSI: 0000000001000000 RDI: 00007ffff4000000\n[    2.275340] RBP: 00000000004d0940 R08: 0000000000000100 R09: 0000000000000100\n[    2.275342] R10: 0000000000000100 R11: 0000000000000287 R12: 20c49ba5e353f7cf\n[    2.275343] R13: 00000000004990d3 R14: 0000000000000000 R15: 0000000000000001\n[    2.275346]  &lt;/TASK&gt;\n[    2.275347]\n[    2.296904] The buggy address belongs to the object at ffff888008d9b000\n[    2.296904]  which belongs to the cache sigqueue of size 80\n[    2.298151] The buggy address is located 0 bytes inside of\n[    2.298151]  allocated 80-byte region [ffff888008d9b000, ffff888008d9b050)\n[    2.299408]\n[    2.299601] The buggy address belongs to the physical page:\n[    2.300191] page: refcount:0 mapcount:0 mapping:0000000000000000 index:0x0 pfn:0x8d9b\n---truncated---
 </code>
 
-- [ylh440104/InfinityCore-Android-CVE-2026-89754](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754)
+- [imeiplus/InfinityCore-Android-CVE-2026-89754](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-89754)
 
 ### CVE-2026-89791 (2026-09-16)
 
@@ -22669,7 +22692,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/slab: take n-&gt;list_lock in __slab_try_return_freelist() to avoid race\n\nCommit ba7425312607 (&quot;mm, slab: add an optimistic\n__slab_try_return_freelist()&quot;) incorrectly assumed that nobody has freed\nan object to the slab as long as slab-&gt;freelist is NULL and cmpxchg\nsucceeds.\n\nHowever, as reported by Hyunwoo Kim [1], other CPUs might have freed\nan object to the slab, insert the slab to the partial list, then\nallocated an object from the slab, and be in the middle of removing\nthe slab from the list under n-&gt;list_lock.\n\nSince __refill_objects_node() puts the slab back on pc.slabs\noutside n-&gt;list_lock, it might insert the slab into that list while\nthe slab is concurrently being removed from n-&gt;partial.\nThis led to a list corruption [1]:\n\n  list_add corruption. next-&gt;prev should be prev\n  (ffff888100000248), but was dead000000000122.\n  (next=ffffea000416e410).\n  kernel BUG at lib/list_debug.c:29!\n  Oops: invalid opcode: 0000 [#1] SMP NOPTI\n  CPU: 1 UID: 65534 PID: 144 Comm: poc Not tainted\n  7.2.0-16172-gcf72cbb39da8-dirty #1 PREEMPT(lazy)\n  RIP: 0010:__list_add_valid_or_report+0x80/0xd0\n  ...\n  Call Trace:\n   alloc_from_new_slab+0x183/0x300\n   ___slab_alloc+0x31c/0x890\n   __kmalloc_noprof+0x3d4/0x800\n   lsm_blob_alloc+0x2d/0x50\n   security_msg_msg_alloc+0x26/0x90\n   load_msg+0x1aa/0x210\n   do_msgsnd+0x91/0x800\n   do_syscall_64+0x109/0x5d0\n   entry_SYSCALL_64_after_hwframe+0x77/0x7f\n  ...\n  Kernel panic - not syncing: Fatal exception\n\nThis is a classic ABA problem where cmpxchg succeeds but the state has\nchanged since __refill_objects_node() took the freelist from the slab.\n\nAs Vlastimil Babka mentioned [2], it should be rare to return more than\none slab (due to the racy read of slab-&gt;counters in\nget_partial_node_bulk()). Therefore, instead of introducing additional\ncomplexity, acquire and release n-&gt;list_lock twice in the worst case.\n\nReturn the slab directly to the partial list and hold n-&gt;list_lock\nacross the cmpxchg and add_partial(). This is similar to the initial\nversion of commit ba7425312607 [3]. This is enough to avoid the race as\nthe list manipulation is serialized by n-&gt;list_lock. While at it,\nbring back unlikely() hint now that the condition is unlikely.
 </code>
 
-- [ylh440104/InfinityCore-Android-CVE-2026-97941](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-97941)
+- [imeiplus/InfinityCore-Android-CVE-2026-97941](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-97941)
 
 ### CVE-2026-98180 (2026-10-06)
 
@@ -22698,7 +22721,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nsignal: Prevent exec() race\n\nHyunwoo debugged the following KASAN UAF splat:\n\n  BUG: KASAN: slab-use-after-free in __send_signal_locked+0xb27/0xba0\n  Write of size 8 at addr ffff888007ed80c8 by task poc/79\n  ...\n  Call Trace:\n   __send_signal_locked+0xb27/0xba0\n   do_send_sig_info+0xa7/0x160\n   do_send_specific+0x76/0xa0\n   __x64_sys_tgkill+0x193/0x270\n  ...\n  Allocated by task 80:\n   do_timer_create+0x1a4/0x1030\n   __x64_sys_timer_create+0x145/0x190\n  ...\n  Freed by task 12:\n   kmem_cache_free_bulk+0x1f8/0x4a0\n   kvfree_rcu_bulk+0x14f/0x1c0\n   kfree_rcu_work+0x128/0x1a0\n  ...\n  Last potentially related work creation:\n   kvfree_call_rcu+0x39/0x390\n   __flush_itimer_signals+0x211/0x320\n   flush_itimer_signals+0x47/0x90\n   begin_new_exec+0xa6b/0x28c0\n\nIt turned out that this happens with a non-leader exec() as Hyunwoo\nexplained:\n\nde_thread() calls exchange_tids() before release_task(leader), so the\nstruct pid held by a SIGEV_THREAD_ID timer created against the leader's tid\nnow points to the thread which called execve(). pid_task() returns that\nthread and lock_task_sighand() on it succeeds.\n\nIf the timer signal is blocked, its sigqueue stays queued on the leader's\ntask::pending. The next expiry of that timer can then run while\nrelease_task() flushes the queue.\n\nposixtimer_send_sigqueue() checks whether the sigqueue is already queued\nwith a plain list_empty(), which only reads list_head::next.\nlist_del_init() is not atomic and INIT_LIST_HEAD() stores list_head::next\nbefore list_head::prev, so the check can pass in between. list_add_tail()\nqueues the entry on the task::pending of the live thread, and the\nlist_head::prev store from the flush then overwrites the list_head::prev\nlink that list_add_tail() has just set.\n\n__flush_itimer_signals() does not undo that either. With list_head::prev\npointing at the entry itself, its list_del_init() only stores the same\nvalues again, so the entry is not removed from the list. It is still there\nafter the last reference is dropped and the timer is freed by RCU, and the\nlist_add_tail() of a later tgkill() follows that list_head::prev into the\nfreed timer.\n\nThis problem surfaced with the recent commit which moved the sigqueue flush\nout of the sighand lock held region.\n\nHyonwoo proposed to fix this by using list_del_init_careful(), but that\njust papers over the problem. After some disucssions and various attempts\nto solve it, Eric pointed out that there is no reason to flush\ntask::pending late in release_task() and it should be done in\nexit_signals() already.\n\nAs nothing can collect and deliver signals which are queued in a dying\ntask's pending queue, there is no reason to delay it further.\n\nBut it has to be ensured that no signals can be queued into it after that\npoint. exit_signals() sets PF_EXITING in task::flags, which can be used as\nan indicator for this.\n\nCure it by:\n\n  - Preventing signal queueing for task private signals (PIDTYPE_PID) when\n    the task has PF_EXITING set in __send_signal_locked() and in\n    posixtimer_send_sigqueue().\n\n  - Protecting the unlocked setting of PF_EXITING in exit_signals() for the\n    task group empty and the group exit case with sighand lock\n\n  - Flushing task::pending signals right there.\n\n    Optimize that by moving the whole pending list to an on-stack list head\n    under sighand lock and free the signals without the lock held.\n\nThere has been quite some discussion about the lockless flush and the\nnon-leader exec case on weakly ordered systems. The problem is that a third\nparty which tries to send a posix timer signal relies on the PID lookup to\nfind the target task and that lookup might result in the new leader when\nthe signal was originaly directed to the old leader. In case that the\nsignal was queued on the old leader then the lockless flush raised a\nconcern over the following situation:\n\n   old_leader</code>
 
 - [villager1314/CVE-2026-98256-Analysis](https://github.com/villager1314/CVE-2026-98256-Analysis)
-- [ylh440104/InfinityCore-Android-CVE-2026-98256](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-98256)
+- [imeiplus/InfinityCore-Android-CVE-2026-98256](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-98256)
 
 ### CVE-2026-98260 (2026-10-06)
 
@@ -22706,7 +22729,7 @@
 </code>
 
 - [jadedFella/lpe-study-notes](https://github.com/jadedFella/lpe-study-notes)
-- [ylh440104/InfinityCore-Android-CVE-2026-98260](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-98260)
+- [imeiplus/InfinityCore-Android-CVE-2026-98260](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-98260)
 - [quyicheng03-boop/CVE-2026-98260-popsicle-android](https://github.com/quyicheng03-boop/CVE-2026-98260-popsicle-android)
 - [quyicheng03-boop/CVE-2026-98260-nezha-android](https://github.com/quyicheng03-boop/CVE-2026-98260-nezha-android)
 - [sganggs/CVE-2026-98260-BRM-AN00](https://github.com/sganggs/CVE-2026-98260-BRM-AN00)
@@ -22807,7 +22830,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nsched/cache: Decouple sched_cache_group from mm to fix UAF\n\nCurrently the sched cache grouping is by mm and the scheduling statistics\nsched_cache_stat lives in the mm structure.  This ties the life cycle\nof scheduling stats with mm.\n\nIn account_mm_sched(), the scheduling stats are accessed by\ntask-&gt;mm-&gt;sc_stat.  However, a task may be switching mm on one CPU when\nanother CPU is running account_mm_sched(), and possibly accessing the\nold mm that was freed.  This problem was found when running tests with\nKASAN by Hyunwoo:\n\n  https://lore.kernel.org/lkml/apPb-Dr4nPYuHQOK@v4bel/\n\nInstead of serializing the mm access by introducing extra acquisition of\nrq lock in the mm free path, extract sched_cache_stat from mm_struct,\nrename it as sched_cache_group and manage its life cycle apart from\nmm_struct with its own ref counting.  This allows us in the next patch\naccess sched_cache_group directly from task, and add a refcount\non sched_cache_group when a task links to it. This prevents the use\nafter free issue when accessing stale and released old mm and its\nsched cache stat a task switches to a new mm while account_mm_sched()\nis done elsewhere.\n\nThe other benefit of this restructure is in the future, the grouping of\ntasks to a LLC would have the flexibility to be associated with a user\ndefined grouping, or cgroup, cookie group, numa_group or others instead\nof just with a single mm address space.\n\nRename sched_cache_stat to sched_cache_group and turn it into a refcounted\nobject allocated from mm_struct.  The mm_struct now holds a pointer\n(sched_cache_grp) to this object instead of embedding it.
 </code>
 
-- [ylh440104/InfinityCore-Android-CVE-2026-98385](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-98385)
+- [imeiplus/InfinityCore-Android-CVE-2026-98385](https://github.com/imeiplus/InfinityCore-Android-CVE-2026-98385)
 
 ### CVE-2026-98432 (2026-10-15)
 
@@ -22892,7 +22915,7 @@
 - [makslanies/cve-2026-98432-mitigation](https://github.com/makslanies/cve-2026-98432-mitigation)
 - [jackykeung/CVE-2026-98432-Verified-Attack](https://github.com/jackykeung/CVE-2026-98432-Verified-Attack)
 - [rootagi/CVE-2026-98432](https://github.com/rootagi/CVE-2026-98432)
-- [ylh440104/cve-2026-98432-chain](https://github.com/ylh440104/cve-2026-98432-chain)
+- [songpengfei1111-dot/cve-2026-98432-chain](https://github.com/songpengfei1111-dot/cve-2026-98432-chain)
 - [zake1god/CVE-2026-98432](https://github.com/zake1god/CVE-2026-98432)
 - [hardenedlinux/linux-rce-poc](https://github.com/hardenedlinux/linux-rce-poc)
 - [Agency-Tool-Company/jetson-cve-2026-98432](https://github.com/Agency-Tool-Company/jetson-cve-2026-98432)
@@ -22954,6 +22977,7 @@
 - [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)
 - [xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app)
 - [jejhssy/redmi15-creek-515-root](https://github.com/jejhssy/redmi15-creek-515-root)
+- [jejhssy/xiaomi13-fuxi-515-root](https://github.com/jejhssy/xiaomi13-fuxi-515-root)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -23091,6 +23115,7 @@
 - [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
 - [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
 - [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
+- [nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols](https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -26725,6 +26750,7 @@
 - [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
 - [xiki45/loon-cve114015-mitm](https://github.com/xiki45/loon-cve114015-mitm)
+- [nhutHao05/mdm-mitm-windows-assets](https://github.com/nhutHao05/mdm-mitm-windows-assets)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -27011,6 +27037,7 @@
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
 - [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
 - [CG-Security/java4shell-audit-tools](https://github.com/CG-Security/java4shell-audit-tools)
+- [SharpIceX/CVE-2026-114938](https://github.com/SharpIceX/CVE-2026-114938)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -29439,6 +29466,13 @@
 
 - [im0xfay/CVE-2026-126542](https://github.com/im0xfay/CVE-2026-126542)
 
+### CVE-2026-126605 (2026-11-24)
+
+<code>Authentication bypass in the Face ID app lock in Proton Pass for iOS before v. 1.21.1 allows an attacker with physical access to an already unlocked device to open vault items behind the lock screen via VoiceOver, leading to the disclosure and modification of stored credentials.
+</code>
+
+- [S-cpu3/CVE-2026-126605](https://github.com/S-cpu3/CVE-2026-126605)
+
 ### CVE-2026-126635 (2026-12-03)
 
 <code>Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OData component.\n\n\n\nThis issue affects Apache Camel: from 4.23.0 before 4.24.0.\n\n\n\nIn an integration returning an OData result through the default servlet HTTP binding, the authentication that the camel-odata endpoint generates from its configured Basic or Bearer options can be copied into the originating exchange and emitted to the caller as an HTTP response header. The remote OData service does not need to reflect it. Exposure requires the endpoint to have backend authentication configured and a response path that does not strip the added header. The fix keeps the internal OData request headers out of the mapped result so the configured credentials are not returned to the caller.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue.
@@ -31620,7 +31654,7 @@
 
 ### CVE-2026-134822 (2026-11-22)
 
-<code>Sustainsys.Saml2 before 1.0.4 and 2.x before 2.11.1 contains an improper signature verification vulnerability that allows attackers to tamper with signed parameters by exploiting mis-parsing in CheckSignature() of Saml2RedirectBinding.cs. Attackers can append data after an extra '=' in RelayState of an intercepted or replayed Redirect-binding message, causing applications to trust the tampered value.
+<code>Sustainsys.Saml2 before 1.0.4 and 2.x before 2.11.1 contains an improper signature verification vulnerability that allows attackers to tamper with signed parameters by exploiting mis-parsing in CheckSignature() of Saml2RedirectBinding.cs. Attackers can append data after an extra '=' in RelayState of an intercepted or replayed Redirect-binding message, causing applications that trust the RelayState value of a signed message to accept the tampered value.
 </code>
 
 - [googlesky/CVE-2026-134822](https://github.com/googlesky/CVE-2026-134822)
@@ -32736,6 +32770,17 @@
 - [suominen/CVE-2026-136270](https://github.com/suominen/CVE-2026-136270)
 - [dexteon/CVE-2026-136270-poc](https://github.com/dexteon/CVE-2026-136270-poc)
 - [ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270)
+- [guanting112/check-cve-2026-136270](https://github.com/guanting112/check-cve-2026-136270)
+- [gewenbo01-debug/kernelguard-x402](https://github.com/gewenbo01-debug/kernelguard-x402)
+- [robertlane0/CVE-2026-136270-exploit](https://github.com/robertlane0/CVE-2026-136270-exploit)
+- [CaptainAI-Labs/CVE-2026-136270](https://github.com/CaptainAI-Labs/CVE-2026-136270)
+- [sweetpotatohack/CVE-2026-136270](https://github.com/sweetpotatohack/CVE-2026-136270)
+- [ashrafzaryouh/CVE-2026-136270](https://github.com/ashrafzaryouh/CVE-2026-136270)
+- [Ridter/CVE-2026-136270](https://github.com/Ridter/CVE-2026-136270)
+- [ylh440104/CVE-2026-136270](https://github.com/ylh440104/CVE-2026-136270)
+- [Faton6/CVE-2026-136270](https://github.com/Faton6/CVE-2026-136270)
+- [0xSalik/glibchit](https://github.com/0xSalik/glibchit)
+- [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -33041,6 +33086,13 @@
 
 - [googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390)
 
+### CVE-2026-137688 (2026-12-22)
+
+<code>A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.
+</code>
+
+- [afdulfauzan/cve-2026-137688-poc](https://github.com/afdulfauzan/cve-2026-137688-poc)
+
 ### CVE-2026-137819 (2026-12-22)
 
 <code>Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.
@@ -33140,6 +33192,13 @@
 </code>
 
 - [rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294)
+
+### CVE-2026-138348 (2026-12-17)
+
+<code>Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0.\nRestrict inbound access to each server’s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-series execution can be disabled, set pinot.multistage.engine.enabled=false on every server and restart the servers. Disabling time-series queries on the broker alone leaves the worker decoder reachable.\nApache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users running Apache Pinot 1.3.0 through 1.6.0 should upgrade to 1.6.1.
+</code>
+
+- [YounesHfa/CVE-2026-138348](https://github.com/YounesHfa/CVE-2026-138348)
 
 ### CVE-2026-138378 (2026-11-29)
 
@@ -33930,6 +33989,10 @@
 - [nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch)
 - [estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE)
 - [shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748)
+- [Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS)
+- [zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules)
+- [Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS)
+- [t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33949,8 +34012,8 @@
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Do not allow buggy transitions between ehash and lhash2.\n\nThe following state transitions have long been a playground for\nsyzbot, and recently AI joined in, reporting a lot more bugs.\n\n  * listen() + shutdown() + connect()\n  * connect() + connect(AF_UNSPEC) + listen()\n\nAll the fix attempts would add more code to the fast path, which\nis not worth it.\n\nInstead of playing whack-a-mole with these edge-case bugs,\nlet's disallow these transitions.\n\nNote that unhashed_state is placed in the 4-byte hole after\nicsk_pmtu_cookie.\n\n  $ pahole -C inet_connection_sock vmlinux\n  struct inet_connection_sock {\n  ...\n</code>
 
-- [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
 - [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
+- [BeiChouA/UAR-Android-CVE-2026-143204](https://github.com/BeiChouA/UAR-Android-CVE-2026-143204)
 - [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
 - [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
 - [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)
@@ -33974,6 +34037,7 @@
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
 - [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)
 - [xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204)
+- [sofa7320/CVE-2026-143204-for-nova6](https://github.com/sofa7320/CVE-2026-143204-for-nova6)
 - [mingyu0401/CVE-2026-143204-PCLM50](https://github.com/mingyu0401/CVE-2026-143204-PCLM50)
 - [Patrick-9936/uar419](https://github.com/Patrick-9936/uar419)
 - [Patrick-9936/pclm-cph](https://github.com/Patrick-9936/pclm-cph)
@@ -34009,8 +34073,8 @@
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
-- [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)
+- [gsymasd/UAR-Android-CVE-2026-143466](https://github.com/gsymasd/UAR-Android-CVE-2026-143466)
 - [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)
 - [AwesomeHyper/CVE-2026-143466](https://github.com/AwesomeHyper/CVE-2026-143466)
 - [xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android)
@@ -34625,6 +34689,13 @@
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste)
 
+### CVE-2026-149139 (2026-12-09)
+
+<code>AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting vulnerability that allows Editor or Author users to inject markup through unescaped attachment and page names in admin select components. Attackers can store markup that executes when another admin opens a preselected select, such as a Link ingredient dialog, to perform admin actions as the victim.
+</code>
+
+- [hosun-hwang/CVE-2026-149139](https://github.com/hosun-hwang/CVE-2026-149139)
+
 ### CVE-2026-149213 (2026-12-10)
 
 <code>Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands.
@@ -34931,6 +35002,7 @@
 </code>
 
 - [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
+- [Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole)
 
 ### CVE-2026-152762 (2026-12-15)
 
@@ -35274,6 +35346,9 @@
 </code>
 
 - [re4/ConfusedTCP-CVE-2026-157840-POC](https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC)
+- [topway-ai/confusedtcp-guard](https://github.com/topway-ai/confusedtcp-guard)
+- [mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840)
+- [scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840)
 
 ### CVE-2026-157914 (2026-12-22)
 
@@ -35281,13 +35356,6 @@
 </code>
 
 - [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914)
-
-### CVE-2026-158040 (2026-12-22)
-
-<code>Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.
-</code>
-
-- [xnamishx/djl-serving-customoplibrary-rce](https://github.com/xnamishx/djl-serving-customoplibrary-rce)
 
 ### CVE-2026-158243 (2026-12-22)
 
@@ -35358,6 +35426,13 @@
 </code>
 
 - [googlesky/CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278)
+
+### CVE-2026-159389 (2026-12-30)
+
+<code>Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.
+</code>
+
+- [im0xfay/CVE-2026-159389](https://github.com/im0xfay/CVE-2026-159389)
 
 ### CVE-2026-159417 (2026-12-24)
 
@@ -35474,6 +35549,13 @@
 </code>
 
 - [superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093)
+
+### CVE-2026-160199 (2026-12-30)
+
+<code>iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on the user's Mac when the user then chooses Split Pane, Duplicate Session, or Clone Session. The issue is fixed in 3.7.11 and 3.7.11beta2.
+</code>
+
+- [superslop/CVE-2026-160199](https://github.com/superslop/CVE-2026-160199)
 
 ### CVE-2026-160203 (2026-12-26)
 
@@ -35712,6 +35794,13 @@
 
 - [googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697)
 
+### CVE-2026-160777 (2026-12-28)
+
+<code>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.
+</code>
+
+- [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
+
 ### CVE-2026-160838 (2026-12-28)
 
 <code>madong-admin-saas through 5.2.1 contains a missing authorization vulnerability in MenuController::delete() that allows authenticated admin users to delete menus without the system:menu:delete permission. Attackers can send DELETE requests to /adminapi/system/menu/{id}, bypassing PermissionMiddleware checks, to remove any menu, its child menus, and associated role_menu grants.
@@ -35817,8 +35906,62 @@
 
 - [googlesky/CVE-2026-161950](https://github.com/googlesky/CVE-2026-161950)
 
-### CVE-2026-162129
+### CVE-2026-162129 (2026-12-30)
+
+<code>A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor explains: &quot;The cited SURFboard device is no longer supported or in production and is not sold through our authorized retail channels. Units may still be available through third-party sellers; however, such sales do not change the device's support status or extend its product lifecycle. Because the device is out of support, we do not provide ongoing maintenance, security updates, or firmware updates for it. We recommend replacing it with a currently supported product.&quot; This vulnerability only affects products that are no longer supported by the maintainer.
+</code>
+
 - [yerodin/CVE-2026-162129](https://github.com/yerodin/CVE-2026-162129)
+
+### CVE-2026-162164 (2026-12-29)
+
+<code>Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.
+</code>
+
+- [googlesky/CVE-2026-162164](https://github.com/googlesky/CVE-2026-162164)
+
+### CVE-2026-162357 (2026-12-30)
+
+<code>A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.
+</code>
+
+- [ashrafzaryouh/CVE-2026-162357](https://github.com/ashrafzaryouh/CVE-2026-162357)
+- [Quaerendir/cve-2026-162357-unifi-os-audit](https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit)
+
+### CVE-2026-162435 (2026-12-30)
+
+<code>Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while servlet containers such as Tomcat route them to protected backend resources.
+</code>
+
+- [superslop/CVE-2026-162435](https://github.com/superslop/CVE-2026-162435)
+
+### CVE-2026-162436 (2026-12-30)
+
+<code>MediaMTX 1.6.0 before 1.22.0 contains an authentication bypass vulnerability in Path.validate() that converts deprecated per-path credentials into rules matching every path for all_others entries. Unauthenticated remote clients can read protected live streams, play back recordings, and publish to protected paths without configured credentials or IP restrictions.
+</code>
+
+- [superslop/CVE-2026-162436](https://github.com/superslop/CVE-2026-162436)
+
+### CVE-2026-162442 (2026-12-30)
+
+<code>SQLite 3.55.0 contains an uncontrolled recursion vulnerability in sqlite3ExprCodeGeneratedColumn() in src/expr.c that allows attackers to exhaust the stack by bypassing expression depth limits. Attackers can supply a database file or SQL defining chained VIRTUAL generated columns wrapping deeply nested function calls to crash the host process.
+</code>
+
+- [MohamedXploit/CVE-2026-162442](https://github.com/MohamedXploit/CVE-2026-162442)
+
+### CVE-2026-162538 (2026-12-30)
+
+<code>Formbricks before 4.7.0 contains a missing authentication vulnerability in the Google Sheets OAuth callback route that allows unauthenticated attackers to modify another tenant's integration via the state parameter. Attackers who know an environment id can reset the integration to delete survey-to-spreadsheet mappings or bind their own Google account to capture survey responses.
+</code>
+
+- [superslop/CVE-2026-162538](https://github.com/superslop/CVE-2026-162538)
+
+### CVE-2026-162579 (2026-12-30)
+
+<code>Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers can send requests to the proxied /voice-audio/ path to list, upload, overwrite and delete call recordings, transcripts and knowledge base files.
+</code>
+
+- [superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37208,6 +37351,7 @@
 - [dc04265/CVE-2025-5548-Practica-Modulo-6](https://github.com/dc04265/CVE-2025-5548-Practica-Modulo-6)
 - [libeazu/CVE-2025-5548](https://github.com/libeazu/CVE-2025-5548)
 - [jessoan/CVE-2025-5548](https://github.com/jessoan/CVE-2025-5548)
+- [saulftw/stack-bof-freefloat-cve-2025-5548](https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548)
 
 ### CVE-2025-5640 (2025-06-05)
 
@@ -39547,7 +39691,7 @@
 - [abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE](https://github.com/abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE)
 - [grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco)
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)
-- [mister-utka/CVE-2025-20281-PoC](https://github.com/mister-utka/CVE-2025-20281-PoC)
+- [mister-utka/CVE-2025-20281-PoC-Reverse-Shell](https://github.com/mister-utka/CVE-2025-20281-PoC-Reverse-Shell)
 
 ### CVE-2025-20282 (2025-06-25)
 
@@ -69090,6 +69234,7 @@
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
 - [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
+- [danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2)
 
 ### CVE-2023-44758 (2023-10-06)
 
@@ -74159,13 +74304,6 @@
 </code>
 
 - [dim0x69/cve-2022-25640-exploit](https://github.com/dim0x69/cve-2022-25640-exploit)
-
-### CVE-2022-25664 (2022-10-12)
-
-<code>Information disclosure due to exposure of information while GPU reads the data in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Wearables
-</code>
-
-- [BaicaiD/Sharp_R3_SH_04L-Root](https://github.com/BaicaiD/Sharp_R3_SH_04L-Root)
 
 ### CVE-2022-25765 (2022-09-09)
 
@@ -106935,6 +107073,7 @@
 - [Jjdt12/kuang_grade_mk11](https://github.com/Jjdt12/kuang_grade_mk11)
 - [oxben10/CVE-2013-0156](https://github.com/oxben10/CVE-2013-0156)
 - [7s26simon/CVE-2013-0156](https://github.com/7s26simon/CVE-2013-0156)
+- [peteronyeka/wireshark-traffic-analysis](https://github.com/peteronyeka/wireshark-traffic-analysis)
 
 ### CVE-2013-0169 (2013-02-08)
 
