@@ -556,6 +556,7 @@
 - [JoakimBulow/CVE-2026-1337](https://github.com/JoakimBulow/CVE-2026-1337)
 - [George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape](https://github.com/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape)
 - [primatelab/bash2shell](https://github.com/primatelab/bash2shell)
+- [L11UM/CVE-2026-1337](https://github.com/L11UM/CVE-2026-1337)
 
 ### CVE-2026-1357 (2026-02-11)
 
@@ -2582,6 +2583,7 @@
 - [BishopFox/CVE-2026-8452-check](https://github.com/BishopFox/CVE-2026-8452-check)
 - [maxprog-svg/CitrixBleedCVE-2026-8452-2025-5777](https://github.com/maxprog-svg/CitrixBleedCVE-2026-8452-2025-5777)
 - [techupdate24/citrix-netscaler-cve-2026-8452-rce](https://github.com/techupdate24/citrix-netscaler-cve-2026-8452-rce)
+- [ashrafzaryouh/CVE-2026-8452](https://github.com/ashrafzaryouh/CVE-2026-8452)
 
 ### CVE-2026-8461 (2026-06-18)
 
@@ -4626,6 +4628,7 @@
 - [SonOfABot/-CVE-2026-18963-POC](https://github.com/SonOfABot/-CVE-2026-18963-POC)
 - [hardeep-sudo/Keycloak-CVE-2026-18963-Exploit](https://github.com/hardeep-sudo/Keycloak-CVE-2026-18963-Exploit)
 - [orevim/CVE-2026-18963-PoC](https://github.com/orevim/CVE-2026-18963-PoC)
+- [Boybelajar/CVE-2026-18963_-_consentchain](https://github.com/Boybelajar/CVE-2026-18963_-_consentchain)
 
 ### CVE-2026-19089 (2026-08-10)
 
@@ -5062,6 +5065,7 @@
 - [Het-Kalariya/CVE-2026-20253](https://github.com/Het-Kalariya/CVE-2026-20253)
 - [NSK-394/owasp-nettacker-contribution](https://github.com/NSK-394/owasp-nettacker-contribution)
 - [ivanesk315/CVE-2026-20253](https://github.com/ivanesk315/CVE-2026-20253)
+- [itstarsec/CVE-2026-20253](https://github.com/itstarsec/CVE-2026-20253)
 
 ### CVE-2026-20262 (2026-06-15)
 
@@ -7066,6 +7070,8 @@
 - [console-ramoops/m55s-unlock-research](https://github.com/console-ramoops/m55s-unlock-research)
 - [NoNameBuilder/oneunlock](https://github.com/NoNameBuilder/oneunlock)
 - [notawhoree/S23-oem-unlock](https://github.com/notawhoree/S23-oem-unlock)
+- [hackyangwen-lgtm/s9180-chc-tgy-unlock](https://github.com/hackyangwen-lgtm/s9180-chc-tgy-unlock)
+- [laserbirdx/X710-oem-unlock](https://github.com/laserbirdx/X710-oem-unlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -12384,6 +12390,7 @@
 - [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
 - [shini159/vivo-iqoo-root-kernel-lt-6.6.138](https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138)
 - [Sayan201/dfroot-pipa](https://github.com/Sayan201/dfroot-pipa)
+- [man-shii/iqoo8-temproot](https://github.com/man-shii/iqoo8-temproot)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12511,7 +12518,6 @@
 - [zenyxx-xd/RootMyVivo](https://github.com/zenyxx-xd/RootMyVivo)
 - [sgswzglwlx/vivo-root-build](https://github.com/sgswzglwlx/vivo-root-build)
 - [rsyzee/ghostlock-infinix-hot70](https://github.com/rsyzee/ghostlock-infinix-hot70)
-- [hackyangwen-lgtm/rmg-s9180-fzg1](https://github.com/hackyangwen-lgtm/rmg-s9180-fzg1)
 - [abdgalaxy36-code/rmgp-complete-handoff](https://github.com/abdgalaxy36-code/rmgp-complete-handoff)
 - [ReBiliBin/ghostlock-oppo-watch3pro](https://github.com/ReBiliBin/ghostlock-oppo-watch3pro)
 - [alk601/Root-My-Galaxy](https://github.com/alk601/Root-My-Galaxy)
@@ -12678,6 +12684,8 @@
 - [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)
 - [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)
 - [Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root)
+- [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)
+- [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -15015,6 +15023,7 @@
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
 - [AwesomeHyper/CVE-2026-53361](https://github.com/AwesomeHyper/CVE-2026-53361)
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)
+- [cardkejm/HesRoot](https://github.com/cardkejm/HesRoot)
 
 ### CVE-2026-53362 (2026-07-04)
 
@@ -15652,7 +15661,6 @@
 <code>Joomla Extension - joomlack.fr - Unauthenticated file upload in Page Builder CK extension &lt; 3.6.0 - The Joomla extension Page Builder CK is vulnerable to an unauthenticated arbitrary file upload that allows uploading executable files and leads to full RCE.
 </code>
 
-- [sagsooz/PageBuilderCK-CVE-2026-56290-Exploit](https://github.com/sagsooz/PageBuilderCK-CVE-2026-56290-Exploit)
 - [shinthink/pbck-exploit](https://github.com/shinthink/pbck-exploit)
 - [Jenderal92/CVE-2026-56290](https://github.com/Jenderal92/CVE-2026-56290)
 - [ChiefYoru/CVE-2026-56290_PoC](https://github.com/ChiefYoru/CVE-2026-56290_PoC)
@@ -19257,6 +19265,13 @@
 
 - [OlivierLaflamme/UniBLEed](https://github.com/OlivierLaflamme/UniBLEed)
 
+### CVE-2026-76886 (2026-08-19)
+
+<code>C12.22 protocol dissector crash in 4.6.0 to 4.6.7 and 4.4.0 to 4.4.18 allows denial of service
+</code>
+
+- [jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades](https://github.com/jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades)
+
 ### CVE-2026-76904 (2026-08-21)
 
 <code>GeoTools is an open source Java library that provides tools for geospatial data. Starting in version 30.5 and prior to versions 33.6, 34.5, and 33.6, an SQL Injection Vulnerability is present when executing OGC Filters with PostGIS DataStore implementation: `jsonArrayContains` function; Requires PostGIS 12 or greater with a String or JSON field. For PostGIS 12 and greater `jsonArrayContains(&lt;column&gt;, &lt;pointer&gt;, &lt;value&gt;)` function writes `&lt;value&gt;` into generated SQL without escaping. Patches are available in versions 33.6, 34.5, and 33.6. No known workaround is available. To limit scope of SQL Injection the PostGIS connection pool should be configured with limited rights.
@@ -20098,6 +20113,13 @@
 </code>
 
 - [abraxas/CVE-2026-81648](https://github.com/abraxas/CVE-2026-81648)
+
+### CVE-2026-81735 (2026-08-27)
+
+<code>startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.
+</code>
+
+- [koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation)
 
 ### CVE-2026-81780 (2026-08-31)
 
@@ -21141,9 +21163,9 @@
 </code>
 
 - [abraxas/CVE-2026-87902](https://github.com/abraxas/CVE-2026-87902)
-- [vulpecuna/CVE-2026-87902](https://github.com/vulpecuna/CVE-2026-87902)
 - [ressl/cve-2026-87902-poc](https://github.com/ressl/cve-2026-87902-poc)
 - [pwnVader/CVE-2026-87902-PoC-pwnVader](https://github.com/pwnVader/CVE-2026-87902-PoC-pwnVader)
+- [rafaelchriss/CVE-2026-87902](https://github.com/rafaelchriss/CVE-2026-87902)
 - [rabakuku/CVE-2026-87902-A-working-PoC-for-WordPress-s-critical-path-traversal](https://github.com/rabakuku/CVE-2026-87902-A-working-PoC-for-WordPress-s-critical-path-traversal)
 - [dinosn/cve-2026-87902-wordpress-lfi-lab](https://github.com/dinosn/cve-2026-87902-wordpress-lfi-lab)
 - [zer0dayf/CVE-2026-87902](https://github.com/zer0dayf/CVE-2026-87902)
@@ -21164,6 +21186,7 @@
 - [tonydelouvre/CVE-2026-87902](https://github.com/tonydelouvre/CVE-2026-87902)
 - [xiaxiu555/cve-2026-87902](https://github.com/xiaxiu555/cve-2026-87902)
 - [cveForge/CVE-2026-87902](https://github.com/cveForge/CVE-2026-87902)
+- [sunnylucy1010/Presentation-CVE](https://github.com/sunnylucy1010/Presentation-CVE)
 
 ### CVE-2026-87915 (2026-09-18)
 
@@ -21506,6 +21529,7 @@
 - [cveForge/CVE-2026-90436](https://github.com/cveForge/CVE-2026-90436)
 - [mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)
 - [sweetpotatohack/CVE-2026-90436](https://github.com/sweetpotatohack/CVE-2026-90436)
+- [koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation)
 
 ### CVE-2026-90817 (2026-09-20)
 
@@ -22734,7 +22758,7 @@
 - [quyicheng03-boop/CVE-2026-98260-nezha-android](https://github.com/quyicheng03-boop/CVE-2026-98260-nezha-android)
 - [sganggs/CVE-2026-98260-BRM-AN00](https://github.com/sganggs/CVE-2026-98260-BRM-AN00)
 - [janewas/cve-2026-98260-vivo-gki-research](https://github.com/janewas/cve-2026-98260-vivo-gki-research)
-- [kzktor/ic-timer-lpe](https://github.com/kzktor/ic-timer-lpe)
+- [chiribana/ic-timer-lpe](https://github.com/chiribana/ic-timer-lpe)
 - [addxemmm/CVE-2026-98260-pudding-android](https://github.com/addxemmm/CVE-2026-98260-pudding-android)
 - [AzirX1337/CVE-2026-98260-OnePlus16-PYB110-Jailbreak](https://github.com/AzirX1337/CVE-2026-98260-OnePlus16-PYB110-Jailbreak)
 - [Lw5959/xring-cve-2026-98260](https://github.com/Lw5959/xring-cve-2026-98260)
@@ -22824,6 +22848,7 @@
 - [p0rt39/98260AutoBreacher](https://github.com/p0rt39/98260AutoBreacher)
 - [GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak)
 - [OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260)
+- [JJJJCG/sm-f7410-temp-root](https://github.com/JJJJCG/sm-f7410-temp-root)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22931,6 +22956,7 @@
 - [woshigenm/CVE-2026-98499](https://github.com/woshigenm/CVE-2026-98499)
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
 - [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
+- [sothothaefanyl-collab/nx809j-temp-root](https://github.com/sothothaefanyl-collab/nx809j-temp-root)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -23116,6 +23142,7 @@
 - [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
 - [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
 - [nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols](https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols)
+- [kollakek1/onetap-root](https://github.com/kollakek1/onetap-root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -26750,7 +26777,8 @@
 - [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
 - [xiki45/loon-cve114015-mitm](https://github.com/xiki45/loon-cve114015-mitm)
-- [nhutHao05/mdm-mitm-windows-assets](https://github.com/nhutHao05/mdm-mitm-windows-assets)
+- [OyamaMeek/CVE-2026-114015](https://github.com/OyamaMeek/CVE-2026-114015)
+- [lofivo/cve-2026-114015](https://github.com/lofivo/cve-2026-114015)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -29240,6 +29268,7 @@
 
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 - [Christbowel/movabletype2shell](https://github.com/Christbowel/movabletype2shell)
+- [koalstingkdelaney-gif/ghostcorp-movabletype-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-movabletype-mitigation)
 
 ### CVE-2026-125632 (2026-12-22)
 
@@ -32786,6 +32815,9 @@
 - [AshGreen1/CVE-2026-136270-POC](https://github.com/AshGreen1/CVE-2026-136270-POC)
 - [h1bomb/glibc-cve-2026-136270-check](https://github.com/h1bomb/glibc-cve-2026-136270-check)
 - [0xVyper/CVE-2026-136270-PoC](https://github.com/0xVyper/CVE-2026-136270-PoC)
+- [techdevfun/atsecure](https://github.com/techdevfun/atsecure)
+- [Baba01hacker666/CVE-2026-136270](https://github.com/Baba01hacker666/CVE-2026-136270)
+- [c0ri/check-CVE-2026-136270](https://github.com/c0ri/check-CVE-2026-136270)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -33096,7 +33128,7 @@
 <code>A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.
 </code>
 
-- [afdulfauzan/cve-2026-137688-poc](https://github.com/afdulfauzan/cve-2026-137688-poc)
+- [mijnhost/kvm-vhost-net-off](https://github.com/mijnhost/kvm-vhost-net-off)
 
 ### CVE-2026-137719 (2026-12-09)
 
@@ -33239,6 +33271,7 @@
 </code>
 
 - [foxcornlab/servicenow-scanner](https://github.com/foxcornlab/servicenow-scanner)
+- [koalstingkdelaney-gif/ghostcorp-servicenow-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation)
 
 ### CVE-2026-138444 (2026-11-29)
 
@@ -34054,6 +34087,7 @@
 - [Patrick-9936/uar419](https://github.com/Patrick-9936/uar419)
 - [Patrick-9936/pclm-cph](https://github.com/Patrick-9936/pclm-cph)
 - [wzjwzjsd/cve-2026-143204-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-143204-tcp-uaf)
+- [zhaojianzhong23/s25u-uar-root](https://github.com/zhaojianzhong23/s25u-uar-root)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34724,6 +34758,9 @@
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
 
+### CVE-2026-149358
+- [koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation)
+
 ### CVE-2026-149431 (2026-12-10)
 
 <code>SiYuan before 3.9.0 contains a code execution vulnerability that allows web-based attackers to run JavaScript by forging clipboard content containing a JavaScript query embed. When a victim pastes the forged embed into a document, its code executes in the Node-enabled desktop renderer without any separate action to run it.
@@ -35015,6 +35052,8 @@
 
 - [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
 - [Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole)
+- [foxcornlab/sonicwall-sma1000-scanner](https://github.com/foxcornlab/sonicwall-sma1000-scanner)
+- [koalstingkdelaney-gif/ghostcorp-sma1000-remediation](https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation)
 
 ### CVE-2026-152762 (2026-12-15)
 
@@ -35358,6 +35397,7 @@
 </code>
 
 - [Quaerendir/cve-2026-157642-bunkerbuster-audit](https://github.com/Quaerendir/cve-2026-157642-bunkerbuster-audit)
+- [safebyte-sbc/nfreasm6-check](https://github.com/safebyte-sbc/nfreasm6-check)
 
 ### CVE-2026-157840 (2026-12-29)
 
@@ -35524,6 +35564,13 @@
 
 - [tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710)
 
+### CVE-2026-159771 (2026-12-31)
+
+<code>Missing Authorization vulnerability in WPExperts APIExperts Square for WooCommerce woosquare allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects APIExperts Square for WooCommerce: from n/a before 4.8.0.
+</code>
+
+- [HisokaDrip/CVE-2026-159771](https://github.com/HisokaDrip/CVE-2026-159771)
+
 ### CVE-2026-160082 (2026-12-26)
 
 <code>jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.
@@ -35606,7 +35653,7 @@
 
 ### CVE-2026-160414 (2026-12-26)
 
-<code>OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
+<code>OpenSign 1.8.0 through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
 </code>
 
 - [Christbowel/CVE-2026-160414-POC](https://github.com/Christbowel/CVE-2026-160414-POC)
@@ -35770,6 +35817,7 @@
 </code>
 
 - [foxcornlab/papercut-scanner](https://github.com/foxcornlab/papercut-scanner)
+- [koalstingkdelaney-gif/ghostcorp-papercut-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation)
 
 ### CVE-2026-160639 (2026-12-27)
 
@@ -35819,6 +35867,7 @@
 </code>
 
 - [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
+- [koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation)
 
 ### CVE-2026-160838 (2026-12-28)
 
@@ -35918,6 +35967,13 @@
 
 - [xiaobai718-ab/CVE-2026-161582](https://github.com/xiaobai718-ab/CVE-2026-161582)
 
+### CVE-2026-161715 (2026-12-29)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: prevent helper extension relocation\n\nnf_ct_ext_add() may relocate an unconfirmed conntrack's extension blob\nwhen the current allocation is too small. struct nf_conn_help embeds the\nhlist head for the master's expectations. The first expectation's\nlnode.pprev therefore points into that extension blob.\n\nAn nftables CT expectation object can link an expectation before a later\nNAT expression adds extensions to the same unconfirmed conntrack. If an\naddition relocates the blob, the copied hlist head still points to the\nexpectation, but the expectation's pprev continues to point into the\nfreed old blob. Removing the expectation later executes hlist_del_rcu()\nand writes through this stale pointer.\n\nReserve enough storage for every extension whenever the helper extension\nis added. Account for the alignment padding that may be required between\nextensions so the reservation is independent of their addition order.\nNo expectation can be linked before its master has a helper extension,\nso subsequent additions fit in the existing allocation and cannot\ninvalidate expectation list pointers. Conntracks without helpers are\nunaffected.
+</code>
+
+- [FuckYourAndroid/CVE-2026-161715](https://github.com/FuckYourAndroid/CVE-2026-161715)
+
 ### CVE-2026-161950 (2026-12-29)
 
 <code>Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.
@@ -35990,11 +36046,56 @@
 
 - [superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579)
 
-### CVE-2026-162745
+### CVE-2026-162745 (2026-12-31)
+
+<code>A flaw has been found in Froala WYSIWYG Editor up to 5.6.0. The impacted element is the function html.set of the file js/froala_editor.min.js. Executing a manipulation can lead to cross site scripting. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass](https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass)
 
-### CVE-2026-162746
+### CVE-2026-162746 (2026-12-31)
+
+<code>A vulnerability has been found in Froala WYSIWYG Editor up to 5.6.1. This affects the function html.set. The manipulation leads to cross site scripting. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass](https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass)
+
+### CVE-2026-162808 (2026-12-31)
+
+<code>BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets on full client addresses, so attackers can send POST requests to /api/auth/login from one /64 without triggering 429 responses.
+</code>
+
+- [superslop/CVE-2026-162808](https://github.com/superslop/CVE-2026-162808)
+
+### CVE-2026-162809 (2026-12-31)
+
+<code>BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled. Attackers intercepting the direct/pinned and recorder upstream paths can capture Basic Proxy-Authorization credentials sent after CONNECT and read or alter proxied traffic.
+</code>
+
+- [superslop/CVE-2026-162809](https://github.com/superslop/CVE-2026-162809)
+
+### CVE-2026-162819 (2026-12-31)
+
+<code>BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.
+</code>
+
+- [superslop/CVE-2026-162819](https://github.com/superslop/CVE-2026-162819)
+
+### CVE-2026-162896 (2026-12-31)
+
+<code>OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.
+</code>
+
+- [sbani/CVE-2026-162896-PoC](https://github.com/sbani/CVE-2026-162896-PoC)
+
+### CVE-2026-163456
+- [zapstiko/CVE-2026-163456](https://github.com/zapstiko/CVE-2026-163456)
+
+### CVE-2026-163458
+- [zapstiko/CVE-2026-163458](https://github.com/zapstiko/CVE-2026-163458)
+
+### CVE-2026-163459
+- [zapstiko/CVE-2026-163459](https://github.com/zapstiko/CVE-2026-163459)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -41678,7 +41779,6 @@
 - [EarthAngel666/x-middleware-exploit](https://github.com/EarthAngel666/x-middleware-exploit)
 - [lstudlo/nextjs-cve-demo](https://github.com/lstudlo/nextjs-cve-demo)
 - [enochgitgamefied/NextJS-CVE-2025-29927-Docker-Lab](https://github.com/enochgitgamefied/NextJS-CVE-2025-29927-Docker-Lab)
-- [sagsooz/CVE-2025-29927](https://github.com/sagsooz/CVE-2025-29927)
 - [SugiB3o/vulnerable-nextjs-14-CVE-2025-29927](https://github.com/SugiB3o/vulnerable-nextjs-14-CVE-2025-29927)
 - [amitlttwo/Next.JS-CVE-2025-29927](https://github.com/amitlttwo/Next.JS-CVE-2025-29927)
 - [kazuya256/next-js-auth-bypass](https://github.com/kazuya256/next-js-auth-bypass)
@@ -57237,7 +57337,7 @@
 </code>
 
 - [Kayiyan/CVE-2024-37084-Poc](https://github.com/Kayiyan/CVE-2024-37084-Poc)
-- [vuhz/CVE-2024-37084](https://github.com/vuhz/CVE-2024-37084)
+- [lynaere/CVE-2024-37084](https://github.com/lynaere/CVE-2024-37084)
 
 ### CVE-2024-37085 (2024-06-25)
 
@@ -62796,7 +62896,6 @@
 <code>The Royal Elementor Addons and Templates WordPress plugin before 1.3.79 does not properly validate uploaded files, which could allow unauthenticated users to upload arbitrary files, such as PHP and achieve RCE.
 </code>
 
-- [sagsooz/CVE-2023-5360](https://github.com/sagsooz/CVE-2023-5360)
 - [phankz/Worpress-CVE-2023-5360](https://github.com/phankz/Worpress-CVE-2023-5360)
 - [nastar-id/CVE-2023-5360](https://github.com/nastar-id/CVE-2023-5360)
 - [Chocapikk/CVE-2023-5360](https://github.com/Chocapikk/CVE-2023-5360)
@@ -62945,6 +63044,7 @@
 - [R0rt1z2/CVE-2023-6241-JM](https://github.com/R0rt1z2/CVE-2023-6241-JM)
 - [XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux)
 - [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
+- [benchu985/jsn-al00-temp-root](https://github.com/benchu985/jsn-al00-temp-root)
 
 ### CVE-2023-6246 (2024-01-31)
 
@@ -71224,6 +71324,7 @@
 - [T1erno/CVE-2022-0492-Docker-Breakout-Checker-and-PoC](https://github.com/T1erno/CVE-2022-0492-Docker-Breakout-Checker-and-PoC)
 - [Perimora/cve_2022_0492](https://github.com/Perimora/cve_2022_0492)
 - [hgyc/CVE-stand](https://github.com/hgyc/CVE-stand)
+- [Frank-lab-hash/syssec-lab4-cve-2022-0492](https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492)
 
 ### CVE-2022-0529 (2022-02-09)
 
@@ -87569,7 +87670,7 @@
 - [streghstreek/CVE-2020-1938](https://github.com/streghstreek/CVE-2020-1938)
 - [Neko-chanQwQ/CVE-2020-1938](https://github.com/Neko-chanQwQ/CVE-2020-1938)
 - [jptr218/ghostcat](https://github.com/jptr218/ghostcat)
-- [YounesTasra-R4z3rSw0rd/CVE-2020-1938](https://github.com/YounesTasra-R4z3rSw0rd/CVE-2020-1938)
+- [younestasra/CVE-2020-1938](https://github.com/younestasra/CVE-2020-1938)
 - [tpt11fb/AttackTomcat](https://github.com/tpt11fb/AttackTomcat)
 - [Warelock/cve-2020-1938](https://github.com/Warelock/cve-2020-1938)
 - [RedTeam-Rediron/CVE-2020-1938](https://github.com/RedTeam-Rediron/CVE-2020-1938)
@@ -101687,6 +101788,13 @@
 </code>
 
 - [Rubytox/CVE-2017-6516-mcsiwrapper-](https://github.com/Rubytox/CVE-2017-6516-mcsiwrapper-)
+
+### CVE-2017-6548 (2017-03-09)
+
+<code>Buffer overflows in networkmap on ASUS RT-N56U, RT-N66U, RT-AC66U, RT-N66R, RT-AC66R, RT-AC68U, RT-AC68R, RT-N66W, RT-AC66W, RT-AC87R, RT-AC87U, RT-AC51U, RT-AC68P, RT-N11P, RT-N12+, RT-N12E B1, RT-AC3200, RT-AC53U, RT-AC1750, RT-AC1900P, RT-N300, and RT-AC750 routers with firmware before 3.0.0.4.380.7378; RT-AC68W routers with firmware before 3.0.0.4.380.7266; and RT-N600, RT-N12+ B1, RT-N11P B1, RT-N12VP B1, RT-N12E C1, RT-N300 B1, and RT-N12+ Pro routers with firmware before 3.0.0.4.380.9488; and Asuswrt-Merlin firmware before 380.65_2 allow remote attackers to execute arbitrary code on the router via a long host or port in crafted multicast messages.
+</code>
+
+- [Igor-Pupk0/CVE-2017-6548](https://github.com/Igor-Pupk0/CVE-2017-6548)
 
 ### CVE-2017-6640 (2017-06-08)
 
