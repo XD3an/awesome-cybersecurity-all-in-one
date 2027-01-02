@@ -1,6 +1,13 @@
 # PoC in GitHub
 
 ## 2027
+### CVE-2027-21409 (2026-12-31)
+
+<code>CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by injecting shell metacharacters. Attackers can submit crafted alias or openBasedir values to the submitDomainCreation endpoint during child-domain creation to run commands as root on the panel host.
+</code>
+
+- [ashrafzaryouh/CVE-2027-21409](https://github.com/ashrafzaryouh/CVE-2027-21409)
+
 ### CVE-2027-26554 (2027-01-01)
 
 <code>PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission.
@@ -2094,6 +2101,13 @@
 </code>
 
 - [George0Papasotiriou/CVE-2026-6666-XPC-Service-NSKeyedUnarchiver-Deserialization-Attack-macOS-iOS-simulation-](https://github.com/George0Papasotiriou/CVE-2026-6666-XPC-Service-NSKeyedUnarchiver-Deserialization-Attack-macOS-iOS-simulation-)
+
+### CVE-2026-6726 (2026-08-11)
+
+<code>An information leakage vulnerability was reported in the TCG TPM 2.0 reference code that could allow a local attacker with elevated privileges to obtain a credential from a TPM-aware CA for a falsified TPM key (such as an Attestation Key, DevID Key or TLS authentication key) and falsify other TPM 2.0 attestations with this key.  See also TCG VRT0010.
+</code>
+
+- [math-fournity/tpm-2027-reality-check](https://github.com/math-fournity/tpm-2027-reality-check)
 
 ### CVE-2026-6735 (2026-05-10)
 
@@ -10336,6 +10350,7 @@
 - [ungabunga-ctf/CVE-2026-34990](https://github.com/ungabunga-ctf/CVE-2026-34990)
 - [deboravazx/cups-2.4.16-lpe](https://github.com/deboravazx/cups-2.4.16-lpe)
 - [wayne47188/CVE-2026-34990-Check](https://github.com/wayne47188/CVE-2026-34990-Check)
+- [5p1r1tu5/CVE-2026-34990-PoC](https://github.com/5p1r1tu5/CVE-2026-34990-PoC)
 
 ### CVE-2026-35029 (2026-04-06)
 
@@ -12693,6 +12708,7 @@
 - [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)
 - [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
 - [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)
+- [yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14316,6 +14332,7 @@
 
 - [DavidCarliez/CVE-2026-49176_LPE_POC](https://github.com/DavidCarliez/CVE-2026-49176_LPE_POC)
 - [777erp/CVE-2026-49176_BOF](https://github.com/777erp/CVE-2026-49176_BOF)
+- [RMPOfficial/WalletServiceLPE](https://github.com/RMPOfficial/WalletServiceLPE)
 
 ### CVE-2026-49179 (2026-08-11)
 
@@ -20273,6 +20290,7 @@
 </code>
 
 - [googlesky/CVE-2026-82401](https://github.com/googlesky/CVE-2026-82401)
+- [wioui/gogs-CVE-2026-82401-exploit-provefinch](https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch)
 
 ### CVE-2026-82474 (2026-08-29)
 
@@ -22862,7 +22880,6 @@
 - [shunyungwang/Root-My-Lenovo-TB375FC](https://github.com/shunyungwang/Root-My-Lenovo-TB375FC)
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
 - [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
-- [malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime)
 - [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)
 - [ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker)
 - [murordev/MuraByte](https://github.com/murordev/MuraByte)
@@ -22980,6 +22997,7 @@
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
 - [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
 - [sothothaefanyl-collab/nx809j-temp-root](https://github.com/sothothaefanyl-collab/nx809j-temp-root)
+- [Mich1993it/cph2551-temporary-root](https://github.com/Mich1993it/cph2551-temporary-root)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -34071,6 +34089,7 @@
 - [zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules)
 - [Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS)
 - [t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt)
+- [5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -34078,6 +34097,7 @@
 </code>
 
 - [CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152)
+- [meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab](https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab)
 
 ### CVE-2026-143204 (2026-12-03)
 
@@ -34433,6 +34453,7 @@
 - [thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705)
 - [godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705)
 - [hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed)
+- [5p1r1tu5/CVE-2026-145705-PoC](https://github.com/5p1r1tu5/CVE-2026-145705-PoC)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -35330,6 +35351,13 @@
 - [foxcornlab/catdv-scanner](https://github.com/foxcornlab/catdv-scanner)
 - [nysmb801/cs50-cybersecurity-final-project](https://github.com/nysmb801/cs50-cybersecurity-final-project)
 
+### CVE-2026-156489 (2026-12-21)
+
+<code>When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execution.\n\nWith version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_request() method to create a span for every request. For tool calls, the wrapper appends the name of the tool to the string passed to Logfire.span() as the message template, which is then formatted using the attributes of the span. These attributes include the request object. Logfire message templates follow the str.format() syntax, meaning fields can perform attribute and item lookups on these attributes, and can specify a format spec.\n\nA tool call is affected if the MCP server isn't trusted and the tool is called using the name advertised by the server, for example when the application lists the tools of the server with session.list_tools() and passes one of the returned names to session.call_tool(). Version 2 of the mcp package isn't affected, as instrument_mcp() does nothing there. The Claude Agent SDK integration built the message template of tool spans in a similar way, and was fixed in the same commit.\n\nAffected are applications using logfire.instrument_mcp() with version 1 of the mcp package, and calling tools of MCP servers they don't trust (such as remote or sandboxed servers). The impact is data disclosure if the attacker gains access to the formatted logs, arbitrary code execution under some conditions, and denial of service with certain complex string formatting patterns.\n\nThe issue was fixed in commit 473677179b1e47308fcd87210ef2177e1caa8ac5. Message template formatting was further restricted in commits 137643a582fe978e122ece1a5c5bdd6e09ab91dc (6.0.1) and 0cac3ba7a049686b329ab334343e820dac593788 (6.1.0).\n\nAs a workaround, only connect to trusted MCP servers, or validate the names of the tools (e.g. against the [a-zA-Z0-9_-]+ pattern) before calling them.
+</code>
+
+- [wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch)
+
 ### CVE-2026-156554 (2026-12-21)
 
 <code>Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.
@@ -35613,6 +35641,13 @@
 
 - [HisokaDrip/CVE-2026-159771](https://github.com/HisokaDrip/CVE-2026-159771)
 
+### CVE-2026-160013 (2027-01-01)
+
+<code>Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.
+</code>
+
+- [1xPwn/CVE-2026-160013](https://github.com/1xPwn/CVE-2026-160013)
+
 ### CVE-2026-160082 (2026-12-26)
 
 <code>jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.
@@ -35752,7 +35787,7 @@
 
 ### CVE-2026-160554 (2026-12-27)
 
-<code>ZanborPanel through 2.5 contains an sql injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.
+<code>ZanborPanel through 2.5 contains an SQL injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.
 </code>
 
 - [jennofrie/CVE-2026-160554](https://github.com/jennofrie/CVE-2026-160554)
@@ -35847,6 +35882,7 @@
 - [ashrafzaryouh/CVE-2026-160591](https://github.com/ashrafzaryouh/CVE-2026-160591)
 - [Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit)
 - [daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591)
+- [gewenbo01-debug/modeguard-x402](https://github.com/gewenbo01-debug/modeguard-x402)
 
 ### CVE-2026-160603 (2026-12-28)
 
@@ -36020,6 +36056,13 @@
 
 - [googlesky/CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211)
 
+### CVE-2026-161273 (2026-12-28)
+
+<code>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.
+</code>
+
+- [wioui/arangodb-CVE-2026-161273-exploit-provefinch](https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch)
+
 ### CVE-2026-161355 (2026-12-29)
 
 <code>Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.
@@ -36183,6 +36226,13 @@
 
 - [superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579)
 
+### CVE-2026-162674 (2026-12-30)
+
+<code>ireader media-server through 1.0.0 contains an integer overflow in libmov's mov_read_stsz(), mov_read_stz2() and mov_read_stsc() that leads to a heap buffer overflow. Attackers can supply a crafted MP4 file with a stsz, stz2 or stsc count of 0xFFFFFFFF to wrap the allocation size, causing memory corruption and crashes.
+</code>
+
+- [n4n45h1/CVE-2026-162674](https://github.com/n4n45h1/CVE-2026-162674)
+
 ### CVE-2026-162745 (2026-12-31)
 
 <code>A flaw has been found in Froala WYSIWYG Editor up to 5.6.0. The impacted element is the function html.set of the file js/froala_editor.min.js. Executing a manipulation can lead to cross site scripting. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -36308,6 +36358,23 @@
 </code>
 
 - [superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740)
+
+### CVE-2026-163826
+- [BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC)
+
+### CVE-2026-163905 (2027-01-01)
+
+<code>NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.
+</code>
+
+- [superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905)
+
+### CVE-2026-163990 (2027-01-01)
+
+<code>lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that path as root and dup2()s the descriptor onto the CGI's stderr (fd 2). The check only requires that the target exists, is not a symbolic link, and is owned by a uid different from the CGI uid. LiteSpeed Web Server normally sets LS_STDERR_LOG itself, but an attacker can override this through .htaccess 'SetEnv LS_STDERR_LOG &lt;path&gt;' or a RewriteRule with the '[E=LS_STDERR_LOG:&lt;path&gt;]' flag on OpenLiteSpeed (which does not process SetEnv in .htaccess). Pointing the variable at, for example /etc/crontab or /etc/cron.d, and writing a valid cron line to the CGI's stderr, results in arbitrary command execution as root.
+</code>
+
+- [kaaangumus/litespeed-stderr-root](https://github.com/kaaangumus/litespeed-stderr-root)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -44216,7 +44283,6 @@
 - [popyue/CVE-2025-47812](https://github.com/popyue/CVE-2025-47812)
 - [0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812)
 - [Majdae/CVE-2025-47812-Research](https://github.com/Majdae/CVE-2025-47812-Research)
-- [H3XploR/Exploit_CVE-2025-47812](https://github.com/H3XploR/Exploit_CVE-2025-47812)
 - [0xS4N4TG/CVE-2025-47812](https://github.com/0xS4N4TG/CVE-2025-47812)
 
 ### CVE-2025-47827 (2025-06-05)
@@ -46011,6 +46077,7 @@
 - [Emiyelbarto/CVE-2025-55182-PoC](https://github.com/Emiyelbarto/CVE-2025-55182-PoC)
 - [MrR0b0t19/CVE-2025-55182-shellinteractive](https://github.com/MrR0b0t19/CVE-2025-55182-shellinteractive)
 - [ps-interactive/cve-2025-55182](https://github.com/ps-interactive/cve-2025-55182)
+- [tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension](https://github.com/tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension)
 - [aquinn-r7/CVE-2025-55182-VulnCheckPOC](https://github.com/aquinn-r7/CVE-2025-55182-VulnCheckPOC)
 - [MedusaSH/POC-CVE-2025-55182](https://github.com/MedusaSH/POC-CVE-2025-55182)
 - [nxgn-kd01/react2shell-scanner](https://github.com/nxgn-kd01/react2shell-scanner)
@@ -77347,6 +77414,7 @@
 - [s1204IT/CVE-2022-38181](https://github.com/s1204IT/CVE-2022-38181)
 - [lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181](https://github.com/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181)
 - [sber-portal/sberportal-root](https://github.com/sber-portal/sberportal-root)
+- [theSoberSobber/bifrost-lpe-ksu-app](https://github.com/theSoberSobber/bifrost-lpe-ksu-app)
 
 ### CVE-2022-38374 (2022-11-02)
 
@@ -78183,6 +78251,7 @@
 - [adikelty/commons-text-cve-2022-42889](https://github.com/adikelty/commons-text-cve-2022-42889)
 - [Zhaoyi-Fan/text4shell-request-poc](https://github.com/Zhaoyi-Fan/text4shell-request-poc)
 - [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)
+- [suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab)
 
 ### CVE-2022-42896 (2022-11-23)
 
