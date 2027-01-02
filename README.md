@@ -209,6 +209,7 @@ This repository contains a curated collection of cybersecurity resources organiz
 - **[Semgrep](https://semgrep.dev/)** - Static analysis for finding security vulnerabilities
 - **[Bandit](https://github.com/PyCQA/bandit)** - Python security linter
 - **[Safety](https://github.com/pyupio/safety)** - Checks Python dependencies for known vulnerabilities
+- **[Dependency Radar](https://github.com/phil-on1407/dependency-radar)** - Local-first CLI that traces vulnerable dependency copies back to the direct dependency you control
 
 ### 🐳 Container Security
 
